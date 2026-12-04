@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-04T05:14:04+01:00",
+ "frissitve": "2026-12-04T11:57:21+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -176,12 +176,12 @@
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw49",
    "oldalak": 57,
    "oldalak_kesz": 57,
-   "ajanlatok": 326,
+   "ajanlatok": 325,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw49_38144986.json",
-   "valtozat_szam": 1,
-   "lenyomat": "b4046eeb536ad524"
+   "valtozat_szam": 2,
+   "lenyomat": "b742970de5e88b5a"
   },
   {
    "az": "lidl_akcios-ujsag-49-het-2026_a85188b6",
@@ -278,12 +278,12 @@
    "url": "https://www.spar.hu/ajanlatok/spar/261203-1-spar-szorolap",
    "oldalak": 51,
    "oldalak_kesz": 51,
-   "ajanlatok": 239,
+   "ajanlatok": 240,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261203-1-spar-szorolap_89e5d237.json",
-   "valtozat_szam": 1,
-   "lenyomat": "1b8f2d9c668eaa24"
+   "valtozat_szam": 2,
+   "lenyomat": "5e9c7b4a9409c0ee"
   },
   {
    "az": "spar_261203-2-interspar-szorolap_254d39da",
@@ -293,14 +293,14 @@
    "ig": "2026-12-09",
    "utolso_nap": "2026-12-09",
    "url": "https://www.spar.hu/ajanlatok/interspar/261203-2-interspar-szorolap",
-   "oldalak": 46,
-   "oldalak_kesz": 46,
-   "ajanlatok": 322,
+   "oldalak": 47,
+   "oldalak_kesz": 47,
+   "ajanlatok": 323,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261203-2-interspar-szorolap_254d39da.json",
-   "valtozat_szam": 1,
-   "lenyomat": "161794cf78a6b319"
+   "valtozat_szam": 2,
+   "lenyomat": "6e5fb71efe9d0a6e"
   },
   {
    "az": "spar_261203-4-spar-market-city-spar_7ca85fd4",
@@ -554,8 +554,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-03-12-09-bor-ajanlataink_05a1be3e.json",
-   "valtozat_szam": 1,
-   "lenyomat": "73bc4436af0098e7"
+   "valtozat_szam": 2,
+   "lenyomat": "0508bd35f9cef5c5"
   },
   {
    "az": "auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf",
