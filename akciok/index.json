@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-04T14:21:08+01:00",
+ "frissitve": "2026-12-04T17:57:53+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -176,12 +176,12 @@
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw49",
    "oldalak": 57,
    "oldalak_kesz": 57,
-   "ajanlatok": 325,
+   "ajanlatok": 320,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw49_38144986.json",
-   "valtozat_szam": 2,
-   "lenyomat": "b742970de5e88b5a"
+   "valtozat_szam": 3,
+   "lenyomat": "f20a61d3248d4ff9"
   },
   {
    "az": "lidl_akcios-ujsag-49-het-2026_a85188b6",
@@ -282,8 +282,25 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261203-1-spar-szorolap_89e5d237.json",
-   "valtozat_szam": 2,
-   "lenyomat": "5e9c7b4a9409c0ee"
+   "valtozat_szam": 3,
+   "lenyomat": "6d64447b45993c31"
+  },
+  {
+   "az": "spar_261210-1-spar-szorolap_a8093381",
+   "bolt_kod": "spar_spar",
+   "nev": "SPAR szórólap",
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": "2026-12-16",
+   "url": "https://www.spar.hu/ajanlatok/spar/261210-1-spar-szorolap-p",
+   "oldalak": 28,
+   "oldalak_kesz": 18,
+   "ajanlatok": 202,
+   "allapot": "reszben",
+   "miert": null,
+   "fajl": "ujsag/spar_261210-1-spar-szorolap_a8093381.json",
+   "valtozat_szam": 1,
+   "lenyomat": "e514ef67f7a7aa40"
   },
   {
    "az": "spar_261203-2-interspar-szorolap_254d39da",
@@ -299,8 +316,25 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261203-2-interspar-szorolap_254d39da.json",
-   "valtozat_szam": 2,
-   "lenyomat": "6e5fb71efe9d0a6e"
+   "valtozat_szam": 3,
+   "lenyomat": "9c9b730ddc36eae2"
+  },
+  {
+   "az": "spar_261210-2-interspar-szorolap_4efab6af",
+   "bolt_kod": "spar_interspar",
+   "nev": "INTERSPAR szórólap",
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": "2026-12-16",
+   "url": "https://www.spar.hu/ajanlatok/interspar/261210-2-interspar-szorolap-p",
+   "oldalak": 24,
+   "oldalak_kesz": 24,
+   "ajanlatok": 294,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_261210-2-interspar-szorolap_4efab6af.json",
+   "valtozat_szam": 1,
+   "lenyomat": "1048bb20a9448113"
   },
   {
    "az": "spar_261203-4-spar-market-city-spar_7ca85fd4",
@@ -318,6 +352,23 @@
    "fajl": "ujsag/spar_261203-4-spar-market-city-spar_7ca85fd4.json",
    "valtozat_szam": 1,
    "lenyomat": "9779e85d2a10a488"
+  },
+  {
+   "az": "spar_261210-3-spar-market-city-spar_a92544ad",
+   "bolt_kod": "spar_spar-market",
+   "nev": "SPAR market és City SPAR szórólap",
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": "2026-12-16",
+   "url": "https://www.spar.hu/ajanlatok/spar-market/261210-3-spar-market-city-spar",
+   "oldalak": 3,
+   "oldalak_kesz": 1,
+   "ajanlatok": 19,
+   "allapot": "reszben",
+   "miert": null,
+   "fajl": "ujsag/spar_261210-3-spar-market-city-spar_a92544ad.json",
+   "valtozat_szam": 1,
+   "lenyomat": "d45260354d40bf45"
   },
   {
    "az": "spar_261118-1-ajandek-katalogus-2_84de05fe",
@@ -388,6 +439,23 @@
    "lenyomat": "3200c8b44f5b86cb"
   },
   {
+   "az": "spar_261210-4-city-spar-bp-fehervari-ut-uzlet_b0a4b80c",
+   "bolt_kod": "spar_spar-market",
+   "nev": "City SPAR Budapest, Fehérvári út – üzletmegújulás",
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": "2026-12-16",
+   "url": "https://www.spar.hu/ajanlatok/spar-market/261210-4-city-spar-bp-fehervari-ut-uzlet-megujulas",
+   "oldalak": 2,
+   "oldalak_kesz": 2,
+   "ajanlatok": 12,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_261210-4-city-spar-bp-fehervari-ut-uzlet_b0a4b80c.json",
+   "valtozat_szam": 1,
+   "lenyomat": "a893cee079f6a4b2"
+  },
+  {
    "az": "spar_261203-3-interspar-keszthely-uzlet-ujran_2f5d5f47",
    "bolt_kod": "spar_interspar",
    "nev": "INTERSPAR Keszthely újranyitás",
@@ -420,6 +488,23 @@
    "fajl": "ujsag/spar_261203-5-spar-market-nagykapornak-zalalo_d9782b8f.json",
    "valtozat_szam": 1,
    "lenyomat": "375c6969ea1be7f5"
+  },
+  {
+   "az": "spar_261210-5-spar-market-nagykapornak-zalalo_4bd05c88",
+   "bolt_kod": "spar_spar-market",
+   "nev": "SPAR market Nagykapornak, Zalalövő szórólap",
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": "2026-12-16",
+   "url": "https://www.spar.hu/ajanlatok/spar-market/261210-5-spar-market-nagykapornak-zalalovo-szorolap",
+   "oldalak": 2,
+   "oldalak_kesz": 2,
+   "ajanlatok": 16,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_261210-5-spar-market-nagykapornak-zalalo_4bd05c88.json",
+   "valtozat_szam": 1,
+   "lenyomat": "64c864ea3783d60c"
   },
   {
    "az": "spar_261203-6-spar-market-szentgotthard-uzlet_38c938ae",
@@ -469,8 +554,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-03_021f7ce8.json",
-   "valtozat_szam": 1,
-   "lenyomat": "88a8a9ee7ce4a0b0"
+   "valtozat_szam": 2,
+   "lenyomat": "b9724723bb020f8a"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-03_4f95851e",
@@ -503,8 +588,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-11-26_58bd5e07.json",
-   "valtozat_szam": 1,
-   "lenyomat": "8288be654950aa8b"
+   "valtozat_szam": 2,
+   "lenyomat": "0cdc32cbd9b9ea7f"
   },
   {
    "az": "auchan_2026-12-03-12-09-heti-hipermarket-ajanla_20320cc7",
@@ -556,6 +641,23 @@
    "fajl": "ujsag/auchan_2026-12-03-12-09-bor-ajanlataink_05a1be3e.json",
    "valtozat_szam": 2,
    "lenyomat": "0508bd35f9cef5c5"
+  },
+  {
+   "az": "auchan_2026-12-03-12-09-heti-ajandek-ajanlatain_18954e26",
+   "bolt_kod": "auchan_hipermarket",
+   "nev": "Auchan heti ajándék ajánlataink",
+   "tol": "2026-12-03",
+   "ig": "2026-12-09",
+   "utolso_nap": "2026-12-09",
+   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/s49/2026-12-03-12-09-heti-ajandek-ajanlataink/",
+   "oldalak": 5,
+   "oldalak_kesz": 5,
+   "ajanlatok": 26,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/auchan_2026-12-03-12-09-heti-ajandek-ajanlatain_18954e26.json",
+   "valtozat_szam": 1,
+   "lenyomat": "06493f92291efdf6"
   },
   {
    "az": "auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf",
