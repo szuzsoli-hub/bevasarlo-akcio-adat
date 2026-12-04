@@ -1,0 +1,39 @@
+{
+ "forma": 1,
+ "az": "cba-prima_v-cba-prima-op-december_41696f20",
+ "bolt_kod": "cba-prima",
+ "nev": "CBA és Príma havi ajánlat (óriásplakát)",
+ "tol": "2026-12-05",
+ "ig": "2026-12-31",
+ "url": "https://www.prima.hu/aktualis-ajanlataink/?v=CBA-Prima_OP_december",
+ "oldalak": {
+  "1": {
+   "link": null
+  },
+  "2": {
+   "link": null
+  },
+  "3": {
+   "link": null
+  },
+  "4": {
+   "link": null
+  },
+  "5": {
+   "link": null
+  }
+ },
+ "ajanlatok": [
+  {"id":"cba-prima_v-cba-prima-op-december_41696f20-1-jd9cb12","oldal":1,"nev":"PICK TÉLISZALÁMIK","marka":"PICK","csoport":"téliszalámi","fajta":[],"kiszereles":"10 dkg","menny":0.1,"me":"kg","ar":829,"regi_ar":null,"szazalek":null,"egysegar":8290,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-05","ig":"2026-12-31","ell":"kezi","jel":null,"ig_kiirt":true,"aruhazak":"csak_egyes","aruhazak_szoveg":"A termék kizárólag a csemegepulttal rendelkező üzletekben kapható!"},
+  {"id":"cba-prima_v-cba-prima-op-december_41696f20-1-j559802","oldal":1,"nev":"PICK PICKOLINO ROPPANÓS VIRSLIK","marka":"PICK","csoport":"virsli","fajta":["roppanós"],"kiszereles":"300 g","menny":0.3,"me":"kg","ar":1089,"regi_ar":null,"szazalek":null,"egysegar":3630,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-05","ig":"2026-12-31","ell":"kezi","jel":null,"ig_kiirt":true},
+  {"id":"cba-prima_v-cba-prima-op-december_41696f20-2-01","oldal":2,"nev":"UNIVER E-MENTES KETCHUP","marka":"Univer","csoport":"ketchup","fajta":["E-mentes"],"kiszereles":"470 g","menny":0.47,"me":"kg","ar":799,"regi_ar":null,"szazalek":null,"egysegar":1700,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-05","ig":"2026-12-31","ell":"jovahagyva","jel":null,"ig_kiirt":true},
+  {"id":"cba-prima_v-cba-prima-op-december_41696f20-2-02","oldal":2,"nev":"UNIVER MAJONÉZ","marka":"Univer","csoport":"majonéz","fajta":[],"kiszereles":"405 g","menny":0.405,"me":"kg","ar":999,"regi_ar":null,"szazalek":null,"egysegar":2467,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-05","ig":"2026-12-31","ell":"jovahagyva","jel":null,"ig_kiirt":true},
+  {"id":"cba-prima_v-cba-prima-op-december_41696f20-3-01","oldal":3,"nev":"COCA-COLA, COCA-COLA ZERO, FANTA NARANCS SZÉNSAVAS ÜDÍTŐITALOK","marka":"Coca-Cola","csoport":"szénsavas üdítőital","fajta":["Coca-Cola, Coca-Cola Zero vagy narancsízű"],"kiszereles":"2x1,75 l","menny":3.5,"me":"l","ar":1199,"regi_ar":null,"szazalek":null,"egysegar":343,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-05","ig":"2026-12-31","ell":"jovahagyva","jel":null,"ig_kiirt":true},
+  {"id":"cba-prima_v-cba-prima-op-december_41696f20-3-02","oldal":3,"nev":"FUZETEA JEGESTEÁK","marka":"Fuze Tea","csoport":"jegestea","fajta":[],"kiszereles":"1,5 l","menny":1.5,"me":"l","ar":419,"regi_ar":null,"szazalek":null,"egysegar":279,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-05","ig":"2026-12-31","ell":"jovahagyva","jel":null,"ig_kiirt":true},
+  {"id":"cba-prima_v-cba-prima-op-december_41696f20-4-01","oldal":4,"nev":"Pilsner Urquell sör","marka":"Pilsner Urquell","csoport":"sör","fajta":[],"kiszereles":"dobozos 0,5 l","menny":0.5,"me":"l","ar":459,"regi_ar":null,"szazalek":null,"egysegar":918,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-05","ig":"2026-12-31","ell":"jovahagyva","jel":null,"ig_kiirt":true},
+  {"id":"cba-prima_v-cba-prima-op-december_41696f20-4-02","oldal":4,"nev":"Dreher Gold sör","marka":"Dreher","csoport":"sör","fajta":[],"kiszereles":"dobozos 0,5 l","menny":0.5,"me":"l","ar":349,"regi_ar":null,"szazalek":null,"egysegar":698,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-05","ig":"2026-12-31","ell":"jovahagyva","jel":null,"ig_kiirt":true},
+  {"id":"cba-prima_v-cba-prima-op-december_41696f20-4-03","oldal":4,"nev":"Peroni Nastro Azzurro sör","marka":"Peroni","csoport":"sör","fajta":[],"kiszereles":"dobozos 0,5 l","menny":0.5,"me":"l","ar":399,"regi_ar":null,"szazalek":null,"egysegar":798,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-05","ig":"2026-12-31","ell":"jovahagyva","jel":null,"ig_kiirt":true},
+  {"id":"cba-prima_v-cba-prima-op-december_41696f20-5-01","oldal":5,"nev":"Törley Charmant Doux pezsgő","marka":"Törley","csoport":"pezsgő","fajta":["Charmant Doux"],"kiszereles":"0,75 l","menny":0.75,"me":"l","ar":1349,"regi_ar":null,"szazalek":null,"egysegar":1799,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-14","ig":"2026-12-31","ell":"jovahagyva","jel":null,"ig_kiirt":true},
+  {"id":"cba-prima_v-cba-prima-op-december_41696f20-5-02","oldal":5,"nev":"Törley Muscosecco pezsgő","marka":"Törley","csoport":"pezsgő","fajta":["Muscosecco"],"kiszereles":"0,75 l","menny":0.75,"me":"l","ar":1349,"regi_ar":null,"szazalek":null,"egysegar":1799,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-14","ig":"2026-12-31","ell":"jovahagyva","jel":null,"ig_kiirt":true}
+ ]
+}

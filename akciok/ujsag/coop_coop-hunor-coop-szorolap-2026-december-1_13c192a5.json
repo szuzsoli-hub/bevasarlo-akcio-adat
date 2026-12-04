@@ -1,0 +1,31 @@
+{
+ "forma": 1,
+ "az": "coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5",
+ "bolt_kod": "coop_hunor-abc-szuper",
+ "bolt_kodok": [
+  "coop_hunor-abc-szuper"
+ ],
+ "nev": "Hunor Coop decemberi akció",
+ "tol": "2026-12-03",
+ "ig": "2026-12-23",
+ "url": "https://katalogus.coop.hu/coop-hunor-coop-szorolap-2026-december-1-2-3-het/",
+ "oldalak": {
+  "1": {
+   "link": "https://katalogus.coop.hu/coop-hunor-coop-szorolap-2026-december-1-2-3-het/page/1"
+  }
+ },
+ "ajanlatok": [
+  {"id":"coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5-1-02","oldal":1,"nev":"Rama Cukrászhab","marka":"Rama","csoport":"cukrászhab","fajta":["24%"],"kiszereles":"250 ml","menny":0.25,"me":"l","ar":599,"regi_ar":699,"szazalek":null,"egysegar":2396,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-03","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5-1-03","oldal":1,"nev":"Füstölt Angol szalonna","marka":null,"csoport":"szalonna","fajta":["füstölt"],"kiszereles":"1000 g","menny":1,"me":"kg","ar":3590,"regi_ar":null,"szazalek":null,"egysegar":3590,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[{"fajta":"kartyaval","ar":3190,"kuszob":null,"szoveg":"Coop Klub árral","egysegar":3190,"egysegar_forras":"kiirt"}],"tol":"2026-12-03","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5-1-05","oldal":1,"nev":"Füstölt-főtt császárszalonna","marka":null,"csoport":"császárszalonna","fajta":["füstölt-főtt"],"kiszereles":"1000 g","menny":1,"me":"kg","ar":2690,"regi_ar":null,"szazalek":null,"egysegar":2690,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[{"fajta":"kartyaval","ar":2590,"kuszob":null,"szoveg":"Coop Klub árral","egysegar":2590,"egysegar_forras":"kiirt"}],"tol":"2026-12-03","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5-1-07","oldal":1,"nev":"Eduscho Family kávé","marka":"Eduscho","csoport":"őrölt kávé","fajta":["őrölt"],"kiszereles":"250 g","menny":0.25,"me":"kg","ar":1299,"regi_ar":1579,"szazalek":null,"egysegar":5196,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-03","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5-1-08","oldal":1,"nev":"Cherry Queen étcsokoládés konyakmeggy","marka":"Cherry Queen","csoport":"konyakmeggy","fajta":["étcsokoládés"],"kiszereles":"122 g","menny":0.122,"me":"kg","ar":1990,"regi_ar":2299,"szazalek":null,"egysegar":16311,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-03","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5-1-09","oldal":1,"nev":"Dreher Gold sör","marka":"Dreher","csoport":"sör","fajta":["5%, dobozos"],"kiszereles":"500 ml","menny":0.5,"me":"l","ar":399,"regi_ar":449,"szazalek":null,"egysegar":798,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-03","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5-1-10","oldal":1,"nev":"Sió ital","marka":"Sió","csoport":"ital","fajta":["12%, több íz"],"kiszereles":"1000 ml","menny":1,"me":"l","ar":569,"regi_ar":679,"szazalek":null,"egysegar":569,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-03","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5-1-11","oldal":1,"nev":"Coca-Cola","marka":"Coca-Cola","csoport":"kóla","fajta":["több íz"],"kiszereles":"1750 ml","menny":1.75,"me":"l","ar":699,"regi_ar":869,"szazalek":null,"egysegar":399,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-03","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5-1-12","oldal":1,"nev":"Soproni sör","marka":"Soproni","csoport":"sör","fajta":["4,5%, dobozos"],"kiszereles":"500 ml","menny":0.5,"me":"l","ar":369,"regi_ar":389,"szazalek":null,"egysegar":738,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-03","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5-1-t06","oldal":1,"nev":"Tento Eü. Papír Family Deli.","marka":"Tento","csoport":"WC-papír","fajta":["3 réteg"],"kiszereles":"24 db","menny":24,"me":"db","ar":2490,"regi_ar":2899,"szazalek":null,"egysegar":104,"egysegar_alap":"db","egysegar_forras":"kiirt","feltetelek":[{"fajta":"kartyaval","ar":1990,"kuszob":null,"szoveg":"Coop Klub árral","egysegar":83,"egysegar_forras":"kiirt"}],"tol":"2026-12-03","ig":"2026-12-23","ell":"jovahagyva","jel":null,"ig_kiirt":false},
+  {"id":"coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5-1-jedfe6f","oldal":1,"nev":"Fornetti XXL Kakaós csiga","marka":"Fornetti","csoport":"kakaós csiga","fajta":["XXL"],"kiszereles":null,"menny":1,"me":"db","ar":349,"regi_ar":399,"szazalek":null,"egysegar":349,"egysegar_alap":"db","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-03","ig":"2026-12-23","ell":"kezi","jel":null,"ig_kiirt":false},
+  {"id":"coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5-1-j9e936b","oldal":1,"nev":"Méteres vastagkolbász","marka":null,"csoport":"vastagkolbász","fajta":[],"kiszereles":"1000 g","menny":1,"me":"kg","ar":4990,"regi_ar":5690,"szazalek":null,"egysegar":4990,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[{"fajta":"kartyaval","ar":4490,"kuszob":null,"szoveg":"Coop Klub árral","egysegar":4490,"egysegar_forras":"kiirt"}],"tol":"2026-12-03","ig":"2026-12-23","ell":"kezi","jel":null,"ig_kiirt":false}
+ ]
+}
