@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-05T05:44:19+01:00",
+ "frissitve": "2026-12-05T17:22:29+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -231,8 +231,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-50-het-2026_8986e850.json",
-   "valtozat_szam": 1,
-   "lenyomat": "0dc34ca8e06f4d80"
+   "valtozat_szam": 2,
+   "lenyomat": "2d61823a3832462a"
   },
   {
    "az": "lidl_ajandek-katalogus-49-het-2026_439beec0",
@@ -316,8 +316,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_regionalis-nyito-akciok-debrecen-50het_f96bc3a8.json",
-   "valtozat_szam": 1,
-   "lenyomat": "4546c1a7dc7cefb8"
+   "valtozat_szam": 2,
+   "lenyomat": "d7b1f9d4c5944ae7"
   },
   {
    "az": "penny_202649_4ede684e",
@@ -335,6 +335,23 @@
    "fajl": "ujsag/penny_202649_4ede684e.json",
    "valtozat_szam": 1,
    "lenyomat": "73faca9aa1b3825d"
+  },
+  {
+   "az": "penny_45625_dda2604d",
+   "bolt_kod": "penny",
+   "nev": "Penny reklámújság",
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": "2026-12-27",
+   "url": "https://files.rewe.co.at/PennyIntLeaflet/HU/2026/50/45625/",
+   "oldalak": 56,
+   "oldalak_kesz": 56,
+   "ajanlatok": 398,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/penny_45625_dda2604d.json",
+   "valtozat_szam": 1,
+   "lenyomat": "bf979b7bf27a14ba"
   },
   {
    "az": "spar_261203-1-spar-szorolap_89e5d237",
