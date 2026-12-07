@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-07T05:42:05+01:00",
+ "frissitve": "2026-12-07T17:40:20+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -147,6 +147,12 @@
    "kartya": null
   },
   {
+   "kod": "coop_tisza-szuper-plusz",
+   "bolt": "Coop",
+   "valtozat": "Tisza – Szuper Plusz",
+   "kartya": null
+  },
+  {
    "kod": "coop_alfold-szuper-plusz",
    "bolt": "Coop",
    "valtozat": "Alföld – Szuper Plusz",
@@ -156,12 +162,6 @@
    "kod": "coop_eszak-kelet-szuper-plusz",
    "bolt": "Coop",
    "valtozat": "Észak-Kelet – Szuper Plusz",
-   "kartya": null
-  },
-  {
-   "kod": "coop_tisza-szuper-plusz",
-   "bolt": "Coop",
-   "valtozat": "Tisza – Szuper Plusz",
    "kartya": null
   }
  ],
@@ -175,13 +175,13 @@
    "utolso_nap": "2026-12-31",
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw49",
    "oldalak": 57,
-   "oldalak_kesz": 57,
-   "ajanlatok": 320,
-   "allapot": "kesz",
+   "oldalak_kesz": 56,
+   "ajanlatok": 313,
+   "allapot": "reszben",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw49_38144986.json",
-   "valtozat_szam": 3,
-   "lenyomat": "f20a61d3248d4ff9"
+   "valtozat_szam": 4,
+   "lenyomat": "25b66ce40df21f49"
   },
   {
    "az": "aldi_aldi-online-akcios-ujsag-2026-kw50_8954e94a",
@@ -226,13 +226,13 @@
    "utolso_nap": "2026-12-16",
    "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-50-het-2026/ar/0?lf=HHZ",
    "oldalak": 88,
-   "oldalak_kesz": 88,
-   "ajanlatok": 466,
-   "allapot": "kesz",
+   "oldalak_kesz": 84,
+   "ajanlatok": 444,
+   "allapot": "reszben",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-50-het-2026_8986e850.json",
-   "valtozat_szam": 2,
-   "lenyomat": "2d61823a3832462a"
+   "valtozat_szam": 3,
+   "lenyomat": "baa19479ce48d41c"
   },
   {
    "az": "lidl_ajandek-katalogus-49-het-2026_439beec0",
@@ -362,13 +362,13 @@
    "utolso_nap": "2026-12-09",
    "url": "https://www.spar.hu/ajanlatok/spar/261203-1-spar-szorolap",
    "oldalak": 51,
-   "oldalak_kesz": 51,
+   "oldalak_kesz": 50,
    "ajanlatok": 240,
-   "allapot": "kesz",
+   "allapot": "reszben",
    "miert": null,
    "fajl": "ujsag/spar_261203-1-spar-szorolap_89e5d237.json",
-   "valtozat_szam": 3,
-   "lenyomat": "6d64447b45993c31"
+   "valtozat_szam": 4,
+   "lenyomat": "4f1f841b08fc92b4"
   },
   {
    "az": "spar_261210-1-spar-szorolap_a8093381",
@@ -396,13 +396,13 @@
    "utolso_nap": "2026-12-09",
    "url": "https://www.spar.hu/ajanlatok/interspar/261203-2-interspar-szorolap",
    "oldalak": 47,
-   "oldalak_kesz": 47,
+   "oldalak_kesz": 46,
    "ajanlatok": 323,
-   "allapot": "kesz",
+   "allapot": "reszben",
    "miert": null,
    "fajl": "ujsag/spar_261203-2-interspar-szorolap_254d39da.json",
-   "valtozat_szam": 3,
-   "lenyomat": "9c9b730ddc36eae2"
+   "valtozat_szam": 4,
+   "lenyomat": "004ac7b009ff40e9"
   },
   {
    "az": "spar_261210-2-interspar-szorolap_4efab6af",
@@ -643,6 +643,23 @@
    "lenyomat": "b9724723bb020f8a"
   },
   {
+   "az": "tesco_tesco-ujsag-2026-12-10_4e0b5823",
+   "bolt_kod": "tesco_hipermarket",
+   "nev": "Tesco Hipermarket akciós újság",
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": null,
+   "url": "https://www.tesco.hu/akciok/katalogusok/hipermarket/tesco-ujsag-2026-12-10/1",
+   "oldalak": 42,
+   "oldalak_kesz": 0,
+   "ajanlatok": 0,
+   "allapot": "nincs_feldolgozva",
+   "miert": "meg_nincs_olvasva",
+   "fajl": null,
+   "valtozat_szam": 0,
+   "lenyomat": null
+  },
+  {
    "az": "tesco_tesco-ujsag-2026-12-03_4f95851e",
    "bolt_kod": "tesco_szupermarket",
    "nev": "Tesco Szupermarket akciós újság",
@@ -658,6 +675,23 @@
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-03_4f95851e.json",
    "valtozat_szam": 1,
    "lenyomat": "a28ba1dd8bbc49f8"
+  },
+  {
+   "az": "tesco_tesco-ujsag-2026-12-10_2253e122",
+   "bolt_kod": "tesco_szupermarket",
+   "nev": "Tesco Szupermarket akciós újság",
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": null,
+   "url": "https://www.tesco.hu/akciok/katalogusok/szupermarket/tesco-ujsag-2026-12-10/1",
+   "oldalak": 8,
+   "oldalak_kesz": 0,
+   "ajanlatok": 0,
+   "allapot": "nincs_feldolgozva",
+   "miert": "meg_nincs_olvasva",
+   "fajl": null,
+   "valtozat_szam": 0,
+   "lenyomat": null
   },
   {
    "az": "tesco_tesco-ujsag-2026-11-26_58bd5e07",
@@ -907,6 +941,27 @@
    "lenyomat": null
   },
   {
+   "az": "coop_coop-coop-szolnok-szorolap-2026-december_0f4fca2b",
+   "bolt_kod": "coop_tisza-abc-szuper",
+   "bolt_kodok": [
+    "coop_tisza-abc-szuper",
+    "coop_tisza-szuper-plusz"
+   ],
+   "nev": "Coop Szolnok/Eger és Vidéke (regionális szórólap)",
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": null,
+   "url": "https://katalogus.coop.hu/coop-coop-szolnok-szorolap-2026-december-2-het/",
+   "oldalak": 26,
+   "oldalak_kesz": 0,
+   "ajanlatok": 0,
+   "allapot": "nincs_feldolgozva",
+   "miert": "meg_nincs_olvasva",
+   "fajl": null,
+   "valtozat_szam": 0,
+   "lenyomat": null
+  },
+  {
    "az": "coop_coop-tisza-szorolap-2026-december-1-het-_4474039b",
    "bolt_kod": "coop_tisza-abc-szuper",
    "bolt_kodok": [
@@ -1078,6 +1133,23 @@
    "utolso_nap": null,
    "url": "https://katalogus.coop.hu/coop-tisza-szorolap-2026-december-2-het-szuper-plusz/",
    "oldalak": 16,
+   "oldalak_kesz": 0,
+   "ajanlatok": 0,
+   "allapot": "nincs_feldolgozva",
+   "miert": "meg_nincs_olvasva",
+   "fajl": null,
+   "valtozat_szam": 0,
+   "lenyomat": null
+  },
+  {
+   "az": "cba-prima_december-10-16_fd2534d0",
+   "bolt_kod": "cba-prima",
+   "nev": "Príma akciós újság",
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": null,
+   "url": "https://www.prima.hu/3d-flip-book/december-10-16/",
+   "oldalak": 0,
    "oldalak_kesz": 0,
    "ajanlatok": 0,
    "allapot": "nincs_feldolgozva",
