@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-08T21:58:19+01:00",
+ "frissitve": "2026-12-08T22:44:51+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -193,12 +193,12 @@
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw50",
    "oldalak": 71,
    "oldalak_kesz": 71,
-   "ajanlatok": 415,
+   "ajanlatok": 414,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw50_8954e94a.json",
-   "valtozat_szam": 1,
-   "lenyomat": "98bdf3ecfdb78621"
+   "valtozat_szam": 2,
+   "lenyomat": "98c668ed806fa5cf"
   },
   {
    "az": "lidl_akcios-ujsag-49-het-2026_a85188b6",
@@ -1150,13 +1150,13 @@
    "utolso_nap": "2026-12-16",
    "url": "https://www.prima.hu/3d-flip-book/december-10-16/",
    "oldalak": 12,
-   "oldalak_kesz": 0,
-   "ajanlatok": 0,
-   "allapot": "reszben",
+   "oldalak_kesz": 12,
+   "ajanlatok": 122,
+   "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/cba-prima_december-10-16_fd2534d0.json",
-   "valtozat_szam": 1,
-   "lenyomat": "964f41584950015d"
+   "valtozat_szam": 2,
+   "lenyomat": "6666611b56aa393b"
   },
   {
    "az": "cba-prima_v-cba-prima-op-december_41696f20",
