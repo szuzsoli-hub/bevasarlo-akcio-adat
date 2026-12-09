@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-09T09:43:08+01:00",
+ "frissitve": "2026-12-09T11:21:02+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -197,8 +197,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw50_8954e94a.json",
-   "valtozat_szam": 2,
-   "lenyomat": "98c668ed806fa5cf"
+   "valtozat_szam": 3,
+   "lenyomat": "4100f61eef8a0f2e"
   },
   {
    "az": "lidl_akcios-ujsag-49-het-2026_a85188b6",
@@ -367,8 +367,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261203-1-spar-szorolap_89e5d237.json",
-   "valtozat_szam": 5,
-   "lenyomat": "6d64447b45993c31"
+   "valtozat_szam": 6,
+   "lenyomat": "323a5cfe7631320a"
   },
   {
    "az": "spar_261210-1-spar-szorolap_a8093381",
@@ -401,8 +401,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261203-2-interspar-szorolap_254d39da.json",
-   "valtozat_szam": 5,
-   "lenyomat": "9c9b730ddc36eae2"
+   "valtozat_szam": 6,
+   "lenyomat": "e649f25d78f39893"
   },
   {
    "az": "spar_261210-2-interspar-szorolap_4efab6af",
@@ -418,8 +418,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261210-2-interspar-szorolap_4efab6af.json",
-   "valtozat_szam": 1,
-   "lenyomat": "1048bb20a9448113"
+   "valtozat_szam": 2,
+   "lenyomat": "445de25c563d8c07"
   },
   {
    "az": "spar_261203-4-spar-market-city-spar_7ca85fd4",
@@ -639,8 +639,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-03_021f7ce8.json",
-   "valtozat_szam": 2,
-   "lenyomat": "b9724723bb020f8a"
+   "valtozat_szam": 3,
+   "lenyomat": "778079b4e0a4ec6c"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-10_4e0b5823",
@@ -656,8 +656,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-10_4e0b5823.json",
-   "valtozat_szam": 2,
-   "lenyomat": "4a8bfd3216683880"
+   "valtozat_szam": 3,
+   "lenyomat": "5f93564abbc1e2ea"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-03_4f95851e",
@@ -707,8 +707,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-11-26_58bd5e07.json",
-   "valtozat_szam": 2,
-   "lenyomat": "0cdc32cbd9b9ea7f"
+   "valtozat_szam": 3,
+   "lenyomat": "e4fa05f91010d6ec"
   },
   {
    "az": "auchan_2026-12-03-12-09-heti-hipermarket-ajanla_20320cc7",
@@ -1155,8 +1155,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/cba-prima_december-10-16_fd2534d0.json",
-   "valtozat_szam": 3,
-   "lenyomat": "7a2ca4640c60e342"
+   "valtozat_szam": 4,
+   "lenyomat": "6dda624fd5cf6a59"
   },
   {
    "az": "cba-prima_v-cba-prima-op-december_41696f20",
@@ -1232,16 +1232,16 @@
    "nev": "Privát akciós újság",
    "tol": "2026-12-10",
    "ig": "2026-12-16",
-   "utolso_nap": null,
+   "utolso_nap": "2026-12-16",
    "url": "https://drive.google.com/file/d/1pwnxk8R0hDf9BkOCeSsJqNxB9KrldupQ/view?usp=sharing&v=p_20261210_20261216_page-0001",
-   "oldalak": 0,
-   "oldalak_kesz": 0,
-   "ajanlatok": 0,
-   "allapot": "nincs_feldolgozva",
-   "miert": "meg_nincs_olvasva",
-   "fajl": null,
-   "valtozat_szam": 0,
-   "lenyomat": null
+   "oldalak": 4,
+   "oldalak_kesz": 4,
+   "ajanlatok": 62,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/privat_view-v-p-20261210-20261216-page-0001_3b5ccde4.json",
+   "valtozat_szam": 1,
+   "lenyomat": "3c2619876f158929"
   },
   {
    "az": "privat_view-v-ph-20261210-20261216-page-0001_a50961f2",
@@ -1249,16 +1249,16 @@
    "nev": "Privát Déli vármegyék akciós újság",
    "tol": "2026-12-10",
    "ig": "2026-12-16",
-   "utolso_nap": null,
+   "utolso_nap": "2026-12-16",
    "url": "https://drive.google.com/file/d/1dC4E0gjhIqlBynNGXJ5OsGnjBIjz_dda/view?usp=sharing&v=ph_20261210_20261216_page-0001",
-   "oldalak": 0,
-   "oldalak_kesz": 0,
-   "ajanlatok": 0,
-   "allapot": "nincs_feldolgozva",
-   "miert": "meg_nincs_olvasva",
-   "fajl": null,
-   "valtozat_szam": 0,
-   "lenyomat": null
+   "oldalak": 4,
+   "oldalak_kesz": 4,
+   "ajanlatok": 47,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/privat_view-v-ph-20261210-20261216-page-0001_a50961f2.json",
+   "valtozat_szam": 1,
+   "lenyomat": "63d6add96aa2fc61"
   },
   {
    "az": "privat_view-v-privat-max-48-page-0001_09e75268",
@@ -1266,16 +1266,16 @@
    "nev": "Privát MAX akciós újság",
    "tol": "2026-12-10",
    "ig": "2026-12-16",
-   "utolso_nap": null,
+   "utolso_nap": "2026-12-16",
    "url": "https://drive.google.com/file/d/1tngho8myB-rFZEI4BLCW479DIMws0J9W/view?usp=sharing&v=Privat-MAx_48_page-0001",
-   "oldalak": 0,
-   "oldalak_kesz": 0,
-   "ajanlatok": 0,
-   "allapot": "nincs_feldolgozva",
-   "miert": "meg_nincs_olvasva",
-   "fajl": null,
-   "valtozat_szam": 0,
-   "lenyomat": null
+   "oldalak": 8,
+   "oldalak_kesz": 8,
+   "ajanlatok": 121,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/privat_view-v-privat-max-48-page-0001_09e75268.json",
+   "valtozat_szam": 1,
+   "lenyomat": "e1558993dde1d2e2"
   }
  ]
 }
