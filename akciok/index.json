@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-08T22:44:51+01:00",
+ "frissitve": "2026-12-09T09:43:08+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -1155,8 +1155,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/cba-prima_december-10-16_fd2534d0.json",
-   "valtozat_szam": 2,
-   "lenyomat": "6666611b56aa393b"
+   "valtozat_szam": 3,
+   "lenyomat": "7a2ca4640c60e342"
   },
   {
    "az": "cba-prima_v-cba-prima-op-december_41696f20",
@@ -1227,55 +1227,55 @@
    "lenyomat": "fd86ec7ab41499fb"
   },
   {
-   "az": "privat_view-v-p-20261203-20261209-page-0001_9825ce91",
+   "az": "privat_view-v-p-20261210-20261216-page-0001_3b5ccde4",
    "bolt_kod": "privat_privat",
    "nev": "Privát akciós újság",
-   "tol": "2026-12-03",
-   "ig": "2026-12-09",
-   "utolso_nap": "2026-12-09",
-   "url": "https://drive.google.com/file/d/1SFmc1siflNro5quKd-SZPOhHQ9ylmLDH/view?usp=sharing&v=p_20261203_20261209_page-0001",
-   "oldalak": 4,
-   "oldalak_kesz": 4,
-   "ajanlatok": 60,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/privat_view-v-p-20261203-20261209-page-0001_9825ce91.json",
-   "valtozat_szam": 1,
-   "lenyomat": "6ba24315d42fe580"
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": null,
+   "url": "https://drive.google.com/file/d/1pwnxk8R0hDf9BkOCeSsJqNxB9KrldupQ/view?usp=sharing&v=p_20261210_20261216_page-0001",
+   "oldalak": 0,
+   "oldalak_kesz": 0,
+   "ajanlatok": 0,
+   "allapot": "nincs_feldolgozva",
+   "miert": "meg_nincs_olvasva",
+   "fajl": null,
+   "valtozat_szam": 0,
+   "lenyomat": null
   },
   {
-   "az": "privat_view-v-privat-hansa-lanc-47-page-0001_78eb0f06",
+   "az": "privat_view-v-ph-20261210-20261216-page-0001_a50961f2",
    "bolt_kod": "privat_deli-varmegyek",
    "nev": "Privát Déli vármegyék akciós újság",
-   "tol": "2026-12-03",
-   "ig": "2026-12-09",
-   "utolso_nap": "2026-12-09",
-   "url": "https://drive.google.com/file/d/1GRppxh9EsRyiBanesRVPEln1nRLhMcyP/view?usp=sharing&v=Privat-hansa-lanc_47_page-0001",
-   "oldalak": 4,
-   "oldalak_kesz": 4,
-   "ajanlatok": 42,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/privat_view-v-privat-hansa-lanc-47-page-0001_78eb0f06.json",
-   "valtozat_szam": 1,
-   "lenyomat": "87cb5ae8378e8f83"
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": null,
+   "url": "https://drive.google.com/file/d/1dC4E0gjhIqlBynNGXJ5OsGnjBIjz_dda/view?usp=sharing&v=ph_20261210_20261216_page-0001",
+   "oldalak": 0,
+   "oldalak_kesz": 0,
+   "ajanlatok": 0,
+   "allapot": "nincs_feldolgozva",
+   "miert": "meg_nincs_olvasva",
+   "fajl": null,
+   "valtozat_szam": 0,
+   "lenyomat": null
   },
   {
-   "az": "privat_view-v-pm-20261203-20261209-compressed-p_f5a3d38f",
+   "az": "privat_view-v-privat-max-48-page-0001_09e75268",
    "bolt_kod": "privat_privat-max",
    "nev": "Privát MAX akciós újság",
-   "tol": "2026-12-03",
-   "ig": "2026-12-09",
-   "utolso_nap": "2026-12-09",
-   "url": "https://drive.google.com/file/d/1o9vVOXuA_aqS_2aJ9PYkT3a9NyiYZmFy/view?usp=sharing&v=pm_20261203_20261209_compressed_page-0001",
-   "oldalak": 8,
-   "oldalak_kesz": 8,
-   "ajanlatok": 109,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/privat_view-v-pm-20261203-20261209-compressed-p_f5a3d38f.json",
-   "valtozat_szam": 1,
-   "lenyomat": "1c9168316ae160c2"
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": null,
+   "url": "https://drive.google.com/file/d/1tngho8myB-rFZEI4BLCW479DIMws0J9W/view?usp=sharing&v=Privat-MAx_48_page-0001",
+   "oldalak": 0,
+   "oldalak_kesz": 0,
+   "ajanlatok": 0,
+   "allapot": "nincs_feldolgozva",
+   "miert": "meg_nincs_olvasva",
+   "fajl": null,
+   "valtozat_szam": 0,
+   "lenyomat": null
   }
  ]
 }
