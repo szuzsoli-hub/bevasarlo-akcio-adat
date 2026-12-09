@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-09T11:39:45+01:00",
+ "frissitve": "2026-12-09T15:09:27+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -176,12 +176,12 @@
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw49",
    "oldalak": 57,
    "oldalak_kesz": 57,
-   "ajanlatok": 321,
+   "ajanlatok": 323,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw49_38144986.json",
-   "valtozat_szam": 5,
-   "lenyomat": "991f20a12bbbfdeb"
+   "valtozat_szam": 6,
+   "lenyomat": "a50ba3f065a49cd7"
   },
   {
    "az": "aldi_aldi-online-akcios-ujsag-2026-kw50_8954e94a",
@@ -197,8 +197,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw50_8954e94a.json",
-   "valtozat_szam": 3,
-   "lenyomat": "4100f61eef8a0f2e"
+   "valtozat_szam": 4,
+   "lenyomat": "66cea3b42e29f638"
   },
   {
    "az": "lidl_akcios-ujsag-49-het-2026_a85188b6",
@@ -1193,21 +1193,21 @@
    "lenyomat": "45dc22ae1d590a30"
   },
   {
-   "az": "prima-szeged_prima-47-het-205x293mm-scpaper-v-2612021_bb658683",
+   "az": "prima-szeged_prima-47-het-205x293mm-scpaper-v-2612091_6ad5c54d",
    "bolt_kod": "prima-szeged",
    "nev": "Príma Szeged (Príma 5, Nova, Cédrus, Mórahalom)",
-   "tol": "2026-12-03",
-   "ig": "2026-12-09",
-   "utolso_nap": "2026-12-09",
-   "url": "https://issuu.com/dataedgekft/docs/prima_47_het_205x293mm_scpaper?v=261202111256",
-   "oldalak": 16,
-   "oldalak_kesz": 16,
-   "ajanlatok": 191,
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": "2026-12-16",
+   "url": "https://issuu.com/dataedgekft/docs/prima_47_het_205x293mm_scpaper?v=261209130047",
+   "oldalak": 12,
+   "oldalak_kesz": 12,
+   "ajanlatok": 143,
    "allapot": "kesz",
    "miert": null,
-   "fajl": "ujsag/prima-szeged_prima-47-het-205x293mm-scpaper-v-2612021_bb658683.json",
+   "fajl": "ujsag/prima-szeged_prima-47-het-205x293mm-scpaper-v-2612091_6ad5c54d.json",
    "valtozat_szam": 1,
-   "lenyomat": "aacceb8c36f95d85"
+   "lenyomat": "32f9ad8ff09f5d94"
   },
   {
    "az": "prima-szeged_p5-m-rahalom-2022-okt-ber-szorolap-v03-v_71041e61",
