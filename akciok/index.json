@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-10T15:11:24+01:00",
+ "frissitve": "2026-12-10T15:41:25+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -316,8 +316,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261210-1-spar-szorolap_a8093381.json",
-   "valtozat_szam": 4,
-   "lenyomat": "5af184134dd13727"
+   "valtozat_szam": 5,
+   "lenyomat": "cd2ce1ac81b25e59"
   },
   {
    "az": "spar_261210-2-interspar-szorolap_4efab6af",
@@ -333,8 +333,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261210-2-interspar-szorolap_4efab6af.json",
-   "valtozat_szam": 4,
-   "lenyomat": "76d6a5a85160f192"
+   "valtozat_szam": 5,
+   "lenyomat": "218ad00ca163da58"
   },
   {
    "az": "spar_261210-3-spar-market-city-spar_a92544ad",
@@ -499,12 +499,12 @@
    "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr50/2026-12-10-12-16-heti-hipermarket-ajanlataink/",
    "oldalak": 72,
    "oldalak_kesz": 72,
-   "ajanlatok": 645,
+   "ajanlatok": 641,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-10-12-16-heti-hipermarket-ajanla_0d5ed90b.json",
-   "valtozat_szam": 1,
-   "lenyomat": "80ec7189e87fcc6f"
+   "valtozat_szam": 2,
+   "lenyomat": "012fdefc17c34afc"
   },
   {
    "az": "auchan_2026-12-10-12-16-heti-szupermarket-ajanl_63a0ef91",
