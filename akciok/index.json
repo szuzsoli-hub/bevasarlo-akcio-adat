@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-10T15:45:25+01:00",
+ "frissitve": "2026-12-10T18:22:19+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -193,12 +193,12 @@
    "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-50-het-2026/ar/0?lf=HHZ",
    "oldalak": 88,
    "oldalak_kesz": 88,
-   "ajanlatok": 467,
+   "ajanlatok": 466,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-50-het-2026_8986e850.json",
-   "valtozat_szam": 5,
-   "lenyomat": "9032f82b3f586db4"
+   "valtozat_szam": 6,
+   "lenyomat": "f697badad00620fd"
   },
   {
    "az": "lidl_ajandek-katalogus-49-het-2026_439beec0",
@@ -522,6 +522,23 @@
    "fajl": "ujsag/auchan_2026-12-10-12-16-heti-szupermarket-ajanl_63a0ef91.json",
    "valtozat_szam": 1,
    "lenyomat": "8ac60eefa84a55f7"
+  },
+  {
+   "az": "auchan_2026-12-10-12-16-bor-ajanlataink_4c4dbe44",
+   "bolt_kod": "auchan_hipermarket",
+   "nev": "Auchan Bor ajánlataink",
+   "tol": "2026-12-10",
+   "ig": "2026-12-16",
+   "utolso_nap": "2026-12-16",
+   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/s50/2026-12-10-12-16-bor-ajanlataink/",
+   "oldalak": 8,
+   "oldalak_kesz": 8,
+   "ajanlatok": 37,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/auchan_2026-12-10-12-16-bor-ajanlataink_4c4dbe44.json",
+   "valtozat_szam": 1,
+   "lenyomat": "cade26bfa3e88a06"
   },
   {
    "az": "auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf",
