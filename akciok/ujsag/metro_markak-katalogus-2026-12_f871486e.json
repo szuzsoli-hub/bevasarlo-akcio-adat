@@ -1,0 +1,35 @@
+{
+ "forma": 1,
+ "az": "metro_markak-katalogus-2026-12_f871486e",
+ "bolt_kod": "metro",
+ "nev": "Metro Márkák katalógus",
+ "tol": "2026-12-01",
+ "ig": "2026-12-23",
+ "url": "https://katalogus.metro.hu/markak-katalogus-2026-12/page/1",
+ "oldalak": {
+  "8": {
+   "link": "https://katalogus.metro.hu/markak-katalogus-2026-12/page/8"
+  },
+  "26": {
+   "link": "https://katalogus.metro.hu/markak-katalogus-2026-12/page/26"
+  },
+  "30": {
+   "link": "https://katalogus.metro.hu/markak-katalogus-2026-12/page/30"
+  },
+  "32": {
+   "link": "https://katalogus.metro.hu/markak-katalogus-2026-12/page/32"
+  }
+ },
+ "ajanlatok": [
+  {"id":"metro_markak-katalogus-2026-12_f871486e-8-02","oldal":8,"nev":"DANONE ACTIVIA NATÚR KEFIR","marka":"Danone","csoport":"kefir","fajta":["natúr"],"kiszereles":"280 g/db","menny":0.28,"me":"kg","ar":519,"regi_ar":null,"szazalek":null,"egysegar":1854,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[{"fajta":"tobb_darabtol","ar":425,"kuszob":8,"szoveg":"8 db esetén 1 db","egysegar":1517.86,"egysegar_forras":"szamolt"},{"fajta":"tobb_darabtol","ar":459,"kuszob":4,"szoveg":"4 db esetén 1 db","egysegar":1639.29,"egysegar_forras":"szamolt"}],"tol":"2026-12-01","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"metro_markak-katalogus-2026-12_f871486e-8-03","oldal":8,"nev":"DANONE NATÚR JOGHURT","marka":"Danone","csoport":"joghurt","fajta":["natúr"],"kiszereles":"4x130 g/gyűjtő","menny":0.52,"me":"kg","ar":519,"regi_ar":null,"szazalek":null,"egysegar":998,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[{"fajta":"tobb_darabtol","ar":469,"kuszob":4,"szoveg":"4 db esetén 1 db","egysegar":901.92,"egysegar_forras":"szamolt"}],"tol":"2026-12-01","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"metro_markak-katalogus-2026-12_f871486e-8-04","oldal":8,"nev":"DANONE Joghurt","marka":"Danone","csoport":"joghurt","fajta":[],"kiszereles":"4x125 g/gyűjtő","menny":0.5,"me":"kg","ar":581,"regi_ar":null,"szazalek":null,"egysegar":1162,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[{"fajta":"tobb_darabtol","ar":569,"kuszob":6,"szoveg":"6 gyűjtő esetén 1 gyűjtő","egysegar":1138,"egysegar_forras":"szamolt"}],"tol":"2026-12-01","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"metro_markak-katalogus-2026-12_f871486e-8-05","oldal":8,"nev":"DANONE OIKOS GÖRÖG JOGHURT","marka":"Danone","csoport":"görög joghurt","fajta":["többféle"],"kiszereles":"4x125 g/gyűjtő","menny":0.5,"me":"kg","ar":849,"regi_ar":null,"szazalek":null,"egysegar":1698,"egysegar_alap":"kg","egysegar_forras":"kiirt","feltetelek":[{"fajta":"tobb_darabtol","ar":719,"kuszob":4,"szoveg":"4 gyűjtő esetén 1 gyűjtő","egysegar":1438,"egysegar_forras":"szamolt"},{"fajta":"tobb_darabtol","ar":779,"kuszob":2,"szoveg":"2 gyűjtő esetén 1 gyűjtő","egysegar":1558,"egysegar_forras":"szamolt"}],"tol":"2026-12-01","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"metro_markak-katalogus-2026-12_f871486e-26-02","oldal":26,"nev":"Kofa Sansa olívaolaj","marka":"Kofa","csoport":"olívaolaj","fajta":["Sansa"],"kiszereles":"5 l/db","menny":5,"me":"l","ar":7999,"regi_ar":null,"szazalek":null,"egysegar":1600,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-01","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"metro_markak-katalogus-2026-12_f871486e-30-01","oldal":30,"nev":"Szentkirályi Immuno ásványvíz","marka":"Szentkirályi","csoport":"ásványvíz","fajta":["többféle"],"kiszereles":"0,7 l/db","menny":0.7,"me":"l","ar":429,"regi_ar":null,"szazalek":null,"egysegar":613,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[{"fajta":"tobb_darabtol","ar":329,"kuszob":24,"szoveg":"24 db esetén 1 db","egysegar":470,"egysegar_forras":"szamolt"},{"fajta":"tobb_darabtol","ar":369,"kuszob":12,"szoveg":"12 db esetén 1 db","egysegar":527.14,"egysegar_forras":"szamolt"}],"tol":"2026-12-01","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"metro_markak-katalogus-2026-12_f871486e-30-04","oldal":30,"nev":"Theodora Calcia Plus ásványvíz","marka":"Theodora","csoport":"ásványvíz","fajta":["többféle"],"kiszereles":"0,7 l/db","menny":0.7,"me":"l","ar":399,"regi_ar":null,"szazalek":null,"egysegar":570,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[{"fajta":"tobb_darabtol","ar":249,"kuszob":24,"szoveg":"24 db esetén 1 db","egysegar":355.71,"egysegar_forras":"szamolt"},{"fajta":"tobb_darabtol","ar":299,"kuszob":12,"szoveg":"12 db esetén 1 db","egysegar":427.14,"egysegar_forras":"szamolt"}],"tol":"2026-12-01","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"metro_markak-katalogus-2026-12_f871486e-30-06","oldal":30,"nev":"Emese szénsavas üdítőital","marka":"Emese","csoport":"szénsavas üdítőital","fajta":["többféle"],"kiszereles":"2 l/db","menny":2,"me":"l","ar":189,"regi_ar":null,"szazalek":null,"egysegar":95,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[],"tol":"2026-12-01","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"metro_markak-katalogus-2026-12_f871486e-32-01","oldal":32,"nev":"HOHES C gyümölcslé","marka":"HOHES C","csoport":"gyümölcslé","fajta":["többféle"],"kiszereles":"1 l/db","menny":1,"me":"l","ar":899,"regi_ar":null,"szazalek":null,"egysegar":899,"egysegar_alap":"l","egysegar_forras":"szamolt","feltetelek":[{"fajta":"tobb_darabtol","ar":699,"kuszob":4,"szoveg":"4 db esetén 1 db","egysegar":699,"egysegar_forras":"szamolt"},{"fajta":"tobb_darabtol","ar":649,"kuszob":8,"szoveg":"8 db esetén 1 db","egysegar":649,"egysegar_forras":"szamolt"}],"tol":"2026-12-01","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false},
+  {"id":"metro_markak-katalogus-2026-12_f871486e-32-06","oldal":32,"nev":"Sconto gyümölcsital","marka":"Sconto","csoport":"gyümölcsital","fajta":["alma, multivitamin, alma-körte, kaktuszfüge vagy őszibarack"],"kiszereles":"2 l/db","menny":2,"me":"l","ar":379,"regi_ar":null,"szazalek":null,"egysegar":190,"egysegar_alap":"l","egysegar_forras":"kiirt","feltetelek":[{"fajta":"tobb_darabtol","ar":259,"kuszob":12,"szoveg":"12 db esetén 1 db","egysegar":129.5,"egysegar_forras":"szamolt"},{"fajta":"tobb_darabtol","ar":229,"kuszob":24,"szoveg":"24 db esetén 1 db","egysegar":114.5,"egysegar_forras":"szamolt"}],"tol":"2026-12-01","ig":"2026-12-23","ell":"szoveg","jel":null,"ig_kiirt":false}
+ ]
+}
