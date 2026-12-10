@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-10T20:44:38+01:00",
+ "frissitve": "2026-12-11T00:36:01+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -589,13 +589,13 @@
    "utolso_nap": "2026-12-31",
    "url": "https://katalogus.metro.hu/elelmiszer-es-szezonalis-ajanlataink-kiskereskedoknek-2026-12/page/1",
    "oldalak": 47,
-   "oldalak_kesz": 1,
-   "ajanlatok": 23,
-   "allapot": "reszben",
+   "oldalak_kesz": 47,
+   "ajanlatok": 288,
+   "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_elelmiszer-es-szezonalis-ajanlataink-kis_65d4f284.json",
-   "valtozat_szam": 1,
-   "lenyomat": "62ce516930dda77e"
+   "valtozat_szam": 2,
+   "lenyomat": "ea7251314f05a2fb"
   },
   {
    "az": "metro_markak-katalogus-2026-12_f871486e",
@@ -606,13 +606,13 @@
    "utolso_nap": "2026-12-23",
    "url": "https://katalogus.metro.hu/markak-katalogus-2026-12/page/1",
    "oldalak": 42,
-   "oldalak_kesz": 0,
-   "ajanlatok": 10,
-   "allapot": "reszben",
+   "oldalak_kesz": 42,
+   "ajanlatok": 378,
+   "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_markak-katalogus-2026-12_f871486e.json",
-   "valtozat_szam": 1,
-   "lenyomat": "d0fe2e40a5468e6b"
+   "valtozat_szam": 2,
+   "lenyomat": "3f14ff9732e81d96"
   },
   {
    "az": "metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf",
@@ -623,13 +623,13 @@
    "utolso_nap": "2026-12-31",
    "url": "https://katalogus.metro.hu/nagyajanlatok-kiskereskedoknek-2026-12/page/1",
    "oldalak": 16,
-   "oldalak_kesz": 0,
-   "ajanlatok": 26,
-   "allapot": "reszben",
+   "oldalak_kesz": 16,
+   "ajanlatok": 229,
+   "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf.json",
-   "valtozat_szam": 1,
-   "lenyomat": "9b4b40335cf2aafc"
+   "valtozat_szam": 2,
+   "lenyomat": "f405d8b206377ff7"
   },
   {
    "az": "metro_unnepi-italok-katalogus-2026-12_df776be3",
@@ -637,16 +637,16 @@
    "nev": "Metro Ünnepi italok",
    "tol": "2026-12-01",
    "ig": "2026-12-31",
-   "utolso_nap": null,
+   "utolso_nap": "2026-12-31",
    "url": "https://katalogus.metro.hu/unnepi-italok-katalogus-2026-12/page/1",
-   "oldalak": 0,
-   "oldalak_kesz": 0,
-   "ajanlatok": 0,
-   "allapot": "nincs_feldolgozva",
-   "miert": "meg_nincs_olvasva",
-   "fajl": null,
-   "valtozat_szam": 0,
-   "lenyomat": null
+   "oldalak": 27,
+   "oldalak_kesz": 27,
+   "ajanlatok": 180,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/metro_unnepi-italok-katalogus-2026-12_df776be3.json",
+   "valtozat_szam": 1,
+   "lenyomat": "4812b3120fa88c2a"
   },
   {
    "az": "metro_unnepi-katalogus-2026-12_4a47704e",
@@ -654,16 +654,16 @@
    "nev": "Metro Ünnepi katalógus",
    "tol": "2026-12-01",
    "ig": "2026-12-31",
-   "utolso_nap": null,
+   "utolso_nap": "2026-12-31",
    "url": "https://katalogus.metro.hu/unnepi-katalogus-2026-12/page/1",
-   "oldalak": 0,
-   "oldalak_kesz": 0,
-   "ajanlatok": 0,
-   "allapot": "nincs_feldolgozva",
-   "miert": "meg_nincs_olvasva",
-   "fajl": null,
-   "valtozat_szam": 0,
-   "lenyomat": null
+   "oldalak": 55,
+   "oldalak_kesz": 55,
+   "ajanlatok": 360,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/metro_unnepi-katalogus-2026-12_4a47704e.json",
+   "valtozat_szam": 1,
+   "lenyomat": "9126201f1f26df41"
   },
   {
    "az": "coop_coop-alfold-szorolap-2026-december-2-het_0031e988",
