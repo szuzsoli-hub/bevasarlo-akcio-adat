@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-10T08:40:56+01:00",
+ "frissitve": "2026-12-10T15:11:24+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -176,12 +176,12 @@
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw50",
    "oldalak": 71,
    "oldalak_kesz": 71,
-   "ajanlatok": 414,
+   "ajanlatok": 411,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw50_8954e94a.json",
-   "valtozat_szam": 4,
-   "lenyomat": "66cea3b42e29f638"
+   "valtozat_szam": 5,
+   "lenyomat": "3a17f0abfc31f17e"
   },
   {
    "az": "lidl_akcios-ujsag-50-het-2026_8986e850",
@@ -197,8 +197,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-50-het-2026_8986e850.json",
-   "valtozat_szam": 4,
-   "lenyomat": "3ff32a9e9f4c91ff"
+   "valtozat_szam": 5,
+   "lenyomat": "9032f82b3f586db4"
   },
   {
    "az": "lidl_ajandek-katalogus-49-het-2026_439beec0",
@@ -310,14 +310,14 @@
    "ig": "2026-12-16",
    "utolso_nap": "2026-12-16",
    "url": "https://www.spar.hu/ajanlatok/spar/261210-1-spar-szorolap",
-   "oldalak": 28,
-   "oldalak_kesz": 28,
-   "ajanlatok": 215,
+   "oldalak": 54,
+   "oldalak_kesz": 54,
+   "ajanlatok": 248,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261210-1-spar-szorolap_a8093381.json",
-   "valtozat_szam": 3,
-   "lenyomat": "741300a0bb92ecd5"
+   "valtozat_szam": 4,
+   "lenyomat": "5af184134dd13727"
   },
   {
    "az": "spar_261210-2-interspar-szorolap_4efab6af",
@@ -327,14 +327,14 @@
    "ig": "2026-12-16",
    "utolso_nap": "2026-12-16",
    "url": "https://www.spar.hu/ajanlatok/interspar/261210-2-interspar-szorolap",
-   "oldalak": 24,
-   "oldalak_kesz": 24,
-   "ajanlatok": 294,
+   "oldalak": 50,
+   "oldalak_kesz": 50,
+   "ajanlatok": 327,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261210-2-interspar-szorolap_4efab6af.json",
-   "valtozat_szam": 3,
-   "lenyomat": "8284e437f1733682"
+   "valtozat_szam": 4,
+   "lenyomat": "76d6a5a85160f192"
   },
   {
    "az": "spar_261210-3-spar-market-city-spar_a92544ad",
@@ -495,16 +495,16 @@
    "nev": "Auchan heti Hipermarket ajánlataink",
    "tol": "2026-12-10",
    "ig": "2026-12-16",
-   "utolso_nap": null,
+   "utolso_nap": "2026-12-16",
    "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr50/2026-12-10-12-16-heti-hipermarket-ajanlataink/",
-   "oldalak": 0,
-   "oldalak_kesz": 0,
-   "ajanlatok": 0,
-   "allapot": "nincs_feldolgozva",
-   "miert": "meg_nincs_olvasva",
-   "fajl": null,
-   "valtozat_szam": 0,
-   "lenyomat": null
+   "oldalak": 72,
+   "oldalak_kesz": 72,
+   "ajanlatok": 645,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/auchan_2026-12-10-12-16-heti-hipermarket-ajanla_0d5ed90b.json",
+   "valtozat_szam": 1,
+   "lenyomat": "80ec7189e87fcc6f"
   },
   {
    "az": "auchan_2026-12-10-12-16-heti-szupermarket-ajanl_63a0ef91",
@@ -512,16 +512,16 @@
    "nev": "Auchan heti Szupermarket ajánlataink",
    "tol": "2026-12-10",
    "ig": "2026-12-16",
-   "utolso_nap": null,
+   "utolso_nap": "2026-12-16",
    "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr50/2026-12-10-12-16-heti-szupermarket-ajanlataink/",
-   "oldalak": 0,
-   "oldalak_kesz": 0,
-   "ajanlatok": 0,
-   "allapot": "nincs_feldolgozva",
-   "miert": "meg_nincs_olvasva",
-   "fajl": null,
-   "valtozat_szam": 0,
-   "lenyomat": null
+   "oldalak": 16,
+   "oldalak_kesz": 16,
+   "ajanlatok": 146,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/auchan_2026-12-10-12-16-heti-szupermarket-ajanl_63a0ef91.json",
+   "valtozat_szam": 1,
+   "lenyomat": "8ac60eefa84a55f7"
   },
   {
    "az": "auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf",
