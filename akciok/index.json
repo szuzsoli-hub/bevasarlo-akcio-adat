@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-11T00:36:01+01:00",
+ "frissitve": "2026-12-12T11:55:31+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -182,12 +182,29 @@
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw50",
    "oldalak": 71,
    "oldalak_kesz": 71,
-   "ajanlatok": 411,
+   "ajanlatok": 408,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw50_8954e94a.json",
-   "valtozat_szam": 5,
-   "lenyomat": "3a17f0abfc31f17e"
+   "valtozat_szam": 6,
+   "lenyomat": "56d11fcac1ae3a26"
+  },
+  {
+   "az": "aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a",
+   "bolt_kod": "aldi",
+   "nev": "ALDI akciós újság",
+   "tol": "2026-12-17",
+   "ig": "2026-12-23",
+   "utolso_nap": "2026-12-31",
+   "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw51",
+   "oldalak": 63,
+   "oldalak_kesz": 63,
+   "ajanlatok": 356,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a.json",
+   "valtozat_szam": 1,
+   "lenyomat": "6f3db3523631e726"
   },
   {
    "az": "lidl_akcios-ujsag-50-het-2026_8986e850",
@@ -199,12 +216,29 @@
    "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-50-het-2026/ar/0?lf=HHZ",
    "oldalak": 88,
    "oldalak_kesz": 88,
-   "ajanlatok": 466,
+   "ajanlatok": 465,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-50-het-2026_8986e850.json",
-   "valtozat_szam": 6,
-   "lenyomat": "f697badad00620fd"
+   "valtozat_szam": 7,
+   "lenyomat": "2b774a55708a1c11"
+  },
+  {
+   "az": "lidl_akcios-ujsag-51-het-2026_3604676a",
+   "bolt_kod": "lidl",
+   "nev": "Lidl akciós újság",
+   "tol": "2026-12-17",
+   "ig": "2026-12-23",
+   "utolso_nap": "2026-12-23",
+   "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-51-het-2026/ar/0?lf=HHZ",
+   "oldalak": 70,
+   "oldalak_kesz": 70,
+   "ajanlatok": 361,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/lidl_akcios-ujsag-51-het-2026_3604676a.json",
+   "valtozat_szam": 1,
+   "lenyomat": "f91dd3dca53c0bd6"
   },
   {
    "az": "lidl_ajandek-katalogus-49-het-2026_439beec0",
@@ -292,6 +326,23 @@
    "lenyomat": "d7b1f9d4c5944ae7"
   },
   {
+   "az": "lidl_regionalis-akciok-debrecen-gizella-utca-_2f435253",
+   "bolt_kod": "lidl",
+   "nev": "Lidl regionális akciók – Debrecen",
+   "tol": "2026-12-17",
+   "ig": "2026-12-20",
+   "utolso_nap": "2026-12-20",
+   "url": "https://www.lidl.hu/l/hu/ujsag/regionalis-akciok-debrecen-gizella-utca-51het/ar/0?lf=HHZ",
+   "oldalak": 4,
+   "oldalak_kesz": 4,
+   "ajanlatok": 22,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/lidl_regionalis-akciok-debrecen-gizella-utca-_2f435253.json",
+   "valtozat_szam": 1,
+   "lenyomat": "ab5eed4d9fb56db3"
+  },
+  {
    "az": "penny_45625_dda2604d",
    "bolt_kod": "penny",
    "nev": "Penny reklámújság",
@@ -307,6 +358,23 @@
    "fajl": "ujsag/penny_45625_dda2604d.json",
    "valtozat_szam": 1,
    "lenyomat": "bf979b7bf27a14ba"
+  },
+  {
+   "az": "penny_202651184233_e2619dc4",
+   "bolt_kod": "penny",
+   "nev": "Penny reklámújság",
+   "tol": "2026-12-17",
+   "ig": "2026-12-27",
+   "utolso_nap": "2026-12-27",
+   "url": "https://files.rewe.co.at/PennyIntLeaflet/HU/202651184233/",
+   "oldalak": 46,
+   "oldalak_kesz": 46,
+   "ajanlatok": 357,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/penny_202651184233_e2619dc4.json",
+   "valtozat_szam": 1,
+   "lenyomat": "34391c0aada4ae8f"
   },
   {
    "az": "spar_261210-1-spar-szorolap_a8093381",
@@ -326,6 +394,23 @@
    "lenyomat": "cd2ce1ac81b25e59"
   },
   {
+   "az": "spar_261217-1-spar-szorolap_88ab2459",
+   "bolt_kod": "spar_spar",
+   "nev": "SPAR szórólap",
+   "tol": "2026-12-17",
+   "ig": "2026-12-28",
+   "utolso_nap": "2026-12-28",
+   "url": "https://www.spar.hu/ajanlatok/spar/261217-1-spar-szorolap-p",
+   "oldalak": 32,
+   "oldalak_kesz": 32,
+   "ajanlatok": 244,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_261217-1-spar-szorolap_88ab2459.json",
+   "valtozat_szam": 1,
+   "lenyomat": "759fdca8320e56c8"
+  },
+  {
    "az": "spar_261210-2-interspar-szorolap_4efab6af",
    "bolt_kod": "spar_interspar",
    "nev": "INTERSPAR szórólap",
@@ -343,6 +428,23 @@
    "lenyomat": "218ad00ca163da58"
   },
   {
+   "az": "spar_261217-2-interspar-szorolap_064db969",
+   "bolt_kod": "spar_interspar",
+   "nev": "INTERSPAR szórólap",
+   "tol": "2026-12-17",
+   "ig": "2026-12-28",
+   "utolso_nap": "2026-12-28",
+   "url": "https://www.spar.hu/ajanlatok/interspar/261217-2-interspar-szorolap-p",
+   "oldalak": 28,
+   "oldalak_kesz": 28,
+   "ajanlatok": 347,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_261217-2-interspar-szorolap_064db969.json",
+   "valtozat_szam": 1,
+   "lenyomat": "0b2e872e0bb56bf5"
+  },
+  {
    "az": "spar_261210-3-spar-market-city-spar_a92544ad",
    "bolt_kod": "spar_spar-market",
    "nev": "SPAR market és City SPAR szórólap",
@@ -358,6 +460,23 @@
    "fajl": "ujsag/spar_261210-3-spar-market-city-spar_a92544ad.json",
    "valtozat_szam": 2,
    "lenyomat": "f1c3d37ff773fbce"
+  },
+  {
+   "az": "spar_261217-3-spar-market-city-spar_cacea86b",
+   "bolt_kod": "spar_spar-market",
+   "nev": "SPAR market és City SPAR szórólap",
+   "tol": "2026-12-17",
+   "ig": "2026-12-28",
+   "utolso_nap": "2026-12-28",
+   "url": "https://www.spar.hu/ajanlatok/spar-market/261217-3-spar-market-city-spar",
+   "oldalak": 3,
+   "oldalak_kesz": 3,
+   "ajanlatok": 20,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_261217-3-spar-market-city-spar_cacea86b.json",
+   "valtozat_szam": 1,
+   "lenyomat": "4cf9c0165581ae88"
   },
   {
    "az": "spar_261118-1-ajandek-katalogus-2_84de05fe",
@@ -426,6 +545,23 @@
    "fajl": "ujsag/spar_261210-4-city-spar-bp-fehervari-ut-uzlet_b0a4b80c.json",
    "valtozat_szam": 1,
    "lenyomat": "a893cee079f6a4b2"
+  },
+  {
+   "az": "spar_261217-4-spar-market-bp-xxi-kossuth-utca_d05aa073",
+   "bolt_kod": "spar_spar-market",
+   "nev": "SPAR market Budapest XXI., Kossuth u. – megújult üzlet",
+   "tol": "2026-12-17",
+   "ig": "2026-12-28",
+   "utolso_nap": "2026-12-28",
+   "url": "https://www.spar.hu/ajanlatok/spar-market/261217-4-spar-market-bp-xxi-kossuth-utca-szorolap",
+   "oldalak": 2,
+   "oldalak_kesz": 2,
+   "ajanlatok": 18,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_261217-4-spar-market-bp-xxi-kossuth-utca_d05aa073.json",
+   "valtozat_szam": 1,
+   "lenyomat": "ba2118b6dbb2499b"
   },
   {
    "az": "spar_261210-5-spar-market-nagykapornak-zalalo_4bd05c88",
