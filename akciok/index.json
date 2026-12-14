@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-14T08:56:18+01:00",
+ "frissitve": "2026-12-14T11:27:46+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -200,12 +200,12 @@
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw50",
    "oldalak": 71,
    "oldalak_kesz": 71,
-   "ajanlatok": 408,
+   "ajanlatok": 405,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw50_8954e94a.json",
-   "valtozat_szam": 6,
-   "lenyomat": "56d11fcac1ae3a26"
+   "valtozat_szam": 7,
+   "lenyomat": "4cad4f3c5a46c7eb"
   },
   {
    "az": "aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a",
@@ -825,8 +825,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-alfold-szorolap-2026-december-3-4-h_0d82fb85.json",
-   "valtozat_szam": 1,
-   "lenyomat": "376926b3ec24b073"
+   "valtozat_szam": 2,
+   "lenyomat": "bbf2847b4eb7e3f1"
   },
   {
    "az": "coop_coop-eszak-kelet-szorolap-2026-december-_27fcad75",
@@ -847,8 +847,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-eszak-kelet-szorolap-2026-december-_27fcad75.json",
-   "valtozat_szam": 1,
-   "lenyomat": "efb4326ae1a52106"
+   "valtozat_szam": 2,
+   "lenyomat": "3330b67dfd797c20"
   },
   {
    "az": "coop_coop-eszak-kelet-szorolap-2026-december-_ac2a880c",
@@ -887,8 +887,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-hetforras-szorolap-2026-december-3-_934709d8.json",
-   "valtozat_szam": 1,
-   "lenyomat": "3dea8d4df351d6c6"
+   "valtozat_szam": 2,
+   "lenyomat": "412fdcf6a7e155d2"
   },
   {
    "az": "coop_coop-mecsek-szorolap-2026-december-3-4-h_28bbe079",
@@ -908,8 +908,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-mecsek-szorolap-2026-december-3-4-h_28bbe079.json",
-   "valtozat_szam": 1,
-   "lenyomat": "eadc4bead0578fb0"
+   "valtozat_szam": 2,
+   "lenyomat": "7730ee08a331b48f"
   },
   {
    "az": "coop_coop-nyirzem-szorolap-2026-december-3-4-_d67277d9",
@@ -1013,8 +1013,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-3-het-_989f5a82.json",
-   "valtozat_szam": 1,
-   "lenyomat": "bcfa290b0a154943"
+   "valtozat_szam": 2,
+   "lenyomat": "87fb7b87e36229c5"
   },
   {
    "az": "coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5",
