@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-15T05:55:52+01:00",
+ "frissitve": "2026-12-15T11:16:44+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -221,8 +221,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a.json",
-   "valtozat_szam": 2,
-   "lenyomat": "4dcd24e77d0e6132"
+   "valtozat_szam": 3,
+   "lenyomat": "f6006f83ed30d7ef"
   },
   {
    "az": "lidl_akcios-ujsag-50-het-2026_8986e850",
@@ -391,8 +391,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-1-spar-szorolap_88ab2459.json",
-   "valtozat_szam": 1,
-   "lenyomat": "759fdca8320e56c8"
+   "valtozat_szam": 2,
+   "lenyomat": "ce036f40f3291648"
   },
   {
    "az": "spar_261210-2-interspar-szorolap_4efab6af",
@@ -425,8 +425,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-2-interspar-szorolap_064db969.json",
-   "valtozat_szam": 1,
-   "lenyomat": "0b2e872e0bb56bf5"
+   "valtozat_szam": 2,
+   "lenyomat": "1a47632ea6857f75"
   },
   {
    "az": "spar_261210-3-spar-market-city-spar_a92544ad",
