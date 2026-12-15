@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-15T11:16:44+01:00",
+ "frissitve": "2026-12-15T20:56:45+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -221,8 +221,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a.json",
-   "valtozat_szam": 3,
-   "lenyomat": "f6006f83ed30d7ef"
+   "valtozat_szam": 4,
+   "lenyomat": "7d872bced0a7de37"
   },
   {
    "az": "lidl_akcios-ujsag-50-het-2026_8986e850",
@@ -255,8 +255,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-51-het-2026_3604676a.json",
-   "valtozat_szam": 3,
-   "lenyomat": "6b2acdf53d8f57e3"
+   "valtozat_szam": 4,
+   "lenyomat": "d9d856142d143108"
   },
   {
    "az": "lidl_ajandek-katalogus-49-het-2026_439beec0",
@@ -1253,55 +1253,55 @@
    "lenyomat": "fd86ec7ab41499fb"
   },
   {
-   "az": "privat_view-v-p-20261210-20261216-page-0001_3b5ccde4",
+   "az": "privat_view-v-kepernyofoto-2026-12-15-14-30-46_d1dfc7b6",
    "bolt_kod": "privat_privat",
    "nev": "Privát akciós újság",
-   "tol": "2026-12-10",
-   "ig": "2026-12-16",
-   "utolso_nap": "2026-12-16",
-   "url": "https://drive.google.com/file/d/1pwnxk8R0hDf9BkOCeSsJqNxB9KrldupQ/view?usp=sharing&v=p_20261210_20261216_page-0001",
+   "tol": "2026-12-17",
+   "ig": "2026-12-31",
+   "utolso_nap": "2026-12-31",
+   "url": "https://drive.google.com/file/d/16BXdgmoB2nDGbhZI04t5MEaYDXlAC1QW/view?usp=sharing&v=Kepernyofoto-2026-12-15-14_30_46",
    "oldalak": 4,
    "oldalak_kesz": 4,
-   "ajanlatok": 62,
+   "ajanlatok": 61,
    "allapot": "kesz",
    "miert": null,
-   "fajl": "ujsag/privat_view-v-p-20261210-20261216-page-0001_3b5ccde4.json",
+   "fajl": "ujsag/privat_view-v-kepernyofoto-2026-12-15-14-30-46_d1dfc7b6.json",
    "valtozat_szam": 1,
-   "lenyomat": "3c2619876f158929"
+   "lenyomat": "ca98e5b65a57361d"
   },
   {
-   "az": "privat_view-v-ph-20261210-20261216-page-0001_a50961f2",
+   "az": "privat_view-v-kepernyofoto-2026-12-15-14-31-51-_d1984225",
    "bolt_kod": "privat_deli-varmegyek",
    "nev": "Privát Déli vármegyék akciós újság",
-   "tol": "2026-12-10",
-   "ig": "2026-12-16",
-   "utolso_nap": "2026-12-16",
-   "url": "https://drive.google.com/file/d/1dC4E0gjhIqlBynNGXJ5OsGnjBIjz_dda/view?usp=sharing&v=ph_20261210_20261216_page-0001",
+   "tol": "2026-12-17",
+   "ig": "2026-12-31",
+   "utolso_nap": "2026-12-31",
+   "url": "https://drive.google.com/file/d/1d3NK7_Se3BShWE83xQ5gbqECzuemWVoZ/view?usp=sharing&v=Kepernyofoto-2026-12-15-14_31_51-1",
    "oldalak": 4,
    "oldalak_kesz": 4,
-   "ajanlatok": 47,
+   "ajanlatok": 61,
    "allapot": "kesz",
    "miert": null,
-   "fajl": "ujsag/privat_view-v-ph-20261210-20261216-page-0001_a50961f2.json",
+   "fajl": "ujsag/privat_view-v-kepernyofoto-2026-12-15-14-31-51-_d1984225.json",
    "valtozat_szam": 1,
-   "lenyomat": "63d6add96aa2fc61"
+   "lenyomat": "6d44c40c3bc1a9f2"
   },
   {
-   "az": "privat_view-v-privat-max-48-page-0001_09e75268",
+   "az": "privat_view-v-kepernyofoto-2026-12-15-14-29-37_dd728dd3",
    "bolt_kod": "privat_privat-max",
    "nev": "Privát MAX akciós újság",
-   "tol": "2026-12-10",
-   "ig": "2026-12-16",
-   "utolso_nap": "2026-12-16",
-   "url": "https://drive.google.com/file/d/1tngho8myB-rFZEI4BLCW479DIMws0J9W/view?usp=sharing&v=Privat-MAx_48_page-0001",
-   "oldalak": 8,
-   "oldalak_kesz": 8,
-   "ajanlatok": 121,
+   "tol": "2026-12-17",
+   "ig": "2026-12-31",
+   "utolso_nap": "2026-12-31",
+   "url": "https://drive.google.com/file/d/1vCERkNPasv0FkL22Dw12-m1Z6p-G4lk1/view?usp=sharing&v=Kepernyofoto-2026-12-15-14_29_37",
+   "oldalak": 12,
+   "oldalak_kesz": 12,
+   "ajanlatok": 142,
    "allapot": "kesz",
    "miert": null,
-   "fajl": "ujsag/privat_view-v-privat-max-48-page-0001_09e75268.json",
+   "fajl": "ujsag/privat_view-v-kepernyofoto-2026-12-15-14-29-37_dd728dd3.json",
    "valtozat_szam": 1,
-   "lenyomat": "e1558993dde1d2e2"
+   "lenyomat": "7f5ee596477775cf"
   }
  ]
 }
