@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-15T20:56:45+01:00",
+ "frissitve": "2026-12-16T16:17:20+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -217,12 +217,12 @@
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw51",
    "oldalak": 63,
    "oldalak_kesz": 63,
-   "ajanlatok": 356,
+   "ajanlatok": 352,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a.json",
-   "valtozat_szam": 4,
-   "lenyomat": "7d872bced0a7de37"
+   "valtozat_szam": 5,
+   "lenyomat": "0631a8c2826ad32b"
   },
   {
    "az": "lidl_akcios-ujsag-50-het-2026_8986e850",
@@ -682,23 +682,6 @@
    "fajl": "ujsag/auchan_2026-12-10-12-16-heti-szupermarket-ajanl_63a0ef91.json",
    "valtozat_szam": 1,
    "lenyomat": "8ac60eefa84a55f7"
-  },
-  {
-   "az": "auchan_2026-12-10-12-16-bor-ajanlataink_4c4dbe44",
-   "bolt_kod": "auchan_hipermarket",
-   "nev": "Auchan Bor ajánlataink",
-   "tol": "2026-12-10",
-   "ig": "2026-12-16",
-   "utolso_nap": "2026-12-16",
-   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/s50/2026-12-10-12-16-bor-ajanlataink/",
-   "oldalak": 8,
-   "oldalak_kesz": 8,
-   "ajanlatok": 37,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/auchan_2026-12-10-12-16-bor-ajanlataink_4c4dbe44.json",
-   "valtozat_szam": 2,
-   "lenyomat": "449028def8199261"
   },
   {
    "az": "auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf",
@@ -1219,21 +1202,21 @@
    "lenyomat": "45dc22ae1d590a30"
   },
   {
-   "az": "prima-szeged_prima-47-het-205x293mm-scpaper-v-2612091_6ad5c54d",
+   "az": "prima-szeged_prima-47-het-205x293mm-scpaper-v-2612161_51542b92",
    "bolt_kod": "prima-szeged",
    "nev": "Príma Szeged (Príma 5, Nova, Cédrus, Mórahalom)",
-   "tol": "2026-12-10",
-   "ig": "2026-12-16",
-   "utolso_nap": "2026-12-16",
-   "url": "https://issuu.com/dataedgekft/docs/prima_47_het_205x293mm_scpaper?v=261209130047",
-   "oldalak": 12,
-   "oldalak_kesz": 12,
-   "ajanlatok": 143,
+   "tol": "2026-12-17",
+   "ig": "2026-12-31",
+   "utolso_nap": "2026-12-31",
+   "url": "https://issuu.com/dataedgekft/docs/prima_47_het_205x293mm_scpaper?v=261216114836",
+   "oldalak": 16,
+   "oldalak_kesz": 16,
+   "ajanlatok": 174,
    "allapot": "kesz",
    "miert": null,
-   "fajl": "ujsag/prima-szeged_prima-47-het-205x293mm-scpaper-v-2612091_6ad5c54d.json",
+   "fajl": "ujsag/prima-szeged_prima-47-het-205x293mm-scpaper-v-2612161_51542b92.json",
    "valtozat_szam": 1,
-   "lenyomat": "32f9ad8ff09f5d94"
+   "lenyomat": "2d613751ba803c1f"
   },
   {
    "az": "prima-szeged_p5-m-rahalom-2022-okt-ber-szorolap-v03-v_71041e61",
