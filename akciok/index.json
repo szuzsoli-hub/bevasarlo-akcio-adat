@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-17T11:06:12+01:00",
+ "frissitve": "2026-12-17T22:57:24+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -194,12 +194,12 @@
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw51",
    "oldalak": 63,
    "oldalak_kesz": 63,
-   "ajanlatok": 352,
+   "ajanlatok": 374,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a.json",
-   "valtozat_szam": 5,
-   "lenyomat": "0631a8c2826ad32b"
+   "valtozat_szam": 6,
+   "lenyomat": "f541fc26c2c9f218"
   },
   {
    "az": "lidl_akcios-ujsag-51-het-2026_3604676a",
@@ -211,12 +211,12 @@
    "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-51-het-2026/ar/0?lf=HHZ",
    "oldalak": 70,
    "oldalak_kesz": 70,
-   "ajanlatok": 360,
+   "ajanlatok": 370,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-51-het-2026_3604676a.json",
-   "valtozat_szam": 5,
-   "lenyomat": "15f03c34379a3751"
+   "valtozat_szam": 6,
+   "lenyomat": "48992fae2a724262"
   },
   {
    "az": "lidl_ajandek-katalogus-49-het-2026_439beec0",
@@ -232,8 +232,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_ajandek-katalogus-49-het-2026_439beec0.json",
-   "valtozat_szam": 1,
-   "lenyomat": "5320ab30c595d7a7"
+   "valtozat_szam": 2,
+   "lenyomat": "d338c596748dc47d"
   },
   {
    "az": "lidl_deluxe-katalogus-45-het-2026_00edc7b4",
@@ -245,12 +245,12 @@
    "url": "https://www.lidl.hu/l/hu/ujsag/deluxe-katalogus-45-het-2026/ar/0?lf=HHZ",
    "oldalak": 22,
    "oldalak_kesz": 22,
-   "ajanlatok": 114,
+   "ajanlatok": 115,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_deluxe-katalogus-45-het-2026_00edc7b4.json",
-   "valtozat_szam": 1,
-   "lenyomat": "e987168fbb42e5f8"
+   "valtozat_szam": 2,
+   "lenyomat": "4c4966feeb241b8d"
   },
   {
    "az": "lidl_akcios-ujsag-favorina-katalogus-43-het-2_8e9a58df",
@@ -262,12 +262,12 @@
    "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-favorina-katalogus-43-het-2026/ar/0?lf=HHZ",
    "oldalak": 18,
    "oldalak_kesz": 18,
-   "ajanlatok": 112,
+   "ajanlatok": 109,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-favorina-katalogus-43-het-2_8e9a58df.json",
-   "valtozat_szam": 1,
-   "lenyomat": "19f3bab3f7e0723d"
+   "valtozat_szam": 2,
+   "lenyomat": "a503421bb77f4d28"
   },
   {
    "az": "lidl_regionalis-akciok-debrecen-gizella-utca-_2f435253",
@@ -283,8 +283,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_regionalis-akciok-debrecen-gizella-utca-_2f435253.json",
-   "valtozat_szam": 1,
-   "lenyomat": "ab5eed4d9fb56db3"
+   "valtozat_szam": 2,
+   "lenyomat": "3d1e9cbcf8f2e891"
   },
   {
    "az": "penny_202651184233_e2619dc4",
@@ -296,12 +296,12 @@
    "url": "https://files.rewe.co.at/PennyIntLeaflet/HU/202651184233/",
    "oldalak": 46,
    "oldalak_kesz": 46,
-   "ajanlatok": 357,
+   "ajanlatok": 363,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/penny_202651184233_e2619dc4.json",
-   "valtozat_szam": 1,
-   "lenyomat": "34391c0aada4ae8f"
+   "valtozat_szam": 2,
+   "lenyomat": "de496d63504f7b58"
   },
   {
    "az": "spar_261217-1-spar-szorolap_88ab2459",
@@ -313,12 +313,12 @@
    "url": "https://www.spar.hu/ajanlatok/spar/261217-1-spar-szorolap",
    "oldalak": 61,
    "oldalak_kesz": 61,
-   "ajanlatok": 285,
+   "ajanlatok": 293,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-1-spar-szorolap_88ab2459.json",
-   "valtozat_szam": 4,
-   "lenyomat": "a185838b35f1a31b"
+   "valtozat_szam": 5,
+   "lenyomat": "92a35c478805e6d7"
   },
   {
    "az": "spar_261217-2-interspar-szorolap_064db969",
@@ -330,12 +330,12 @@
    "url": "https://www.spar.hu/ajanlatok/interspar/261217-2-interspar-szorolap",
    "oldalak": 57,
    "oldalak_kesz": 57,
-   "ajanlatok": 391,
+   "ajanlatok": 396,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-2-interspar-szorolap_064db969.json",
-   "valtozat_szam": 5,
-   "lenyomat": "dba5c3cc4c289bab"
+   "valtozat_szam": 6,
+   "lenyomat": "1b26b83dd03b0901"
   },
   {
    "az": "spar_261217-3-spar-market-city-spar_cacea86b",
@@ -351,8 +351,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-3-spar-market-city-spar_cacea86b.json",
-   "valtozat_szam": 1,
-   "lenyomat": "4cf9c0165581ae88"
+   "valtozat_szam": 2,
+   "lenyomat": "83ae7e9acf04022a"
   },
   {
    "az": "spar_261118-1-ajandek-katalogus-2_84de05fe",
@@ -364,12 +364,12 @@
    "url": "https://www.spar.hu/ajanlatok/egyeb/261118-1-ajandek-katalogus-2",
    "oldalak": 48,
    "oldalak_kesz": 48,
-   "ajanlatok": 402,
+   "ajanlatok": 403,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261118-1-ajandek-katalogus-2_84de05fe.json",
-   "valtozat_szam": 1,
-   "lenyomat": "88f4f7468e01c63e"
+   "valtozat_szam": 2,
+   "lenyomat": "ca212ebd93c20aed"
   },
   {
    "az": "spar_261125-1-karacsonyi-inyenc-katalogus_3eec5f29",
@@ -381,12 +381,12 @@
    "url": "https://www.spar.hu/ajanlatok/egyeb/261125-1-karacsonyi-inyenc-katalogus",
    "oldalak": 32,
    "oldalak_kesz": 32,
-   "ajanlatok": 194,
+   "ajanlatok": 197,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261125-1-karacsonyi-inyenc-katalogus_3eec5f29.json",
-   "valtozat_szam": 1,
-   "lenyomat": "2d40a47cae2930f2"
+   "valtozat_szam": 2,
+   "lenyomat": "61b75189b64a3c3c"
   },
   {
    "az": "spar_261105-6-karacsony-online-katalogus_91e3dc82",
@@ -419,8 +419,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-4-spar-market-bp-xxi-kossuth-utca_d05aa073.json",
-   "valtozat_szam": 1,
-   "lenyomat": "ba2118b6dbb2499b"
+   "valtozat_szam": 2,
+   "lenyomat": "8befd6a69098b5a7"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-17_fd073efc",
@@ -436,8 +436,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-17_fd073efc.json",
-   "valtozat_szam": 3,
-   "lenyomat": "d8fa3c1da53134b0"
+   "valtozat_szam": 4,
+   "lenyomat": "1f43104538cb8202"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-17_c11837e9",
@@ -453,8 +453,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-17_c11837e9.json",
-   "valtozat_szam": 2,
-   "lenyomat": "e53f100e8c52f9cb"
+   "valtozat_szam": 3,
+   "lenyomat": "93da2d9a0115e6e9"
   },
   {
    "az": "tesco_tesco-ujsag-2026-11-26_58bd5e07",
@@ -470,8 +470,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-11-26_58bd5e07.json",
-   "valtozat_szam": 3,
-   "lenyomat": "e4fa05f91010d6ec"
+   "valtozat_szam": 4,
+   "lenyomat": "24aa183e04a3dc0e"
   },
   {
    "az": "auchan_2026-12-17-12-23-heti-hipermarket-ajanla_a34437b8",
@@ -483,12 +483,12 @@
    "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr51/2026-12-17-12-23-heti-hipermarket-ajanlataink/",
    "oldalak": 55,
    "oldalak_kesz": 55,
-   "ajanlatok": 445,
+   "ajanlatok": 470,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-17-12-23-heti-hipermarket-ajanla_a34437b8.json",
-   "valtozat_szam": 3,
-   "lenyomat": "32e56c738719bac2"
+   "valtozat_szam": 4,
+   "lenyomat": "2ea99dac6cf47598"
   },
   {
    "az": "auchan_2026-12-17-12-23-heti-szupermarket-ajanl_c32a3e99",
@@ -500,12 +500,12 @@
    "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr51/2026-12-17-12-23-heti-szupermarket-ajanlataink/",
    "oldalak": 12,
    "oldalak_kesz": 12,
-   "ajanlatok": 118,
+   "ajanlatok": 124,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-17-12-23-heti-szupermarket-ajanl_c32a3e99.json",
-   "valtozat_szam": 3,
-   "lenyomat": "9e7ecdfaa49d3707"
+   "valtozat_szam": 4,
+   "lenyomat": "243d19168b014393"
   },
   {
    "az": "auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf",
@@ -521,8 +521,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf.json",
-   "valtozat_szam": 1,
-   "lenyomat": "f61cfc66e789f6e9"
+   "valtozat_szam": 2,
+   "lenyomat": "a2f1104f19056814"
   },
   {
    "az": "auchan_2026-11-19-12-23-karacsonyi-elelmiszer-a_fbc318af",
@@ -538,8 +538,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-11-19-12-23-karacsonyi-elelmiszer-a_fbc318af.json",
-   "valtozat_szam": 1,
-   "lenyomat": "bbb55c5571ae01d1"
+   "valtozat_szam": 2,
+   "lenyomat": "a5ff6d0c3c3ad058"
   },
   {
    "az": "auchan_2026-12-17-12-30-ujevi-ajanlataink_9c614cab",
@@ -555,8 +555,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-17-12-30-ujevi-ajanlataink_9c614cab.json",
-   "valtozat_szam": 2,
-   "lenyomat": "da5da95554084bb2"
+   "valtozat_szam": 3,
+   "lenyomat": "531db2cf1cbab956"
   },
   {
    "az": "metro_elelmiszer-es-szezonalis-ajanlataink-kis_65d4f284",
@@ -572,8 +572,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_elelmiszer-es-szezonalis-ajanlataink-kis_65d4f284.json",
-   "valtozat_szam": 2,
-   "lenyomat": "ea7251314f05a2fb"
+   "valtozat_szam": 3,
+   "lenyomat": "be441de7c8b35844"
   },
   {
    "az": "metro_markak-katalogus-2026-12_f871486e",
@@ -589,8 +589,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_markak-katalogus-2026-12_f871486e.json",
-   "valtozat_szam": 2,
-   "lenyomat": "3f14ff9732e81d96"
+   "valtozat_szam": 3,
+   "lenyomat": "f051da83eb0f20ee"
   },
   {
    "az": "metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf",
@@ -602,12 +602,12 @@
    "url": "https://katalogus.metro.hu/nagyajanlatok-kiskereskedoknek-2026-12/page/1",
    "oldalak": 16,
    "oldalak_kesz": 16,
-   "ajanlatok": 229,
+   "ajanlatok": 230,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf.json",
-   "valtozat_szam": 2,
-   "lenyomat": "f405d8b206377ff7"
+   "valtozat_szam": 3,
+   "lenyomat": "00ab738d1d801a8f"
   },
   {
    "az": "metro_unnepi-italok-katalogus-2026-12_df776be3",
@@ -623,8 +623,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_unnepi-italok-katalogus-2026-12_df776be3.json",
-   "valtozat_szam": 1,
-   "lenyomat": "4812b3120fa88c2a"
+   "valtozat_szam": 2,
+   "lenyomat": "5ed30b0629d2cf46"
   },
   {
    "az": "metro_unnepi-katalogus-2026-12_4a47704e",
@@ -640,8 +640,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_unnepi-katalogus-2026-12_4a47704e.json",
-   "valtozat_szam": 1,
-   "lenyomat": "9126201f1f26df41"
+   "valtozat_szam": 2,
+   "lenyomat": "46775f6651f10a4a"
   },
   {
    "az": "coop_coop-alfold-szorolap-2026-december-3-4-h_0d82fb85",
@@ -658,12 +658,12 @@
    "url": "https://katalogus.coop.hu/coop-alfold-szorolap-2026-december-3-4-het/",
    "oldalak": 20,
    "oldalak_kesz": 20,
-   "ajanlatok": 318,
+   "ajanlatok": 323,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-alfold-szorolap-2026-december-3-4-h_0d82fb85.json",
-   "valtozat_szam": 2,
-   "lenyomat": "bbf2847b4eb7e3f1"
+   "valtozat_szam": 3,
+   "lenyomat": "78f93238db23b740"
   },
   {
    "az": "coop_coop-eszak-kelet-szorolap-2026-december-_27fcad75",
@@ -680,12 +680,12 @@
    "url": "https://katalogus.coop.hu/coop-eszak-kelet-szorolap-2026-december-3-het/",
    "oldalak": 16,
    "oldalak_kesz": 16,
-   "ajanlatok": 207,
+   "ajanlatok": 214,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-eszak-kelet-szorolap-2026-december-_27fcad75.json",
-   "valtozat_szam": 2,
-   "lenyomat": "3330b67dfd797c20"
+   "valtozat_szam": 3,
+   "lenyomat": "f6a7fcf4f6b26d48"
   },
   {
    "az": "coop_coop-hetforras-szorolap-2026-december-3-_934709d8",
@@ -700,12 +700,12 @@
    "url": "https://katalogus.coop.hu/coop-hetforras-szorolap-2026-december-3-4-het/",
    "oldalak": 12,
    "oldalak_kesz": 12,
-   "ajanlatok": 327,
+   "ajanlatok": 344,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-hetforras-szorolap-2026-december-3-_934709d8.json",
-   "valtozat_szam": 2,
-   "lenyomat": "412fdcf6a7e155d2"
+   "valtozat_szam": 3,
+   "lenyomat": "f4b88fafeda46d37"
   },
   {
    "az": "coop_coop-mecsek-szorolap-2026-december-3-4-h_28bbe079",
@@ -721,12 +721,12 @@
    "url": "https://katalogus.coop.hu/coop-mecsek-szorolap-2026-december-3-4-het/",
    "oldalak": 16,
    "oldalak_kesz": 16,
-   "ajanlatok": 236,
+   "ajanlatok": 238,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-mecsek-szorolap-2026-december-3-4-h_28bbe079.json",
-   "valtozat_szam": 2,
-   "lenyomat": "7730ee08a331b48f"
+   "valtozat_szam": 3,
+   "lenyomat": "913a7d5970886c39"
   },
   {
    "az": "coop_coop-nyirzem-szorolap-2026-december-3-4-_d67277d9",
@@ -746,8 +746,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-nyirzem-szorolap-2026-december-3-4-_d67277d9.json",
-   "valtozat_szam": 1,
-   "lenyomat": "8332f36f64d8d6fd"
+   "valtozat_szam": 2,
+   "lenyomat": "d1dfa8ffdff3193c"
   },
   {
    "az": "coop_coop-tisza-szorolap-2026-december-3-het-_989f5a82",
@@ -762,12 +762,12 @@
    "url": "https://katalogus.coop.hu/coop-tisza-szorolap-2026-december-3-het-abc-szuper/",
    "oldalak": 16,
    "oldalak_kesz": 16,
-   "ajanlatok": 246,
+   "ajanlatok": 257,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-3-het-_989f5a82.json",
-   "valtozat_szam": 2,
-   "lenyomat": "87fb7b87e36229c5"
+   "valtozat_szam": 3,
+   "lenyomat": "0900a8341ed8c536"
   },
   {
    "az": "coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5",
@@ -786,8 +786,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5.json",
-   "valtozat_szam": 1,
-   "lenyomat": "86419739ea440a76"
+   "valtozat_szam": 2,
+   "lenyomat": "935c52849a648f7d"
   },
   {
    "az": "coop_coop-tisza-szorolap-2026-december-3-het-_d9f070c7",
@@ -802,12 +802,12 @@
    "url": "https://katalogus.coop.hu/coop-tisza-szorolap-2026-december-3-het-szuper-plusz/",
    "oldalak": 20,
    "oldalak_kesz": 20,
-   "ajanlatok": 255,
+   "ajanlatok": 266,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-3-het-_d9f070c7.json",
-   "valtozat_szam": 1,
-   "lenyomat": "f25a9e5e1697fda1"
+   "valtozat_szam": 2,
+   "lenyomat": "472d2939e1cf70f9"
   },
   {
    "az": "cba-prima_december-17-31_eb649aad",
@@ -819,12 +819,12 @@
    "url": "https://www.prima.hu/3d-flip-book/december-17-31/",
    "oldalak": 16,
    "oldalak_kesz": 16,
-   "ajanlatok": 163,
+   "ajanlatok": 152,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/cba-prima_december-17-31_eb649aad.json",
-   "valtozat_szam": 3,
-   "lenyomat": "5036463270f4d1e5"
+   "valtozat_szam": 4,
+   "lenyomat": "e5524283a1983362"
   },
   {
    "az": "cba-prima_v-cba-prima-op-december_41696f20",
@@ -840,8 +840,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/cba-prima_v-cba-prima-op-december_41696f20.json",
-   "valtozat_szam": 1,
-   "lenyomat": "932ccb5970baccf2"
+   "valtozat_szam": 2,
+   "lenyomat": "6f2764074effc128"
   },
   {
    "az": "cba-prima_borkatalagus-osz-tel_b21ccc8b",
@@ -853,12 +853,12 @@
    "url": "https://www.prima.hu/3d-flip-book/borkatalagus-osz-tel/",
    "oldalak": 16,
    "oldalak_kesz": 16,
-   "ajanlatok": 162,
+   "ajanlatok": 161,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/cba-prima_borkatalagus-osz-tel_b21ccc8b.json",
-   "valtozat_szam": 1,
-   "lenyomat": "45dc22ae1d590a30"
+   "valtozat_szam": 2,
+   "lenyomat": "5b5c43ebff984589"
   },
   {
    "az": "prima-szeged_prima-47-het-205x293mm-scpaper-v-2612161_51542b92",
@@ -870,12 +870,12 @@
    "url": "https://issuu.com/dataedgekft/docs/prima_47_het_205x293mm_scpaper?v=261216114836",
    "oldalak": 16,
    "oldalak_kesz": 16,
-   "ajanlatok": 174,
+   "ajanlatok": 175,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/prima-szeged_prima-47-het-205x293mm-scpaper-v-2612161_51542b92.json",
-   "valtozat_szam": 1,
-   "lenyomat": "2d613751ba803c1f"
+   "valtozat_szam": 2,
+   "lenyomat": "df9539c4a9b6de73"
   },
   {
    "az": "prima-szeged_p5-m-rahalom-2022-okt-ber-szorolap-v03-v_71041e61",
@@ -891,8 +891,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/prima-szeged_p5-m-rahalom-2022-okt-ber-szorolap-v03-v_71041e61.json",
-   "valtozat_szam": 1,
-   "lenyomat": "fd86ec7ab41499fb"
+   "valtozat_szam": 2,
+   "lenyomat": "407865d24ed74976"
   },
   {
    "az": "privat_view-v-kepernyofoto-2026-12-15-14-30-46_d1dfc7b6",
@@ -904,12 +904,12 @@
    "url": "https://drive.google.com/file/d/16BXdgmoB2nDGbhZI04t5MEaYDXlAC1QW/view?usp=sharing&v=Kepernyofoto-2026-12-15-14_30_46",
    "oldalak": 4,
    "oldalak_kesz": 4,
-   "ajanlatok": 61,
+   "ajanlatok": 69,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/privat_view-v-kepernyofoto-2026-12-15-14-30-46_d1dfc7b6.json",
-   "valtozat_szam": 1,
-   "lenyomat": "ca98e5b65a57361d"
+   "valtozat_szam": 2,
+   "lenyomat": "b1432ba3f51236f1"
   },
   {
    "az": "privat_view-v-kepernyofoto-2026-12-15-14-31-51-_d1984225",
@@ -921,12 +921,12 @@
    "url": "https://drive.google.com/file/d/1d3NK7_Se3BShWE83xQ5gbqECzuemWVoZ/view?usp=sharing&v=Kepernyofoto-2026-12-15-14_31_51-1",
    "oldalak": 4,
    "oldalak_kesz": 4,
-   "ajanlatok": 61,
+   "ajanlatok": 67,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/privat_view-v-kepernyofoto-2026-12-15-14-31-51-_d1984225.json",
-   "valtozat_szam": 1,
-   "lenyomat": "6d44c40c3bc1a9f2"
+   "valtozat_szam": 2,
+   "lenyomat": "990946cf5a981581"
   },
   {
    "az": "privat_view-v-kepernyofoto-2026-12-15-14-29-37_dd728dd3",
@@ -938,12 +938,12 @@
    "url": "https://drive.google.com/file/d/1vCERkNPasv0FkL22Dw12-m1Z6p-G4lk1/view?usp=sharing&v=Kepernyofoto-2026-12-15-14_29_37",
    "oldalak": 12,
    "oldalak_kesz": 12,
-   "ajanlatok": 142,
+   "ajanlatok": 155,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/privat_view-v-kepernyofoto-2026-12-15-14-29-37_dd728dd3.json",
-   "valtozat_szam": 1,
-   "lenyomat": "7f5ee596477775cf"
+   "valtozat_szam": 2,
+   "lenyomat": "5c6be8fd98eccf8c"
   }
  ]
 }
