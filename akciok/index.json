@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-17T06:44:59+01:00",
+ "frissitve": "2026-12-17T07:06:25+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -313,12 +313,12 @@
    "url": "https://www.spar.hu/ajanlatok/spar/261217-1-spar-szorolap",
    "oldalak": 61,
    "oldalak_kesz": 61,
-   "ajanlatok": 284,
+   "ajanlatok": 285,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-1-spar-szorolap_88ab2459.json",
-   "valtozat_szam": 3,
-   "lenyomat": "111fbd2eb9fbd0f5"
+   "valtozat_szam": 4,
+   "lenyomat": "a185838b35f1a31b"
   },
   {
    "az": "spar_261217-2-interspar-szorolap_064db969",
@@ -330,12 +330,12 @@
    "url": "https://www.spar.hu/ajanlatok/interspar/261217-2-interspar-szorolap",
    "oldalak": 57,
    "oldalak_kesz": 57,
-   "ajanlatok": 391,
+   "ajanlatok": 381,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-2-interspar-szorolap_064db969.json",
-   "valtozat_szam": 3,
-   "lenyomat": "2876007880e82596"
+   "valtozat_szam": 4,
+   "lenyomat": "3b741eed88065b3d"
   },
   {
    "az": "spar_261217-3-spar-market-city-spar_cacea86b",
@@ -483,12 +483,12 @@
    "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr51/2026-12-17-12-23-heti-hipermarket-ajanlataink/",
    "oldalak": 55,
    "oldalak_kesz": 55,
-   "ajanlatok": 447,
+   "ajanlatok": 440,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-17-12-23-heti-hipermarket-ajanla_a34437b8.json",
-   "valtozat_szam": 1,
-   "lenyomat": "6415ec4478dc2d72"
+   "valtozat_szam": 2,
+   "lenyomat": "8434af274ca6537e"
   },
   {
    "az": "auchan_2026-12-17-12-23-heti-szupermarket-ajanl_c32a3e99",
@@ -500,12 +500,12 @@
    "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr51/2026-12-17-12-23-heti-szupermarket-ajanlataink/",
    "oldalak": 12,
    "oldalak_kesz": 12,
-   "ajanlatok": 118,
+   "ajanlatok": 117,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-17-12-23-heti-szupermarket-ajanl_c32a3e99.json",
-   "valtozat_szam": 1,
-   "lenyomat": "9e7ecdfaa49d3707"
+   "valtozat_szam": 2,
+   "lenyomat": "88f4cc26c5d4fb18"
   },
   {
    "az": "auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf",
