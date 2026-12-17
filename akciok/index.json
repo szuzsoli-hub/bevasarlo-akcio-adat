@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-17T07:06:25+01:00",
+ "frissitve": "2026-12-17T11:06:12+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -211,12 +211,12 @@
    "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-51-het-2026/ar/0?lf=HHZ",
    "oldalak": 70,
    "oldalak_kesz": 70,
-   "ajanlatok": 361,
+   "ajanlatok": 360,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-51-het-2026_3604676a.json",
-   "valtozat_szam": 4,
-   "lenyomat": "d9d856142d143108"
+   "valtozat_szam": 5,
+   "lenyomat": "15f03c34379a3751"
   },
   {
    "az": "lidl_ajandek-katalogus-49-het-2026_439beec0",
@@ -330,12 +330,12 @@
    "url": "https://www.spar.hu/ajanlatok/interspar/261217-2-interspar-szorolap",
    "oldalak": 57,
    "oldalak_kesz": 57,
-   "ajanlatok": 381,
+   "ajanlatok": 391,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-2-interspar-szorolap_064db969.json",
-   "valtozat_szam": 4,
-   "lenyomat": "3b741eed88065b3d"
+   "valtozat_szam": 5,
+   "lenyomat": "dba5c3cc4c289bab"
   },
   {
    "az": "spar_261217-3-spar-market-city-spar_cacea86b",
@@ -483,12 +483,12 @@
    "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr51/2026-12-17-12-23-heti-hipermarket-ajanlataink/",
    "oldalak": 55,
    "oldalak_kesz": 55,
-   "ajanlatok": 440,
+   "ajanlatok": 445,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-17-12-23-heti-hipermarket-ajanla_a34437b8.json",
-   "valtozat_szam": 2,
-   "lenyomat": "8434af274ca6537e"
+   "valtozat_szam": 3,
+   "lenyomat": "32e56c738719bac2"
   },
   {
    "az": "auchan_2026-12-17-12-23-heti-szupermarket-ajanl_c32a3e99",
@@ -500,12 +500,12 @@
    "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr51/2026-12-17-12-23-heti-szupermarket-ajanlataink/",
    "oldalak": 12,
    "oldalak_kesz": 12,
-   "ajanlatok": 117,
+   "ajanlatok": 118,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-17-12-23-heti-szupermarket-ajanl_c32a3e99.json",
-   "valtozat_szam": 2,
-   "lenyomat": "88f4cc26c5d4fb18"
+   "valtozat_szam": 3,
+   "lenyomat": "9e7ecdfaa49d3707"
   },
   {
    "az": "auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf",
@@ -555,8 +555,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-17-12-30-ujevi-ajanlataink_9c614cab.json",
-   "valtozat_szam": 1,
-   "lenyomat": "de24488a1c12bb8e"
+   "valtozat_szam": 2,
+   "lenyomat": "da5da95554084bb2"
   },
   {
    "az": "metro_elelmiszer-es-szezonalis-ajanlataink-kis_65d4f284",
