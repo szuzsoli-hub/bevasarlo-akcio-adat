@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-17T23:42:42+01:00",
+ "frissitve": "2026-12-18T08:16:11+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -472,6 +472,23 @@
    "fajl": "ujsag/tesco_tesco-ujsag-2026-11-26_58bd5e07.json",
    "valtozat_szam": 4,
    "lenyomat": "24aa183e04a3dc0e"
+  },
+  {
+   "az": "tesco_tesco-ujsag-2026-12-21_55e4dcb2",
+   "bolt_kod": "tesco_hipermarket",
+   "nev": "Tesco katalógus",
+   "tol": "2026-12-21",
+   "ig": "2026-12-24",
+   "utolso_nap": "2026-12-24",
+   "url": "https://www.tesco.hu/akciok/katalogusok/katalogus/tesco-ujsag-2026-12-21/1",
+   "oldalak": 4,
+   "oldalak_kesz": 4,
+   "ajanlatok": 47,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/tesco_tesco-ujsag-2026-12-21_55e4dcb2.json",
+   "valtozat_szam": 1,
+   "lenyomat": "0778bd064bd69dd0"
   },
   {
    "az": "auchan_2026-12-17-12-23-heti-hipermarket-ajanla_a34437b8",
