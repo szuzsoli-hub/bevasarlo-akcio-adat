@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-18T13:26:21+01:00",
+ "frissitve": "2026-12-18T14:16:38+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -389,6 +389,23 @@
    "lenyomat": "83ae7e9acf04022a"
   },
   {
+   "az": "spar_261227-3-spar-market-city-spar_eb0e82f9",
+   "bolt_kod": "spar_spar-market",
+   "nev": "SPAR market és City SPAR szórólap",
+   "tol": "2026-12-27",
+   "ig": "2026-12-31",
+   "utolso_nap": "2026-12-31",
+   "url": "https://www.spar.hu/ajanlatok/spar-market/261227-3-spar-market-city-spar",
+   "oldalak": 3,
+   "oldalak_kesz": 3,
+   "ajanlatok": 28,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_261227-3-spar-market-city-spar_eb0e82f9.json",
+   "valtozat_szam": 1,
+   "lenyomat": "257b59e5f054be38"
+  },
+  {
    "az": "spar_261118-1-ajandek-katalogus-2_84de05fe",
    "bolt_kod": "spar_interspar",
    "nev": "SPAR ajándékkatalógus",
@@ -608,6 +625,23 @@
    "fajl": "ujsag/auchan_2026-12-17-12-30-ujevi-ajanlataink_9c614cab.json",
    "valtozat_szam": 3,
    "lenyomat": "531db2cf1cbab956"
+  },
+  {
+   "az": "auchan_2026-12-17-12-23-ajandek-katalogus_1f7cde81",
+   "bolt_kod": "auchan_hipermarket",
+   "nev": "Auchan ünnepi ajándék katalógus",
+   "tol": "2026-12-17",
+   "ig": "2026-12-23",
+   "utolso_nap": "2026-12-23",
+   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/s51/2026-12-17-12-23-ajandek-katalogus/",
+   "oldalak": 4,
+   "oldalak_kesz": 4,
+   "ajanlatok": 20,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/auchan_2026-12-17-12-23-ajandek-katalogus_1f7cde81.json",
+   "valtozat_szam": 1,
+   "lenyomat": "c4456a3ba7bfba9c"
   },
   {
    "az": "auchan_2026-12-17-23-unnepi-pezsgo-katalogus_3013cc23",
