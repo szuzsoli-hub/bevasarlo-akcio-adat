@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-18T12:16:10+01:00",
+ "frissitve": "2026-12-18T13:26:21+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -321,6 +321,23 @@
    "lenyomat": "92a35c478805e6d7"
   },
   {
+   "az": "spar_261227-1-spar-szorolap_cda902e9",
+   "bolt_kod": "spar_spar",
+   "nev": "SPAR szórólap",
+   "tol": "2026-12-27",
+   "ig": "2026-12-31",
+   "utolso_nap": "2026-12-31",
+   "url": "https://www.spar.hu/ajanlatok/spar/261227-1-spar-szorolap",
+   "oldalak": 16,
+   "oldalak_kesz": 16,
+   "ajanlatok": 140,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_261227-1-spar-szorolap_cda902e9.json",
+   "valtozat_szam": 1,
+   "lenyomat": "46ec8c4d16789ec5"
+  },
+  {
    "az": "spar_261217-2-interspar-szorolap_064db969",
    "bolt_kod": "spar_interspar",
    "nev": "INTERSPAR szórólap",
@@ -336,6 +353,23 @@
    "fajl": "ujsag/spar_261217-2-interspar-szorolap_064db969.json",
    "valtozat_szam": 6,
    "lenyomat": "1b26b83dd03b0901"
+  },
+  {
+   "az": "spar_261227-2-interspar-szorolap_aec25d08",
+   "bolt_kod": "spar_interspar",
+   "nev": "INTERSPAR szórólap",
+   "tol": "2026-12-27",
+   "ig": "2026-12-31",
+   "utolso_nap": "2026-12-31",
+   "url": "https://www.spar.hu/ajanlatok/interspar/261227-2-interspar-szorolap",
+   "oldalak": 12,
+   "oldalak_kesz": 12,
+   "ajanlatok": 168,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_261227-2-interspar-szorolap_aec25d08.json",
+   "valtozat_szam": 1,
+   "lenyomat": "c301516e34e1d961"
   },
   {
    "az": "spar_261217-3-spar-market-city-spar_cacea86b",
