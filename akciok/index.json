@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-18T14:16:38+01:00",
+ "frissitve": "2026-12-18T17:17:23+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -194,12 +194,12 @@
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw51",
    "oldalak": 63,
    "oldalak_kesz": 63,
-   "ajanlatok": 374,
+   "ajanlatok": 364,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a.json",
-   "valtozat_szam": 6,
-   "lenyomat": "f541fc26c2c9f218"
+   "valtozat_szam": 7,
+   "lenyomat": "3610fcb980a24e3b"
   },
   {
    "az": "lidl_akcios-ujsag-51-het-2026_3604676a",
@@ -640,25 +640,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-17-12-23-ajandek-katalogus_1f7cde81.json",
-   "valtozat_szam": 1,
-   "lenyomat": "c4456a3ba7bfba9c"
-  },
-  {
-   "az": "auchan_2026-12-17-23-unnepi-pezsgo-katalogus_3013cc23",
-   "bolt_kod": "auchan_hipermarket",
-   "nev": "Auchan ünnepi pezsgő és bor ajánlataink",
-   "tol": "2026-12-17",
-   "ig": "2026-12-23",
-   "utolso_nap": "2026-12-23",
-   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/s51/2026-12-17-23-unnepi-pezsgo-katalogus/",
-   "oldalak": 8,
-   "oldalak_kesz": 8,
-   "ajanlatok": 38,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/auchan_2026-12-17-23-unnepi-pezsgo-katalogus_3013cc23.json",
-   "valtozat_szam": 1,
-   "lenyomat": "0224b81a81f5d3d0"
+   "valtozat_szam": 2,
+   "lenyomat": "aec815c63f29cc69"
   },
   {
    "az": "metro_elelmiszer-es-szezonalis-ajanlataink-kis_65d4f284",
