@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-18T17:43:11+01:00",
+ "frissitve": "2026-12-19T05:46:06+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -202,6 +202,23 @@
    "lenyomat": "3610fcb980a24e3b"
   },
   {
+   "az": "aldi_aldi-online-akcios-ujsag-2026-kw52_57424410",
+   "bolt_kod": "aldi",
+   "nev": "ALDI akciós újság",
+   "tol": "2026-12-27",
+   "ig": "2026-12-31",
+   "utolso_nap": "2026-12-31",
+   "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw52",
+   "oldalak": 41,
+   "oldalak_kesz": 41,
+   "ajanlatok": 246,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw52_57424410.json",
+   "valtozat_szam": 1,
+   "lenyomat": "2d9068503d8e69f2"
+  },
+  {
    "az": "lidl_akcios-ujsag-51-het-2026_3604676a",
    "bolt_kod": "lidl",
    "nev": "Lidl akciós újság",
@@ -217,6 +234,23 @@
    "fajl": "ujsag/lidl_akcios-ujsag-51-het-2026_3604676a.json",
    "valtozat_szam": 6,
    "lenyomat": "48992fae2a724262"
+  },
+  {
+   "az": "lidl_akcios-ujsag-52-het-2026_e81ebe33",
+   "bolt_kod": "lidl",
+   "nev": "Lidl akciós újság",
+   "tol": "2026-12-27",
+   "ig": "2027-01-06",
+   "utolso_nap": "2027-01-06",
+   "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-52-het-2026/ar/0?lf=HHZ",
+   "oldalak": 78,
+   "oldalak_kesz": 78,
+   "ajanlatok": 372,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/lidl_akcios-ujsag-52-het-2026_e81ebe33.json",
+   "valtozat_szam": 1,
+   "lenyomat": "a1eea2be6911a68f"
   },
   {
    "az": "lidl_ajandek-katalogus-49-het-2026_439beec0",
@@ -236,40 +270,6 @@
    "lenyomat": "d338c596748dc47d"
   },
   {
-   "az": "lidl_deluxe-katalogus-45-het-2026_00edc7b4",
-   "bolt_kod": "lidl",
-   "nev": "Lidl Deluxe katalógus",
-   "tol": "2026-11-09",
-   "ig": "2026-12-18",
-   "utolso_nap": "2026-12-18",
-   "url": "https://www.lidl.hu/l/hu/ujsag/deluxe-katalogus-45-het-2026/ar/0?lf=HHZ",
-   "oldalak": 22,
-   "oldalak_kesz": 22,
-   "ajanlatok": 115,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/lidl_deluxe-katalogus-45-het-2026_00edc7b4.json",
-   "valtozat_szam": 2,
-   "lenyomat": "4c4966feeb241b8d"
-  },
-  {
-   "az": "lidl_akcios-ujsag-favorina-katalogus-43-het-2_8e9a58df",
-   "bolt_kod": "lidl",
-   "nev": "Lidl Favorina katalógus",
-   "tol": "2026-10-22",
-   "ig": "2026-12-18",
-   "utolso_nap": "2026-12-18",
-   "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-favorina-katalogus-43-het-2026/ar/0?lf=HHZ",
-   "oldalak": 18,
-   "oldalak_kesz": 18,
-   "ajanlatok": 109,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/lidl_akcios-ujsag-favorina-katalogus-43-het-2_8e9a58df.json",
-   "valtozat_szam": 2,
-   "lenyomat": "a503421bb77f4d28"
-  },
-  {
    "az": "lidl_regionalis-akciok-debrecen-gizella-utca-_2f435253",
    "bolt_kod": "lidl",
    "nev": "Lidl regionális akciók – Debrecen",
@@ -285,6 +285,23 @@
    "fajl": "ujsag/lidl_regionalis-akciok-debrecen-gizella-utca-_2f435253.json",
    "valtozat_szam": 2,
    "lenyomat": "3d1e9cbcf8f2e891"
+  },
+  {
+   "az": "lidl_regionalis-akciok-debrecen-gizella-utca-_493cd406",
+   "bolt_kod": "lidl",
+   "nev": "Lidl regionális akciók – Debrecen",
+   "tol": "2026-12-27",
+   "ig": "2027-01-03",
+   "utolso_nap": "2027-01-03",
+   "url": "https://www.lidl.hu/l/hu/ujsag/regionalis-akciok-debrecen-gizella-utca-52het/ar/0?lf=HHZ",
+   "oldalak": 4,
+   "oldalak_kesz": 4,
+   "ajanlatok": 0,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/lidl_regionalis-akciok-debrecen-gizella-utca-_493cd406.json",
+   "valtozat_szam": 1,
+   "lenyomat": "d58596fafccd6a1d"
   },
   {
    "az": "penny_202651184233_e2619dc4",
@@ -676,6 +693,24 @@
    "fajl": "ujsag/metro_markak-katalogus-2026-12_f871486e.json",
    "valtozat_szam": 3,
    "lenyomat": "f051da83eb0f20ee"
+  },
+  {
+   "az": "metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1",
+   "bolt_kod": "metro",
+   "nev": "Metro Mindenünk a kávé!",
+   "tol": "2026-09-01",
+   "ig": "2026-12-20",
+   "ig_forras": "amig_kint",
+   "utolso_nap": "2026-12-20",
+   "url": "https://katalogus.metro.hu/mindenunk-a-kave-katalogus-apyprpvw6qp9/page/1",
+   "oldalak": 15,
+   "oldalak_kesz": 15,
+   "ajanlatok": 0,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1.json",
+   "valtozat_szam": 1,
+   "lenyomat": "501b82a071de74fb"
   },
   {
    "az": "metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf",
