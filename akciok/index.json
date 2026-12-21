@@ -1,6 +1,6 @@
 {
  "forma": 1,
- "frissitve": "2026-12-21T09:56:15+01:00",
+ "frissitve": "2026-12-21T10:53:17+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -313,12 +313,12 @@
    "url": "https://files.rewe.co.at/PennyIntLeaflet/HU/2026525337620/",
    "oldalak": 41,
    "oldalak_kesz": 41,
-   "ajanlatok": 323,
+   "ajanlatok": 348,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/penny_2026525337620_f445a248.json",
-   "valtozat_szam": 1,
-   "lenyomat": "a32b258bfe5d3682"
+   "valtozat_szam": 2,
+   "lenyomat": "a7aa86a1762ad89e"
   },
   {
    "az": "spar_261217-1-spar-szorolap_88ab2459",
@@ -516,13 +516,13 @@
    "utolso_nap": "2026-12-31",
    "url": "https://www.tesco.hu/akciok/katalogusok/hipermarket/tesco-ujsag-2026-12-27/1",
    "oldalak": 26,
-   "oldalak_kesz": 17,
-   "ajanlatok": 234,
-   "allapot": "reszben",
+   "oldalak_kesz": 26,
+   "ajanlatok": 261,
+   "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-27_70d5bfcc.json",
-   "valtozat_szam": 1,
-   "lenyomat": "aecddd18b9d43301"
+   "valtozat_szam": 2,
+   "lenyomat": "938e1561af304a39"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-17_c11837e9",
@@ -551,12 +551,12 @@
    "url": "https://www.tesco.hu/akciok/katalogusok/szupermarket/tesco-ujsag-2026-12-27/1",
    "oldalak": 8,
    "oldalak_kesz": 8,
-   "ajanlatok": 70,
+   "ajanlatok": 90,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-27_0f5d9ce2.json",
-   "valtozat_szam": 1,
-   "lenyomat": "0dfe7f1f0918aa6a"
+   "valtozat_szam": 2,
+   "lenyomat": "fee62e5247f1e99e"
   },
   {
    "az": "tesco_tesco-ujsag-2026-11-26_58bd5e07",
