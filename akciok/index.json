@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-21T23:26:58+01:00",
+ "frissitve": "2026-12-22T00:04:08+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -774,9 +774,9 @@
    "bolt_kod": "metro",
    "nev": "Metro Mindenünk a kávé!",
    "tol": "2026-09-01",
-   "ig": "2026-12-22",
+   "ig": "2026-12-23",
    "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-22",
+   "utolso_nap": "2026-12-23",
    "url": "https://katalogus.metro.hu/mindenunk-a-kave-katalogus-apyprpvw6qp9/page/1",
    "oldalak": 15,
    "oldalak_kesz": 15,
@@ -785,8 +785,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1.json",
-   "valtozat_szam": 3,
-   "lenyomat": "db59ec6fb6fe2588"
+   "valtozat_szam": 4,
+   "lenyomat": "dcbc9cd338671a93"
   },
   {
    "az": "metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf",
