@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-22T07:07:59+01:00",
+ "frissitve": "2026-12-22T11:26:56+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -200,8 +200,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a.json",
-   "valtozat_szam": 9,
-   "lenyomat": "2294fe47ff9ad567"
+   "valtozat_szam": 10,
+   "lenyomat": "aa11e0356d068721"
   },
   {
    "az": "aldi_aldi-online-akcios-ujsag-2026-kw52_57424410",
@@ -218,8 +218,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw52_57424410.json",
-   "valtozat_szam": 3,
-   "lenyomat": "da25bd82d78c1d5b"
+   "valtozat_szam": 4,
+   "lenyomat": "10892ff19ba4772e"
   },
   {
    "az": "lidl_akcios-ujsag-51-het-2026_3604676a",
@@ -236,8 +236,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-51-het-2026_3604676a.json",
-   "valtozat_szam": 7,
-   "lenyomat": "c46a7cfdaf254364"
+   "valtozat_szam": 8,
+   "lenyomat": "eaf34d4436f745e2"
   },
   {
    "az": "lidl_akcios-ujsag-52-het-2026_e81ebe33",
@@ -254,8 +254,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-52-het-2026_e81ebe33.json",
-   "valtozat_szam": 3,
-   "lenyomat": "0fdd050eb32d6396"
+   "valtozat_szam": 4,
+   "lenyomat": "1d904599bbdf1ad8"
   },
   {
    "az": "lidl_ajandek-katalogus-49-het-2026_439beec0",
@@ -309,8 +309,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/penny_202651184233_e2619dc4.json",
-   "valtozat_szam": 3,
-   "lenyomat": "16a41c28f9867d44"
+   "valtozat_szam": 4,
+   "lenyomat": "6638a41b59e07594"
   },
   {
    "az": "penny_2026525337620_f445a248",
@@ -385,8 +385,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-2-interspar-szorolap_064db969.json",
-   "valtozat_szam": 7,
-   "lenyomat": "64940bd21bf9c44e"
+   "valtozat_szam": 8,
+   "lenyomat": "460fef5d9a9d08db"
   },
   {
    "az": "spar_261227-2-interspar-szorolap_aec25d08",
@@ -658,8 +658,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-22-31-heti-hipermarket-ajanlatai_6cbcc0a9.json",
-   "valtozat_szam": 2,
-   "lenyomat": "02f66d35f54397d8"
+   "valtozat_szam": 3,
+   "lenyomat": "1ba6aa4aba019619"
   },
   {
    "az": "auchan_2026-12-17-12-23-heti-szupermarket-ajanl_c32a3e99",
@@ -694,8 +694,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-22-31-heti-szupermarket-ajanlata_16a81fbb.json",
-   "valtozat_szam": 1,
-   "lenyomat": "b00da0690c480e2f"
+   "valtozat_szam": 2,
+   "lenyomat": "6974a92fb570be42"
   },
   {
    "az": "auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf",
@@ -784,8 +784,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_elelmiszer-es-szezonalis-ajanlataink-kis_65d4f284.json",
-   "valtozat_szam": 4,
-   "lenyomat": "dc22056dd28b99e5"
+   "valtozat_szam": 5,
+   "lenyomat": "03720c409e8a6b3d"
   },
   {
    "az": "metro_markak-katalogus-2026-12_f871486e",
@@ -802,8 +802,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_markak-katalogus-2026-12_f871486e.json",
-   "valtozat_szam": 4,
-   "lenyomat": "bf6dcc9257247fbb"
+   "valtozat_szam": 5,
+   "lenyomat": "37e835406ffc391e"
   },
   {
    "az": "metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1",
@@ -839,8 +839,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf.json",
-   "valtozat_szam": 4,
-   "lenyomat": "7adf0f92a8e4445f"
+   "valtozat_szam": 5,
+   "lenyomat": "e9d832f7efd09866"
   },
   {
    "az": "metro_unnepi-italok-katalogus-2026-12_df776be3",
@@ -858,8 +858,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_unnepi-italok-katalogus-2026-12_df776be3.json",
-   "valtozat_szam": 3,
-   "lenyomat": "d4476c3c33961f5a"
+   "valtozat_szam": 4,
+   "lenyomat": "d070183e03167569"
   },
   {
    "az": "metro_unnepi-katalogus-2026-12_4a47704e",
@@ -876,8 +876,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_unnepi-katalogus-2026-12_4a47704e.json",
-   "valtozat_szam": 3,
-   "lenyomat": "2f00708ca8f1ab82"
+   "valtozat_szam": 4,
+   "lenyomat": "1d946326b3e70a33"
   },
   {
    "az": "coop_coop-alfold-szorolap-2026-december-3-4-h_0d82fb85",
