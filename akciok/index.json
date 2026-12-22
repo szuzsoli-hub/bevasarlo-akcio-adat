@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-22T00:04:08+01:00",
+ "frissitve": "2026-12-22T06:46:13+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -644,6 +644,24 @@
    "lenyomat": "5a03c7620b6d6fa6"
   },
   {
+   "az": "auchan_2026-12-22-31-heti-hipermarket-ajanlatai_6cbcc0a9",
+   "bolt_kod": "auchan_hipermarket",
+   "nev": "Auchan heti Hipermarket ajánlataink",
+   "tol": "2026-12-22",
+   "ig": "2026-12-31",
+   "utolso_nap": "2026-12-31",
+   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr52/2026-12-22-31-heti-hipermarket-ajanlataink/",
+   "oldalak": 38,
+   "oldalak_kesz": 38,
+   "ajanlatok": 308,
+   "ajanlatok_osszesen": 308,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/auchan_2026-12-22-31-heti-hipermarket-ajanlatai_6cbcc0a9.json",
+   "valtozat_szam": 1,
+   "lenyomat": "2b3c10ce33943012"
+  },
+  {
    "az": "auchan_2026-12-17-12-23-heti-szupermarket-ajanl_c32a3e99",
    "bolt_kod": "auchan_szupermarket",
    "nev": "Auchan heti Szupermarket ajánlataink",
@@ -660,6 +678,24 @@
    "fajl": "ujsag/auchan_2026-12-17-12-23-heti-szupermarket-ajanl_c32a3e99.json",
    "valtozat_szam": 5,
    "lenyomat": "1e166afe97fe0ad3"
+  },
+  {
+   "az": "auchan_2026-12-22-31-heti-szupermarket-ajanlata_16a81fbb",
+   "bolt_kod": "auchan_szupermarket",
+   "nev": "Auchan heti Szupermarket ajánlataink",
+   "tol": "2026-12-22",
+   "ig": "2026-12-31",
+   "utolso_nap": "2026-12-31",
+   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr52/2026-12-22-31-heti-szupermarket-ajanlataink/",
+   "oldalak": 12,
+   "oldalak_kesz": 12,
+   "ajanlatok": 116,
+   "ajanlatok_osszesen": 116,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/auchan_2026-12-22-31-heti-szupermarket-ajanlata_16a81fbb.json",
+   "valtozat_szam": 1,
+   "lenyomat": "b00da0690c480e2f"
   },
   {
    "az": "auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf",
