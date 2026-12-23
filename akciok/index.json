@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-22T21:36:29+01:00",
+ "frissitve": "2026-12-23T06:07:23+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -370,6 +370,25 @@
    "lenyomat": "1e1a2de7432c7486"
   },
   {
+   "az": "spar_270102-1-spar-szorolap_6069fea5",
+   "bolt_kod": "spar_spar",
+   "nev": "SPAR szórólap",
+   "tol": "2027-01-02",
+   "ig": "2027-01-06",
+   "utolso_nap": "2027-02-28",
+   "url": "https://www.spar.hu/ajanlatok/spar/270102-1-spar-szorolap-p",
+   "oldalak": 16,
+   "oldalak_kesz": 16,
+   "ajanlatok": 147,
+   "ajanlatok_osszesen": 147,
+   "ajanlatok_egyutt_db": 4,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_270102-1-spar-szorolap_6069fea5.json",
+   "valtozat_szam": 1,
+   "lenyomat": "39417148a5c9ff43"
+  },
+  {
    "az": "spar_261217-2-interspar-szorolap_064db969",
    "bolt_kod": "spar_interspar",
    "nev": "INTERSPAR szórólap",
@@ -408,6 +427,25 @@
    "lenyomat": "c953a4899b187641"
   },
   {
+   "az": "spar_270102-2-interspar-szorolap_12f89731",
+   "bolt_kod": "spar_interspar",
+   "nev": "INTERSPAR szórólap",
+   "tol": "2027-01-02",
+   "ig": "2027-01-06",
+   "utolso_nap": "2027-01-13",
+   "url": "https://www.spar.hu/ajanlatok/interspar/270102-2-interspar-szorolap-p",
+   "oldalak": 13,
+   "oldalak_kesz": 13,
+   "ajanlatok": 187,
+   "ajanlatok_osszesen": 187,
+   "ajanlatok_egyutt_db": 7,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_270102-2-interspar-szorolap_12f89731.json",
+   "valtozat_szam": 1,
+   "lenyomat": "daa2ea2223ba1451"
+  },
+  {
    "az": "spar_261217-3-spar-market-city-spar_cacea86b",
    "bolt_kod": "spar_spar-market",
    "nev": "SPAR market és City SPAR szórólap",
@@ -442,6 +480,24 @@
    "fajl": "ujsag/spar_261227-3-spar-market-city-spar_eb0e82f9.json",
    "valtozat_szam": 2,
    "lenyomat": "5400ffb9f4c4aff8"
+  },
+  {
+   "az": "spar_270102-4-spar-market_c8211dcc",
+   "bolt_kod": "spar_spar-market",
+   "nev": "SPAR market szórólap",
+   "tol": "2027-01-02",
+   "ig": "2027-01-06",
+   "utolso_nap": "2027-01-06",
+   "url": "https://www.spar.hu/ajanlatok/spar-market/270102-4-spar-market",
+   "oldalak": 3,
+   "oldalak_kesz": 3,
+   "ajanlatok": 21,
+   "ajanlatok_osszesen": 21,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/spar_270102-4-spar-market_c8211dcc.json",
+   "valtozat_szam": 1,
+   "lenyomat": "3285c6677382c344"
   },
   {
    "az": "spar_261118-1-ajandek-katalogus-2_84de05fe",
@@ -828,9 +884,9 @@
    "bolt_kod": "metro",
    "nev": "Metro Mindenünk a kávé!",
    "tol": "2026-09-01",
-   "ig": "2026-12-23",
+   "ig": "2026-12-24",
    "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-23",
+   "utolso_nap": "2026-12-24",
    "url": "https://katalogus.metro.hu/mindenunk-a-kave-katalogus-apyprpvw6qp9/page/1",
    "oldalak": 15,
    "oldalak_kesz": 15,
@@ -839,8 +895,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1.json",
-   "valtozat_szam": 4,
-   "lenyomat": "dcbc9cd338671a93"
+   "valtozat_szam": 5,
+   "lenyomat": "69dcd0163b6cd0fd"
   },
   {
    "az": "metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf",
