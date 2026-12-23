@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-23T06:07:23+01:00",
+ "frissitve": "2026-12-23T17:17:47+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -254,8 +254,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-52-het-2026_e81ebe33.json",
-   "valtozat_szam": 4,
-   "lenyomat": "1d904599bbdf1ad8"
+   "valtozat_szam": 5,
+   "lenyomat": "000378d7e28dc382"
   },
   {
    "az": "lidl_ajandek-katalogus-49-het-2026_439beec0",
@@ -309,8 +309,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/penny_202651184233_e2619dc4.json",
-   "valtozat_szam": 4,
-   "lenyomat": "6638a41b59e07594"
+   "valtozat_szam": 5,
+   "lenyomat": "013ab0d82608cb11"
   },
   {
    "az": "penny_2026525337620_f445a248",
