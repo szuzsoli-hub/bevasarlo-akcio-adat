@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-23T17:43:43+01:00",
+ "frissitve": "2026-12-23T20:07:07+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -218,8 +218,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw52_57424410.json",
-   "valtozat_szam": 4,
-   "lenyomat": "10892ff19ba4772e"
+   "valtozat_szam": 5,
+   "lenyomat": "c4230181170c0d18"
   },
   {
    "az": "lidl_akcios-ujsag-51-het-2026_3604676a",
@@ -328,8 +328,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/penny_2026525337620_f445a248.json",
-   "valtozat_szam": 4,
-   "lenyomat": "ac4bd23774dda53e"
+   "valtozat_szam": 5,
+   "lenyomat": "acb9f38d421d1738"
   },
   {
    "az": "spar_261217-1-spar-szorolap_88ab2459",
@@ -347,8 +347,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-1-spar-szorolap_88ab2459.json",
-   "valtozat_szam": 7,
-   "lenyomat": "fa39834555558865"
+   "valtozat_szam": 8,
+   "lenyomat": "465ad5d547d4b280"
   },
   {
    "az": "spar_261227-1-spar-szorolap_cda902e9",
@@ -366,8 +366,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261227-1-spar-szorolap_cda902e9.json",
-   "valtozat_szam": 3,
-   "lenyomat": "1e1a2de7432c7486"
+   "valtozat_szam": 4,
+   "lenyomat": "cf36e3342978a8db"
   },
   {
    "az": "spar_270102-1-spar-szorolap_6069fea5",
@@ -404,8 +404,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-2-interspar-szorolap_064db969.json",
-   "valtozat_szam": 9,
-   "lenyomat": "ee70de9fb505e4a3"
+   "valtozat_szam": 10,
+   "lenyomat": "3239fc37e53ee840"
   },
   {
    "az": "spar_261227-2-interspar-szorolap_aec25d08",
@@ -423,8 +423,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261227-2-interspar-szorolap_aec25d08.json",
-   "valtozat_szam": 2,
-   "lenyomat": "c953a4899b187641"
+   "valtozat_szam": 3,
+   "lenyomat": "bfc242bac336dba9"
   },
   {
    "az": "spar_270102-2-interspar-szorolap_12f89731",
@@ -587,8 +587,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-17_fd073efc.json",
-   "valtozat_szam": 6,
-   "lenyomat": "87c3b331cdbecf09"
+   "valtozat_szam": 7,
+   "lenyomat": "1658e18fda1cb649"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-27_70d5bfcc",
@@ -660,8 +660,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-11-26_58bd5e07.json",
-   "valtozat_szam": 6,
-   "lenyomat": "59ae2bf80a1b8af7"
+   "valtozat_szam": 7,
+   "lenyomat": "1ded6883abe69815"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-21_55e4dcb2",
@@ -678,8 +678,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-21_55e4dcb2.json",
-   "valtozat_szam": 2,
-   "lenyomat": "2fc2f56d350e1e15"
+   "valtozat_szam": 3,
+   "lenyomat": "437c536a13a9ce71"
   },
   {
    "az": "auchan_2026-12-17-12-23-heti-hipermarket-ajanla_a34437b8",
@@ -714,8 +714,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-22-31-heti-hipermarket-ajanlatai_6cbcc0a9.json",
-   "valtozat_szam": 5,
-   "lenyomat": "ecdb8f6209a04ae1"
+   "valtozat_szam": 6,
+   "lenyomat": "f8345f194a4fcf8d"
   },
   {
    "az": "auchan_2026-12-17-12-23-heti-szupermarket-ajanl_c32a3e99",
@@ -750,8 +750,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-22-31-heti-szupermarket-ajanlata_16a81fbb.json",
-   "valtozat_szam": 3,
-   "lenyomat": "30355aa1a1297fb8"
+   "valtozat_szam": 4,
+   "lenyomat": "84135cdb3478dec8"
   },
   {
    "az": "auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf",
@@ -822,8 +822,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-17-12-23-ajandek-katalogus_1f7cde81.json",
-   "valtozat_szam": 3,
-   "lenyomat": "8135010a8300feb1"
+   "valtozat_szam": 4,
+   "lenyomat": "e765536093a2ac22"
   },
   {
    "az": "auchan_2026-12-17-23-unnepi-pezsgo-katalogus_3013cc23",
@@ -840,8 +840,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-17-23-unnepi-pezsgo-katalogus_3013cc23.json",
-   "valtozat_szam": 2,
-   "lenyomat": "728546548108ed15"
+   "valtozat_szam": 3,
+   "lenyomat": "dd643d5358b737ba"
   },
   {
    "az": "metro_elelmiszer-es-szezonalis-ajanlataink-kis_65d4f284",
@@ -1149,8 +1149,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/cba-prima_december-17-31_eb649aad.json",
-   "valtozat_szam": 5,
-   "lenyomat": "080544040136a8ac"
+   "valtozat_szam": 6,
+   "lenyomat": "5e584580b8118bcb"
   },
   {
    "az": "cba-prima_v-cba-prima-op-december_41696f20",
@@ -1203,8 +1203,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/prima-szeged_prima-47-het-205x293mm-scpaper-v-2612161_51542b92.json",
-   "valtozat_szam": 3,
-   "lenyomat": "49dd601c91de9dde"
+   "valtozat_szam": 4,
+   "lenyomat": "9f3921985a55a287"
   },
   {
    "az": "prima-szeged_p5-m-rahalom-2022-okt-ber-szorolap-v03-v_71041e61",
@@ -1221,8 +1221,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/prima-szeged_p5-m-rahalom-2022-okt-ber-szorolap-v03-v_71041e61.json",
-   "valtozat_szam": 4,
-   "lenyomat": "12caca6569c64471"
+   "valtozat_szam": 5,
+   "lenyomat": "eb2f4669845af562"
   },
   {
    "az": "privat_view-v-kepernyofoto-2026-12-15-14-30-46_d1dfc7b6",
