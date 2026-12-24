@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-23T20:44:36+01:00",
+ "frissitve": "2026-12-24T05:07:14+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -186,24 +186,6 @@
  ],
  "ujsagok": [
   {
-   "az": "aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a",
-   "bolt_kod": "aldi",
-   "nev": "ALDI akciós újság",
-   "tol": "2026-12-17",
-   "ig": "2026-12-23",
-   "utolso_nap": "2026-12-31",
-   "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw51",
-   "oldalak": 63,
-   "oldalak_kesz": 63,
-   "ajanlatok": 365,
-   "ajanlatok_osszesen": 365,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a.json",
-   "valtozat_szam": 11,
-   "lenyomat": "b3594e2cd96661ed"
-  },
-  {
    "az": "aldi_aldi-online-akcios-ujsag-2026-kw52_57424410",
    "bolt_kod": "aldi",
    "nev": "ALDI akciós újság",
@@ -220,24 +202,6 @@
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw52_57424410.json",
    "valtozat_szam": 5,
    "lenyomat": "c4230181170c0d18"
-  },
-  {
-   "az": "lidl_akcios-ujsag-51-het-2026_3604676a",
-   "bolt_kod": "lidl",
-   "nev": "Lidl akciós újság",
-   "tol": "2026-12-17",
-   "ig": "2026-12-23",
-   "utolso_nap": "2026-12-23",
-   "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-51-het-2026/ar/0?lf=HHZ",
-   "oldalak": 70,
-   "oldalak_kesz": 70,
-   "ajanlatok": 370,
-   "ajanlatok_osszesen": 370,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/lidl_akcios-ujsag-51-het-2026_3604676a.json",
-   "valtozat_szam": 8,
-   "lenyomat": "eaf34d4436f745e2"
   },
   {
    "az": "lidl_akcios-ujsag-52-het-2026_e81ebe33",
@@ -682,24 +646,6 @@
    "lenyomat": "437c536a13a9ce71"
   },
   {
-   "az": "auchan_2026-12-17-12-23-heti-hipermarket-ajanla_a34437b8",
-   "bolt_kod": "auchan_hipermarket",
-   "nev": "Auchan heti Hipermarket ajánlataink",
-   "tol": "2026-12-17",
-   "ig": "2026-12-23",
-   "utolso_nap": "2026-12-23",
-   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr51/2026-12-17-12-23-heti-hipermarket-ajanlataink/",
-   "oldalak": 55,
-   "oldalak_kesz": 55,
-   "ajanlatok": 470,
-   "ajanlatok_osszesen": 470,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/auchan_2026-12-17-12-23-heti-hipermarket-ajanla_a34437b8.json",
-   "valtozat_szam": 7,
-   "lenyomat": "479f587721d1b5f6"
-  },
-  {
    "az": "auchan_2026-12-22-31-heti-hipermarket-ajanlatai_6cbcc0a9",
    "bolt_kod": "auchan_hipermarket",
    "nev": "Auchan heti Hipermarket ajánlataink",
@@ -716,24 +662,6 @@
    "fajl": "ujsag/auchan_2026-12-22-31-heti-hipermarket-ajanlatai_6cbcc0a9.json",
    "valtozat_szam": 6,
    "lenyomat": "f8345f194a4fcf8d"
-  },
-  {
-   "az": "auchan_2026-12-17-12-23-heti-szupermarket-ajanl_c32a3e99",
-   "bolt_kod": "auchan_szupermarket",
-   "nev": "Auchan heti Szupermarket ajánlataink",
-   "tol": "2026-12-17",
-   "ig": "2026-12-23",
-   "utolso_nap": "2026-12-23",
-   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr51/2026-12-17-12-23-heti-szupermarket-ajanlataink/",
-   "oldalak": 12,
-   "oldalak_kesz": 12,
-   "ajanlatok": 124,
-   "ajanlatok_osszesen": 124,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/auchan_2026-12-17-12-23-heti-szupermarket-ajanl_c32a3e99.json",
-   "valtozat_szam": 6,
-   "lenyomat": "fa8c76da7cc11baf"
   },
   {
    "az": "auchan_2026-12-22-31-heti-szupermarket-ajanlata_16a81fbb",
@@ -754,42 +682,6 @@
    "lenyomat": "84135cdb3478dec8"
   },
   {
-   "az": "auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf",
-   "bolt_kod": "auchan_hipermarket",
-   "nev": "Auchan karácsonyi ajándék ajánlataink",
-   "tol": "2026-11-19",
-   "ig": "2026-12-23",
-   "utolso_nap": "2026-12-23",
-   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr110/2026-11-19-12-23-karacsonyi-ajandek-ajanlataink/",
-   "oldalak": 40,
-   "oldalak_kesz": 40,
-   "ajanlatok": 366,
-   "ajanlatok_osszesen": 366,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/auchan_2026-11-19-12-23-karacsonyi-ajandek-ajan_bd2087bf.json",
-   "valtozat_szam": 4,
-   "lenyomat": "81300f3583bc3a24"
-  },
-  {
-   "az": "auchan_2026-11-19-12-23-karacsonyi-elelmiszer-a_fbc318af",
-   "bolt_kod": "auchan_hipermarket",
-   "nev": "Auchan karácsonyi élelmiszer ajánlataink",
-   "tol": "2026-11-19",
-   "ig": "2026-12-23",
-   "utolso_nap": "2026-12-23",
-   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr110/2026-11-19-12-23-karacsonyi-elelmiszer-ajanlataink/",
-   "oldalak": 24,
-   "oldalak_kesz": 24,
-   "ajanlatok": 187,
-   "ajanlatok_osszesen": 187,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/auchan_2026-11-19-12-23-karacsonyi-elelmiszer-a_fbc318af.json",
-   "valtozat_szam": 4,
-   "lenyomat": "6e21419a01c86146"
-  },
-  {
    "az": "auchan_2026-12-17-12-30-ujevi-ajanlataink_9c614cab",
    "bolt_kod": "auchan_hipermarket",
    "nev": "Auchan újévi ajánlataink",
@@ -806,42 +698,6 @@
    "fajl": "ujsag/auchan_2026-12-17-12-30-ujevi-ajanlataink_9c614cab.json",
    "valtozat_szam": 4,
    "lenyomat": "d32efaf620e9e7d6"
-  },
-  {
-   "az": "auchan_2026-12-17-12-23-ajandek-katalogus_1f7cde81",
-   "bolt_kod": "auchan_hipermarket",
-   "nev": "Auchan ünnepi ajándék katalógus",
-   "tol": "2026-12-17",
-   "ig": "2026-12-23",
-   "utolso_nap": "2026-12-23",
-   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/s51/2026-12-17-12-23-ajandek-katalogus/",
-   "oldalak": 4,
-   "oldalak_kesz": 4,
-   "ajanlatok": 20,
-   "ajanlatok_osszesen": 20,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/auchan_2026-12-17-12-23-ajandek-katalogus_1f7cde81.json",
-   "valtozat_szam": 4,
-   "lenyomat": "e765536093a2ac22"
-  },
-  {
-   "az": "auchan_2026-12-17-23-unnepi-pezsgo-katalogus_3013cc23",
-   "bolt_kod": "auchan_hipermarket",
-   "nev": "Auchan ünnepi pezsgő és bor ajánlataink",
-   "tol": "2026-12-17",
-   "ig": "2026-12-23",
-   "utolso_nap": "2026-12-23",
-   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/s51/2026-12-17-23-unnepi-pezsgo-katalogus/",
-   "oldalak": 7,
-   "oldalak_kesz": 7,
-   "ajanlatok": 33,
-   "ajanlatok_osszesen": 33,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/auchan_2026-12-17-23-unnepi-pezsgo-katalogus_3013cc23.json",
-   "valtozat_szam": 3,
-   "lenyomat": "dd643d5358b737ba"
   },
   {
    "az": "metro_elelmiszer-es-szezonalis-ajanlataink-kis_65d4f284",
@@ -862,31 +718,32 @@
    "lenyomat": "03720c409e8a6b3d"
   },
   {
-   "az": "metro_markak-katalogus-2026-12_f871486e",
+   "az": "metro_azsiai-izek-katalogus_a062784f",
    "bolt_kod": "metro",
-   "nev": "Metro Márkák katalógus",
-   "tol": "2026-12-01",
-   "ig": "2026-12-23",
-   "utolso_nap": "2026-12-23",
-   "url": "https://katalogus.metro.hu/markak-katalogus-2026-12/page/1",
-   "oldalak": 42,
-   "oldalak_kesz": 42,
-   "ajanlatok": 378,
-   "ajanlatok_osszesen": 378,
+   "nev": "Metro Ázsiai ízek",
+   "tol": "2026-07-01",
+   "ig": "2026-12-25",
+   "ig_forras": "amig_kint",
+   "utolso_nap": "2026-12-25",
+   "url": "https://katalogus.metro.hu/azsiai-izek-katalogus/page/1",
+   "oldalak": 32,
+   "oldalak_kesz": 32,
+   "ajanlatok": 0,
+   "ajanlatok_osszesen": 0,
    "allapot": "kesz",
    "miert": null,
-   "fajl": "ujsag/metro_markak-katalogus-2026-12_f871486e.json",
-   "valtozat_szam": 6,
-   "lenyomat": "058b49795ed3e539"
+   "fajl": "ujsag/metro_azsiai-izek-katalogus_a062784f.json",
+   "valtozat_szam": 1,
+   "lenyomat": "b4ed55a77fdad6e5"
   },
   {
    "az": "metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1",
    "bolt_kod": "metro",
    "nev": "Metro Mindenünk a kávé!",
    "tol": "2026-09-01",
-   "ig": "2026-12-24",
+   "ig": "2026-12-25",
    "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-24",
+   "utolso_nap": "2026-12-25",
    "url": "https://katalogus.metro.hu/mindenunk-a-kave-katalogus-apyprpvw6qp9/page/1",
    "oldalak": 15,
    "oldalak_kesz": 15,
@@ -895,8 +752,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1.json",
-   "valtozat_szam": 5,
-   "lenyomat": "69dcd0163b6cd0fd"
+   "valtozat_szam": 6,
+   "lenyomat": "db232da1ed9bd317"
   },
   {
    "az": "metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf",
@@ -1092,27 +949,6 @@
    "lenyomat": "f2d647e7c4f9b6fb"
   },
   {
-   "az": "coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5",
-   "bolt_kod": "coop_hunor-abc-szuper",
-   "bolt_kodok": [
-    "coop_hunor-abc-szuper"
-   ],
-   "nev": "Hunor Coop decemberi akció",
-   "tol": "2026-12-03",
-   "ig": "2026-12-23",
-   "utolso_nap": "2026-12-23",
-   "url": "https://katalogus.coop.hu/coop-hunor-coop-szorolap-2026-december-1-2-3-het/",
-   "oldalak": 1,
-   "oldalak_kesz": 1,
-   "ajanlatok": 12,
-   "ajanlatok_osszesen": 12,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/coop_coop-hunor-coop-szorolap-2026-december-1_13c192a5.json",
-   "valtozat_szam": 3,
-   "lenyomat": "e08624ecab77ddf5"
-  },
-  {
    "az": "coop_coop-tisza-szorolap-2026-december-3-het-_d9f070c7",
    "bolt_kod": "coop_tisza-szuper-plusz",
    "bolt_kodok": [
@@ -1207,24 +1043,6 @@
    "lenyomat": "9f3921985a55a287"
   },
   {
-   "az": "prima-szeged_p5-m-rahalom-2022-okt-ber-szorolap-v03-v_71041e61",
-   "bolt_kod": "prima-szeged",
-   "nev": "Príma Szeged Extra ajánlat (Príma 5, Nova, Cédrus, Mórahalom)",
-   "tol": "2026-12-03",
-   "ig": "2026-12-24",
-   "utolso_nap": "2026-12-24",
-   "url": "https://issuu.com/dataedgekft/docs/p5_m_rahalom_2022_okt_ber_szorolap_v03?v=261124092511",
-   "oldalak": 2,
-   "oldalak_kesz": 2,
-   "ajanlatok": 19,
-   "ajanlatok_osszesen": 19,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/prima-szeged_p5-m-rahalom-2022-okt-ber-szorolap-v03-v_71041e61.json",
-   "valtozat_szam": 5,
-   "lenyomat": "eb2f4669845af562"
-  },
-  {
    "az": "privat_view-v-kepernyofoto-2026-12-15-14-30-46_d1dfc7b6",
    "bolt_kod": "privat_privat",
    "nev": "Privát akciós újság",
@@ -1278,6 +1096,24 @@
    "fajl": "ujsag/privat_view-v-pm-20261217-20261231-jav-page-000_aa4fadda.json",
    "valtozat_szam": 2,
    "lenyomat": "619bc43104cf750e"
+  },
+  {
+   "az": "aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a",
+   "bolt_kod": "aldi",
+   "nev": "ALDI akciós újság",
+   "tol": "2026-12-17",
+   "ig": "2026-12-23",
+   "utolso_nap": "2026-12-31",
+   "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw51",
+   "oldalak": 63,
+   "oldalak_kesz": 63,
+   "ajanlatok": 17,
+   "ajanlatok_osszesen": 17,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a.json",
+   "valtozat_szam": 12,
+   "lenyomat": "a25b8ace0125da0c"
   }
  ]
 }
