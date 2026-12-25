@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-24T05:07:14+01:00",
+ "frissitve": "2026-12-25T12:34:43+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -282,7 +282,7 @@
    "nev": "Penny reklámújság",
    "tol": "2026-12-28",
    "ig": "2027-01-06",
-   "utolso_nap": "2027-01-06",
+   "utolso_nap": "2027-02-03",
    "url": "https://files.rewe.co.at/PennyIntLeaflet/HU/2026525337620/",
    "oldalak": 41,
    "oldalak_kesz": 41,
@@ -292,8 +292,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/penny_2026525337620_f445a248.json",
-   "valtozat_szam": 5,
-   "lenyomat": "acb9f38d421d1738"
+   "valtozat_szam": 6,
+   "lenyomat": "3d042d01c7d255b0"
   },
   {
    "az": "spar_261217-1-spar-szorolap_88ab2459",
@@ -330,8 +330,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261227-1-spar-szorolap_cda902e9.json",
-   "valtozat_szam": 4,
-   "lenyomat": "cf36e3342978a8db"
+   "valtozat_szam": 5,
+   "lenyomat": "fffd4871307a6115"
   },
   {
    "az": "spar_270102-1-spar-szorolap_6069fea5",
@@ -387,8 +387,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261227-2-interspar-szorolap_aec25d08.json",
-   "valtozat_szam": 3,
-   "lenyomat": "bfc242bac336dba9"
+   "valtozat_szam": 4,
+   "lenyomat": "b7e5e0a1a4fae50b"
   },
   {
    "az": "spar_270102-2-interspar-szorolap_12f89731",
@@ -396,7 +396,7 @@
    "nev": "INTERSPAR szórólap",
    "tol": "2027-01-02",
    "ig": "2027-01-06",
-   "utolso_nap": "2027-01-13",
+   "utolso_nap": "2027-02-03",
    "url": "https://www.spar.hu/ajanlatok/interspar/270102-2-interspar-szorolap-p",
    "oldalak": 13,
    "oldalak_kesz": 13,
@@ -406,8 +406,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_270102-2-interspar-szorolap_12f89731.json",
-   "valtozat_szam": 1,
-   "lenyomat": "daa2ea2223ba1451"
+   "valtozat_szam": 2,
+   "lenyomat": "57c5b8461e5b424e"
   },
   {
    "az": "spar_261217-3-spar-market-city-spar_cacea86b",
@@ -536,31 +536,12 @@
    "lenyomat": "2107001b487935e2"
   },
   {
-   "az": "tesco_tesco-ujsag-2026-12-17_fd073efc",
-   "bolt_kod": "tesco_hipermarket",
-   "nev": "Tesco Hipermarket akciós újság",
-   "tol": "2026-12-17",
-   "ig": "2026-12-24",
-   "utolso_nap": "2027-01-03",
-   "url": "https://www.tesco.hu/akciok/katalogusok/hipermarket/tesco-ujsag-2026-12-17/1",
-   "oldalak": 42,
-   "oldalak_kesz": 42,
-   "ajanlatok": 431,
-   "ajanlatok_osszesen": 432,
-   "ajanlatok_egyutt_db": 2,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/tesco_tesco-ujsag-2026-12-17_fd073efc.json",
-   "valtozat_szam": 7,
-   "lenyomat": "1658e18fda1cb649"
-  },
-  {
    "az": "tesco_tesco-ujsag-2026-12-27_70d5bfcc",
    "bolt_kod": "tesco_hipermarket",
    "nev": "Tesco Hipermarket akciós újság",
    "tol": "2026-12-27",
    "ig": "2026-12-31",
-   "utolso_nap": "2027-01-01",
+   "utolso_nap": "2027-01-31",
    "url": "https://www.tesco.hu/akciok/katalogusok/hipermarket/tesco-ujsag-2026-12-27/1",
    "oldalak": 26,
    "oldalak_kesz": 26,
@@ -570,26 +551,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-27_70d5bfcc.json",
-   "valtozat_szam": 4,
-   "lenyomat": "c9dc3dfcdff9eace"
-  },
-  {
-   "az": "tesco_tesco-ujsag-2026-12-17_c11837e9",
-   "bolt_kod": "tesco_szupermarket",
-   "nev": "Tesco Szupermarket akciós újság",
-   "tol": "2026-12-17",
-   "ig": "2026-12-24",
-   "utolso_nap": "2026-12-24",
-   "url": "https://www.tesco.hu/akciok/katalogusok/szupermarket/tesco-ujsag-2026-12-17/1",
-   "oldalak": 8,
-   "oldalak_kesz": 8,
-   "ajanlatok": 86,
-   "ajanlatok_osszesen": 86,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/tesco_tesco-ujsag-2026-12-17_c11837e9.json",
-   "valtozat_szam": 4,
-   "lenyomat": "0d1781f486a70f27"
+   "valtozat_szam": 5,
+   "lenyomat": "2afcb87664b1a1b1"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-27_0f5d9ce2",
@@ -610,42 +573,6 @@
    "lenyomat": "fb4c4229e68f622a"
   },
   {
-   "az": "tesco_tesco-ujsag-2026-11-26_58bd5e07",
-   "bolt_kod": "tesco_hipermarket",
-   "nev": "Tesco katalógus",
-   "tol": "2026-11-26",
-   "ig": "2026-12-24",
-   "utolso_nap": "2027-01-31",
-   "url": "https://www.tesco.hu/akciok/katalogusok/katalogus/tesco-ujsag-2026-11-26/1",
-   "oldalak": 52,
-   "oldalak_kesz": 52,
-   "ajanlatok": 407,
-   "ajanlatok_osszesen": 407,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/tesco_tesco-ujsag-2026-11-26_58bd5e07.json",
-   "valtozat_szam": 7,
-   "lenyomat": "1ded6883abe69815"
-  },
-  {
-   "az": "tesco_tesco-ujsag-2026-12-21_55e4dcb2",
-   "bolt_kod": "tesco_hipermarket",
-   "nev": "Tesco katalógus",
-   "tol": "2026-12-21",
-   "ig": "2026-12-24",
-   "utolso_nap": "2026-12-24",
-   "url": "https://www.tesco.hu/akciok/katalogusok/katalogus/tesco-ujsag-2026-12-21/1",
-   "oldalak": 4,
-   "oldalak_kesz": 4,
-   "ajanlatok": 47,
-   "ajanlatok_osszesen": 47,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/tesco_tesco-ujsag-2026-12-21_55e4dcb2.json",
-   "valtozat_szam": 3,
-   "lenyomat": "437c536a13a9ce71"
-  },
-  {
    "az": "auchan_2026-12-22-31-heti-hipermarket-ajanlatai_6cbcc0a9",
    "bolt_kod": "auchan_hipermarket",
    "nev": "Auchan heti Hipermarket ajánlataink",
@@ -660,8 +587,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-22-31-heti-hipermarket-ajanlatai_6cbcc0a9.json",
-   "valtozat_szam": 6,
-   "lenyomat": "f8345f194a4fcf8d"
+   "valtozat_szam": 7,
+   "lenyomat": "19817c46adeab1b8"
   },
   {
    "az": "auchan_2026-12-22-31-heti-szupermarket-ajanlata_16a81fbb",
@@ -722,9 +649,9 @@
    "bolt_kod": "metro",
    "nev": "Metro Ázsiai ízek",
    "tol": "2026-07-01",
-   "ig": "2026-12-25",
+   "ig": "2026-12-26",
    "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-25",
+   "utolso_nap": "2026-12-26",
    "url": "https://katalogus.metro.hu/azsiai-izek-katalogus/page/1",
    "oldalak": 32,
    "oldalak_kesz": 32,
@@ -733,17 +660,17 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_azsiai-izek-katalogus_a062784f.json",
-   "valtozat_szam": 1,
-   "lenyomat": "b4ed55a77fdad6e5"
+   "valtozat_szam": 2,
+   "lenyomat": "18abcf492365a03c"
   },
   {
    "az": "metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1",
    "bolt_kod": "metro",
    "nev": "Metro Mindenünk a kávé!",
    "tol": "2026-09-01",
-   "ig": "2026-12-25",
+   "ig": "2026-12-26",
    "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-25",
+   "utolso_nap": "2026-12-26",
    "url": "https://katalogus.metro.hu/mindenunk-a-kave-katalogus-apyprpvw6qp9/page/1",
    "oldalak": 15,
    "oldalak_kesz": 15,
@@ -752,8 +679,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1.json",
-   "valtozat_szam": 6,
-   "lenyomat": "db232da1ed9bd317"
+   "valtozat_szam": 7,
+   "lenyomat": "618e5fc519e375a8"
   },
   {
    "az": "metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf",
@@ -945,8 +872,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-3-het-_989f5a82.json",
-   "valtozat_szam": 5,
-   "lenyomat": "f2d647e7c4f9b6fb"
+   "valtozat_szam": 6,
+   "lenyomat": "353e21dc154b104c"
   },
   {
    "az": "coop_coop-tisza-szorolap-2026-december-3-het-_d9f070c7",
@@ -967,8 +894,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-3-het-_d9f070c7.json",
-   "valtozat_szam": 4,
-   "lenyomat": "b21154249471919e"
+   "valtozat_szam": 5,
+   "lenyomat": "920d7762fcb49906"
   },
   {
    "az": "cba-prima_december-17-31_eb649aad",
@@ -1096,6 +1023,43 @@
    "fajl": "ujsag/privat_view-v-pm-20261217-20261231-jav-page-000_aa4fadda.json",
    "valtozat_szam": 2,
    "lenyomat": "619bc43104cf750e"
+  },
+  {
+   "az": "tesco_tesco-ujsag-2026-12-17_fd073efc",
+   "bolt_kod": "tesco_hipermarket",
+   "nev": "Tesco Hipermarket akciós újság",
+   "tol": "2026-12-17",
+   "ig": "2026-12-24",
+   "utolso_nap": "2027-01-03",
+   "url": "https://www.tesco.hu/akciok/katalogusok/hipermarket/tesco-ujsag-2026-12-17/1",
+   "oldalak": 42,
+   "oldalak_kesz": 42,
+   "ajanlatok": 10,
+   "ajanlatok_osszesen": 11,
+   "ajanlatok_egyutt_db": 1,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/tesco_tesco-ujsag-2026-12-17_fd073efc.json",
+   "valtozat_szam": 8,
+   "lenyomat": "c57023513348991b"
+  },
+  {
+   "az": "tesco_tesco-ujsag-2026-11-26_58bd5e07",
+   "bolt_kod": "tesco_hipermarket",
+   "nev": "Tesco katalógus",
+   "tol": "2026-11-26",
+   "ig": "2026-12-24",
+   "utolso_nap": "2027-01-31",
+   "url": "https://www.tesco.hu/akciok/katalogusok/katalogus/tesco-ujsag-2026-11-26/1",
+   "oldalak": 52,
+   "oldalak_kesz": 52,
+   "ajanlatok": 30,
+   "ajanlatok_osszesen": 30,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/tesco_tesco-ujsag-2026-11-26_58bd5e07.json",
+   "valtozat_szam": 8,
+   "lenyomat": "bb3a0883fd990bcd"
   },
   {
    "az": "aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a",
