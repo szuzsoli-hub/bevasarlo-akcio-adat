@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-25T12:34:43+01:00",
+ "frissitve": "2026-12-26T05:17:05+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -202,6 +202,24 @@
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw52_57424410.json",
    "valtozat_szam": 5,
    "lenyomat": "c4230181170c0d18"
+  },
+  {
+   "az": "aldi_aldi-online-akcios-ujsag-2026-kw53_0cb2fdb3",
+   "bolt_kod": "aldi",
+   "nev": "ALDI akciós újság",
+   "tol": "2027-01-02",
+   "ig": "2027-01-06",
+   "utolso_nap": "2027-01-06",
+   "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw53",
+   "oldalak": 31,
+   "oldalak_kesz": 31,
+   "ajanlatok": 134,
+   "ajanlatok_osszesen": 134,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw53_0cb2fdb3.json",
+   "valtozat_szam": 1,
+   "lenyomat": "7404cf67922ea5ea"
   },
   {
    "az": "lidl_akcios-ujsag-52-het-2026_e81ebe33",
@@ -649,9 +667,9 @@
    "bolt_kod": "metro",
    "nev": "Metro Ázsiai ízek",
    "tol": "2026-07-01",
-   "ig": "2026-12-26",
+   "ig": "2026-12-27",
    "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-26",
+   "utolso_nap": "2026-12-27",
    "url": "https://katalogus.metro.hu/azsiai-izek-katalogus/page/1",
    "oldalak": 32,
    "oldalak_kesz": 32,
@@ -660,17 +678,17 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_azsiai-izek-katalogus_a062784f.json",
-   "valtozat_szam": 2,
-   "lenyomat": "18abcf492365a03c"
+   "valtozat_szam": 3,
+   "lenyomat": "043eb4f0a380041f"
   },
   {
    "az": "metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1",
    "bolt_kod": "metro",
    "nev": "Metro Mindenünk a kávé!",
    "tol": "2026-09-01",
-   "ig": "2026-12-26",
+   "ig": "2026-12-27",
    "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-26",
+   "utolso_nap": "2026-12-27",
    "url": "https://katalogus.metro.hu/mindenunk-a-kave-katalogus-apyprpvw6qp9/page/1",
    "oldalak": 15,
    "oldalak_kesz": 15,
@@ -679,8 +697,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1.json",
-   "valtozat_szam": 7,
-   "lenyomat": "618e5fc519e375a8"
+   "valtozat_szam": 8,
+   "lenyomat": "de04bba284f447b6"
   },
   {
    "az": "metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf",
