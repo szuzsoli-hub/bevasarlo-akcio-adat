@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-26T05:17:05+01:00",
+ "frissitve": "2026-12-27T12:45:01+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -428,24 +428,6 @@
    "lenyomat": "57c5b8461e5b424e"
   },
   {
-   "az": "spar_261217-3-spar-market-city-spar_cacea86b",
-   "bolt_kod": "spar_spar-market",
-   "nev": "SPAR market és City SPAR szórólap",
-   "tol": "2026-12-17",
-   "ig": "2026-12-28",
-   "utolso_nap": "2026-12-28",
-   "url": "https://www.spar.hu/ajanlatok/spar-market/261217-3-spar-market-city-spar",
-   "oldalak": 3,
-   "oldalak_kesz": 3,
-   "ajanlatok": 20,
-   "ajanlatok_osszesen": 20,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/spar_261217-3-spar-market-city-spar_cacea86b.json",
-   "valtozat_szam": 3,
-   "lenyomat": "9e299820d04f0053"
-  },
-  {
    "az": "spar_261227-3-spar-market-city-spar_eb0e82f9",
    "bolt_kod": "spar_spar-market",
    "nev": "SPAR market és City SPAR szórólap",
@@ -534,24 +516,6 @@
    "fajl": null,
    "valtozat_szam": 0,
    "lenyomat": null
-  },
-  {
-   "az": "spar_261217-4-spar-market-bp-xxi-kossuth-utca_d05aa073",
-   "bolt_kod": "spar_spar-market",
-   "nev": "SPAR market Budapest XXI., Kossuth u. – megújult üzlet",
-   "tol": "2026-12-17",
-   "ig": "2026-12-28",
-   "utolso_nap": "2026-12-28",
-   "url": "https://www.spar.hu/ajanlatok/spar-market/261217-4-spar-market-bp-xxi-kossuth-utca-szorolap",
-   "oldalak": 2,
-   "oldalak_kesz": 2,
-   "ajanlatok": 18,
-   "ajanlatok_osszesen": 18,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/spar_261217-4-spar-market-bp-xxi-kossuth-utca_d05aa073.json",
-   "valtozat_szam": 3,
-   "lenyomat": "2107001b487935e2"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-27_70d5bfcc",
@@ -667,9 +631,9 @@
    "bolt_kod": "metro",
    "nev": "Metro Ázsiai ízek",
    "tol": "2026-07-01",
-   "ig": "2026-12-27",
+   "ig": "2026-12-28",
    "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-27",
+   "utolso_nap": "2026-12-28",
    "url": "https://katalogus.metro.hu/azsiai-izek-katalogus/page/1",
    "oldalak": 32,
    "oldalak_kesz": 32,
@@ -678,17 +642,17 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_azsiai-izek-katalogus_a062784f.json",
-   "valtozat_szam": 3,
-   "lenyomat": "043eb4f0a380041f"
+   "valtozat_szam": 4,
+   "lenyomat": "d2ddadc82439ae1d"
   },
   {
    "az": "metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1",
    "bolt_kod": "metro",
    "nev": "Metro Mindenünk a kávé!",
    "tol": "2026-09-01",
-   "ig": "2026-12-27",
+   "ig": "2026-12-28",
    "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-27",
+   "utolso_nap": "2026-12-28",
    "url": "https://katalogus.metro.hu/mindenunk-a-kave-katalogus-apyprpvw6qp9/page/1",
    "oldalak": 15,
    "oldalak_kesz": 15,
@@ -697,8 +661,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1.json",
-   "valtozat_szam": 8,
-   "lenyomat": "de04bba284f447b6"
+   "valtozat_szam": 9,
+   "lenyomat": "b68eb54a5656abb1"
   },
   {
    "az": "metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf",
@@ -1089,13 +1053,13 @@
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw51",
    "oldalak": 63,
    "oldalak_kesz": 63,
-   "ajanlatok": 17,
-   "ajanlatok_osszesen": 17,
+   "ajanlatok": 3,
+   "ajanlatok_osszesen": 3,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw51_dd66e51a.json",
-   "valtozat_szam": 12,
-   "lenyomat": "a25b8ace0125da0c"
+   "valtozat_szam": 13,
+   "lenyomat": "2614cb6868c37853"
   }
  ]
 }
