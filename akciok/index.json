@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-28T05:58:23+01:00",
+ "frissitve": "2026-12-28T09:37:58+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -508,14 +508,33 @@
    "url": "https://www.tesco.hu/akciok/katalogusok/hipermarket/tesco-ujsag-2026-12-27/1",
    "oldalak": 26,
    "oldalak_kesz": 26,
-   "ajanlatok": 261,
-   "ajanlatok_osszesen": 261,
+   "ajanlatok": 263,
+   "ajanlatok_osszesen": 263,
    "ajanlatok_egyutt_db": 3,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-27_70d5bfcc.json",
-   "valtozat_szam": 5,
-   "lenyomat": "2afcb87664b1a1b1"
+   "valtozat_szam": 6,
+   "lenyomat": "e3f7f83f64318060"
+  },
+  {
+   "az": "tesco_tesco-ujsag-2027-01-02_ac255d5d",
+   "bolt_kod": "tesco_hipermarket",
+   "nev": "Tesco Hipermarket akciós újság",
+   "tol": "2027-01-02",
+   "ig": "2027-01-06",
+   "utolso_nap": "2027-01-27",
+   "url": "https://www.tesco.hu/akciok/katalogusok/hipermarket/tesco-ujsag-2027-01-02/1",
+   "oldalak": 24,
+   "oldalak_kesz": 24,
+   "ajanlatok": 260,
+   "ajanlatok_osszesen": 261,
+   "ajanlatok_egyutt_db": 1,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/tesco_tesco-ujsag-2027-01-02_ac255d5d.json",
+   "valtozat_szam": 1,
+   "lenyomat": "0e46fb2899c56c4a"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-27_0f5d9ce2",
@@ -534,6 +553,24 @@
    "fajl": "ujsag/tesco_tesco-ujsag-2026-12-27_0f5d9ce2.json",
    "valtozat_szam": 3,
    "lenyomat": "fb4c4229e68f622a"
+  },
+  {
+   "az": "tesco_tesco-ujsag-2027-01-02_a3a4305b",
+   "bolt_kod": "tesco_szupermarket",
+   "nev": "Tesco Szupermarket akciós újság",
+   "tol": "2027-01-02",
+   "ig": "2027-01-06",
+   "utolso_nap": "2027-01-27",
+   "url": "https://www.tesco.hu/akciok/katalogusok/szupermarket/tesco-ujsag-2027-01-02/1",
+   "oldalak": 8,
+   "oldalak_kesz": 8,
+   "ajanlatok": 83,
+   "ajanlatok_osszesen": 83,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/tesco_tesco-ujsag-2027-01-02_a3a4305b.json",
+   "valtozat_szam": 1,
+   "lenyomat": "f1b8c9600d6a1684"
   },
   {
    "az": "auchan_2026-12-22-31-heti-hipermarket-ajanlatai_6cbcc0a9",
@@ -745,8 +782,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-eszak-kelet-szorolap-2026-december-_35500f5d.json",
-   "valtozat_szam": 1,
-   "lenyomat": "475957abff01f2a2"
+   "valtozat_szam": 2,
+   "lenyomat": "bc729035fda55f0e"
   },
   {
    "az": "coop_coop-hetforras-szorolap-2026-december-3-_934709d8",
@@ -836,8 +873,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-4-het-_811e4887.json",
-   "valtozat_szam": 1,
-   "lenyomat": "baff2a2adef1085b"
+   "valtozat_szam": 2,
+   "lenyomat": "714e394e6a658554"
   },
   {
    "az": "cba-prima_december-17-31_eb649aad",
@@ -984,8 +1021,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-3-het-_989f5a82.json",
-   "valtozat_szam": 7,
-   "lenyomat": "83d6f981b8d098df"
+   "valtozat_szam": 8,
+   "lenyomat": "dec7e1f2e0765612"
   },
   {
    "az": "coop_coop-tisza-szorolap-2026-december-3-het-_d9f070c7",
@@ -1005,8 +1042,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-3-het-_d9f070c7.json",
-   "valtozat_szam": 6,
-   "lenyomat": "1a62a1136ab302f7"
+   "valtozat_szam": 7,
+   "lenyomat": "be4427457e95f7f2"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-17_fd073efc",
