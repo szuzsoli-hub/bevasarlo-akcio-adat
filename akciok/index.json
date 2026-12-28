@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-28T11:49:38+01:00",
+ "frissitve": "2026-12-28T12:06:53+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -618,13 +618,13 @@
    "url": "https://reklamujsag.auchan.hu/online-katalogusok/2027/tr111/2026-12-28-2027-01-20-haztartasi-ajanlataink/",
    "oldalak": 26,
    "oldalak_kesz": 26,
-   "ajanlatok": 260,
-   "ajanlatok_osszesen": 260,
+   "ajanlatok": 310,
+   "ajanlatok_osszesen": 310,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-28-2027-01-20-haztartasi-ajanlat_a5c8f648.json",
-   "valtozat_szam": 1,
-   "lenyomat": "266c138f31dd6d52"
+   "valtozat_szam": 2,
+   "lenyomat": "6e8f6c759ed89d13"
   },
   {
    "az": "auchan_2026-12-17-12-30-ujevi-ajanlataink_9c614cab",
