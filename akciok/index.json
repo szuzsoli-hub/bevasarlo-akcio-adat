@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-27T12:45:01+01:00",
+ "frissitve": "2026-12-28T05:58:23+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -274,25 +274,6 @@
    "fajl": "ujsag/lidl_regionalis-akciok-debrecen-gizella-utca-_493cd406.json",
    "valtozat_szam": 3,
    "lenyomat": "61e196c67ff4a1d5"
-  },
-  {
-   "az": "penny_202651184233_e2619dc4",
-   "bolt_kod": "penny",
-   "nev": "Penny reklámújság",
-   "tol": "2026-12-17",
-   "ig": "2026-12-27",
-   "utolso_nap": "2026-12-27",
-   "url": "https://files.rewe.co.at/PennyIntLeaflet/HU/202651184233/",
-   "oldalak": 46,
-   "oldalak_kesz": 46,
-   "ajanlatok": 363,
-   "ajanlatok_osszesen": 363,
-   "ajanlatok_egyutt_db": 9,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/penny_202651184233_e2619dc4.json",
-   "valtozat_szam": 5,
-   "lenyomat": "013ab0d82608cb11"
   },
   {
    "az": "penny_2026525337620_f445a248",
@@ -631,9 +612,9 @@
    "bolt_kod": "metro",
    "nev": "Metro Ázsiai ízek",
    "tol": "2026-07-01",
-   "ig": "2026-12-28",
+   "ig": "2026-12-29",
    "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-28",
+   "utolso_nap": "2026-12-29",
    "url": "https://katalogus.metro.hu/azsiai-izek-katalogus/page/1",
    "oldalak": 32,
    "oldalak_kesz": 32,
@@ -642,17 +623,17 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_azsiai-izek-katalogus_a062784f.json",
-   "valtozat_szam": 4,
-   "lenyomat": "d2ddadc82439ae1d"
+   "valtozat_szam": 5,
+   "lenyomat": "af93eea678b8dd41"
   },
   {
    "az": "metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1",
    "bolt_kod": "metro",
    "nev": "Metro Mindenünk a kávé!",
    "tol": "2026-09-01",
-   "ig": "2026-12-28",
+   "ig": "2026-12-29",
    "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-28",
+   "utolso_nap": "2026-12-29",
    "url": "https://katalogus.metro.hu/mindenunk-a-kave-katalogus-apyprpvw6qp9/page/1",
    "oldalak": 15,
    "oldalak_kesz": 15,
@@ -661,8 +642,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1.json",
-   "valtozat_szam": 9,
-   "lenyomat": "b68eb54a5656abb1"
+   "valtozat_szam": 10,
+   "lenyomat": "c0d9836e76098244"
   },
   {
    "az": "metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf",
@@ -744,7 +725,7 @@
    "lenyomat": "9996f8b8d2154513"
   },
   {
-   "az": "coop_coop-eszak-kelet-szorolap-2026-december-_27fcad75",
+   "az": "coop_coop-eszak-kelet-szorolap-2026-december-_35500f5d",
    "bolt_kod": "coop_eszak-kelet-abc-szuper",
    "bolt_kodok": [
     "coop_eszak-kelet-abc-szuper",
@@ -752,20 +733,20 @@
     "coop_eszak-kelet-mini"
    ],
    "nev": "Coop Észak-Kelet",
-   "tol": "2026-12-17",
-   "ig": "2026-12-27",
-   "utolso_nap": "2026-12-27",
-   "url": "https://katalogus.coop.hu/coop-eszak-kelet-szorolap-2026-december-3-het/",
+   "tol": "2026-12-28",
+   "ig": "2027-01-06",
+   "utolso_nap": "2027-01-06",
+   "url": "https://katalogus.coop.hu/coop-eszak-kelet-szorolap-2026-december-4-het/",
    "oldalak": 16,
    "oldalak_kesz": 16,
-   "ajanlatok": 214,
-   "ajanlatok_osszesen": 214,
-   "ajanlatok_egyutt_db": 10,
+   "ajanlatok": 201,
+   "ajanlatok_osszesen": 201,
+   "ajanlatok_egyutt_db": 16,
    "allapot": "kesz",
    "miert": null,
-   "fajl": "ujsag/coop_coop-eszak-kelet-szorolap-2026-december-_27fcad75.json",
-   "valtozat_szam": 4,
-   "lenyomat": "6864b9661527a16d"
+   "fajl": "ujsag/coop_coop-eszak-kelet-szorolap-2026-december-_35500f5d.json",
+   "valtozat_szam": 1,
+   "lenyomat": "475957abff01f2a2"
   },
   {
    "az": "coop_coop-hetforras-szorolap-2026-december-3-_934709d8",
@@ -836,48 +817,27 @@
    "lenyomat": "ce699769766becc0"
   },
   {
-   "az": "coop_coop-tisza-szorolap-2026-december-3-het-_989f5a82",
+   "az": "coop_coop-tisza-szorolap-2026-december-4-het-_811e4887",
    "bolt_kod": "coop_tisza-abc-szuper",
    "bolt_kodok": [
-    "coop_tisza-abc-szuper"
-   ],
-   "nev": "Coop Tisza (abc és szuper)",
-   "tol": "2026-12-17",
-   "ig": "2026-12-27",
-   "utolso_nap": "2026-12-31",
-   "url": "https://katalogus.coop.hu/coop-tisza-szorolap-2026-december-3-het-abc-szuper/",
-   "oldalak": 16,
-   "oldalak_kesz": 16,
-   "ajanlatok": 257,
-   "ajanlatok_osszesen": 257,
-   "ajanlatok_egyutt_db": 10,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-3-het-_989f5a82.json",
-   "valtozat_szam": 6,
-   "lenyomat": "353e21dc154b104c"
-  },
-  {
-   "az": "coop_coop-tisza-szorolap-2026-december-3-het-_d9f070c7",
-   "bolt_kod": "coop_tisza-szuper-plusz",
-   "bolt_kodok": [
+    "coop_tisza-abc-szuper",
     "coop_tisza-szuper-plusz"
    ],
-   "nev": "Coop Tisza Szuper Plusz",
-   "tol": "2026-12-17",
-   "ig": "2026-12-27",
+   "nev": "Coop Tisza (abc és szuper)",
+   "tol": "2026-12-28",
+   "ig": "2026-12-31",
    "utolso_nap": "2026-12-31",
-   "url": "https://katalogus.coop.hu/coop-tisza-szorolap-2026-december-3-het-szuper-plusz/",
-   "oldalak": 20,
-   "oldalak_kesz": 20,
-   "ajanlatok": 266,
-   "ajanlatok_osszesen": 266,
-   "ajanlatok_egyutt_db": 8,
+   "url": "https://katalogus.coop.hu/coop-tisza-szorolap-2026-december-4-het-abc-szuper/",
+   "oldalak": 9,
+   "oldalak_kesz": 9,
+   "ajanlatok": 110,
+   "ajanlatok_osszesen": 110,
+   "ajanlatok_egyutt_db": 6,
    "allapot": "kesz",
    "miert": null,
-   "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-3-het-_d9f070c7.json",
-   "valtozat_szam": 5,
-   "lenyomat": "920d7762fcb49906"
+   "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-4-het-_811e4887.json",
+   "valtozat_szam": 1,
+   "lenyomat": "baff2a2adef1085b"
   },
   {
    "az": "cba-prima_december-17-31_eb649aad",
@@ -1005,6 +965,48 @@
    "fajl": "ujsag/privat_view-v-pm-20261217-20261231-jav-page-000_aa4fadda.json",
    "valtozat_szam": 2,
    "lenyomat": "619bc43104cf750e"
+  },
+  {
+   "az": "coop_coop-tisza-szorolap-2026-december-3-het-_989f5a82",
+   "bolt_kod": "coop_tisza-abc-szuper",
+   "bolt_kodok": [
+    "coop_tisza-abc-szuper"
+   ],
+   "nev": "Coop Tisza (abc és szuper)",
+   "tol": "2026-12-17",
+   "ig": "2026-12-27",
+   "utolso_nap": "2026-12-31",
+   "url": "https://katalogus.coop.hu/coop-tisza-szorolap-2026-december-3-het-abc-szuper/",
+   "oldalak": 16,
+   "oldalak_kesz": 16,
+   "ajanlatok": 2,
+   "ajanlatok_osszesen": 2,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-3-het-_989f5a82.json",
+   "valtozat_szam": 7,
+   "lenyomat": "83d6f981b8d098df"
+  },
+  {
+   "az": "coop_coop-tisza-szorolap-2026-december-3-het-_d9f070c7",
+   "bolt_kod": "coop_tisza-szuper-plusz",
+   "bolt_kodok": [
+    "coop_tisza-szuper-plusz"
+   ],
+   "nev": "Coop Tisza Szuper Plusz",
+   "tol": "2026-12-17",
+   "ig": "2026-12-27",
+   "utolso_nap": "2026-12-31",
+   "url": "https://katalogus.coop.hu/coop-tisza-szorolap-2026-december-3-het-szuper-plusz/",
+   "oldalak": 20,
+   "oldalak_kesz": 20,
+   "ajanlatok": 15,
+   "ajanlatok_osszesen": 15,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/coop_coop-tisza-szorolap-2026-december-3-het-_d9f070c7.json",
+   "valtozat_szam": 6,
+   "lenyomat": "1a62a1136ab302f7"
   },
   {
    "az": "tesco_tesco-ujsag-2026-12-17_fd073efc",
