@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-29T10:50:44+01:00",
+ "frissitve": "2026-12-30T12:38:49+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -195,13 +195,13 @@
    "url": "https://szorolap.aldi.hu/aldi_online_akcios_ujsag_2026_kw52",
    "oldalak": 42,
    "oldalak_kesz": 42,
-   "ajanlatok": 244,
-   "ajanlatok_osszesen": 244,
+   "ajanlatok": 243,
+   "ajanlatok_osszesen": 243,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/aldi_aldi-online-akcios-ujsag-2026-kw52_57424410.json",
-   "valtozat_szam": 6,
-   "lenyomat": "f9ebf28a85f3e98d"
+   "valtozat_szam": 7,
+   "lenyomat": "9ba0ceedd31bf3cf"
   },
   {
    "az": "aldi_aldi-online-akcios-ujsag-2026-kw53_0cb2fdb3",
@@ -589,42 +589,22 @@
    "lenyomat": "03720c409e8a6b3d"
   },
   {
-   "az": "metro_azsiai-izek-katalogus_a062784f",
+   "az": "metro_elelmiszer-es-szezonalis-ajanlataink-kis_fd9d3298",
    "bolt_kod": "metro",
-   "nev": "Metro Ázsiai ízek",
-   "tol": "2026-07-01",
-   "ig": "2026-12-30",
-   "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-30",
-   "url": "https://katalogus.metro.hu/azsiai-izek-katalogus/page/1",
-   "oldalak": 32,
-   "oldalak_kesz": 32,
-   "ajanlatok": 0,
-   "ajanlatok_osszesen": 0,
+   "nev": "Metro Élelmiszer és szezonális ajánlataink kiskereskedőknek",
+   "tol": "2027-01-02",
+   "ig": "2027-01-31",
+   "utolso_nap": "2027-01-31",
+   "url": "https://katalogus.metro.hu/elelmiszer-es-szezonalis-ajanlataink-kiskereskedoknek-2027-01/page/1",
+   "oldalak": 45,
+   "oldalak_kesz": 45,
+   "ajanlatok": 299,
+   "ajanlatok_osszesen": 299,
    "allapot": "kesz",
    "miert": null,
-   "fajl": "ujsag/metro_azsiai-izek-katalogus_a062784f.json",
-   "valtozat_szam": 6,
-   "lenyomat": "f223edb6430bb7dd"
-  },
-  {
-   "az": "metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1",
-   "bolt_kod": "metro",
-   "nev": "Metro Mindenünk a kávé!",
-   "tol": "2026-09-01",
-   "ig": "2026-12-30",
-   "ig_forras": "amig_kint",
-   "utolso_nap": "2026-12-30",
-   "url": "https://katalogus.metro.hu/mindenunk-a-kave-katalogus-apyprpvw6qp9/page/1",
-   "oldalak": 15,
-   "oldalak_kesz": 15,
-   "ajanlatok": 0,
-   "ajanlatok_osszesen": 0,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/metro_mindenunk-a-kave-katalogus-apyprpvw6qp9_a5eaf7d1.json",
-   "valtozat_szam": 11,
-   "lenyomat": "e9926006ce56dbb1"
+   "fajl": "ujsag/metro_elelmiszer-es-szezonalis-ajanlataink-kis_fd9d3298.json",
+   "valtozat_szam": 1,
+   "lenyomat": "fc1d64c008368141"
   },
   {
    "az": "metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf",
@@ -643,6 +623,24 @@
    "fajl": "ujsag/metro_nagyajanlatok-kiskereskedoknek-2026-12_fc3b66cf.json",
    "valtozat_szam": 5,
    "lenyomat": "e9d832f7efd09866"
+  },
+  {
+   "az": "metro_nagyajanlatok-kiskereskedoknek-2027-01_d7141e32",
+   "bolt_kod": "metro",
+   "nev": "Metro Nagy ajánlatok kiskereskedőknek",
+   "tol": "2027-01-02",
+   "ig": "2027-01-31",
+   "utolso_nap": "2027-01-31",
+   "url": "https://katalogus.metro.hu/nagyajanlatok-kiskereskedoknek-2027-01/page/1",
+   "oldalak": 20,
+   "oldalak_kesz": 20,
+   "ajanlatok": 244,
+   "ajanlatok_osszesen": 244,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/metro_nagyajanlatok-kiskereskedoknek-2027-01_d7141e32.json",
+   "valtozat_szam": 1,
+   "lenyomat": "f6ac934a9e3ef734"
   },
   {
    "az": "metro_unnepi-italok-katalogus-2026-12_df776be3",
