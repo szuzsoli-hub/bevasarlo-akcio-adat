@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-30T12:38:49+01:00",
+ "frissitve": "2026-12-31T05:37:30+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -517,6 +517,24 @@
    "lenyomat": "19817c46adeab1b8"
   },
   {
+   "az": "auchan_2026-12-31-2027-01-06-heti-hipermarket-a_cb465946",
+   "bolt_kod": "auchan_hipermarket",
+   "nev": "Auchan heti Hipermarket ajánlataink",
+   "tol": "2026-12-31",
+   "ig": "2027-01-06",
+   "utolso_nap": "2027-01-20",
+   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2027/tr01/2026-12-31-2027-01-06-heti-hipermarket-ajanlataink/",
+   "oldalak": 34,
+   "oldalak_kesz": 34,
+   "ajanlatok": 319,
+   "ajanlatok_osszesen": 319,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/auchan_2026-12-31-2027-01-06-heti-hipermarket-a_cb465946.json",
+   "valtozat_szam": 1,
+   "lenyomat": "5f45ba690fbdd395"
+  },
+  {
    "az": "auchan_2026-12-22-31-heti-szupermarket-ajanlata_16a81fbb",
    "bolt_kod": "auchan_szupermarket",
    "nev": "Auchan heti Szupermarket ajánlataink",
@@ -531,8 +549,26 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-22-31-heti-szupermarket-ajanlata_16a81fbb.json",
-   "valtozat_szam": 4,
-   "lenyomat": "84135cdb3478dec8"
+   "valtozat_szam": 5,
+   "lenyomat": "22ea460ee36ad857"
+  },
+  {
+   "az": "auchan_2026-12-31-2027-01-06-heti-szupermarket-_8c0d1c72",
+   "bolt_kod": "auchan_szupermarket",
+   "nev": "Auchan heti Szupermarket ajánlataink",
+   "tol": "2026-12-31",
+   "ig": "2027-01-06",
+   "utolso_nap": "2027-01-06",
+   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2027/tr01/2026-12-31-2027-01-06-heti-szupermarket-ajanlataink/",
+   "oldalak": 12,
+   "oldalak_kesz": 12,
+   "ajanlatok": 118,
+   "ajanlatok_osszesen": 118,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/auchan_2026-12-31-2027-01-06-heti-szupermarket-_8c0d1c72.json",
+   "valtozat_szam": 1,
+   "lenyomat": "24bd11c856b9a6ff"
   },
   {
    "az": "auchan_2026-12-28-2027-01-20-haztartasi-ajanlat_a5c8f648",
@@ -549,26 +585,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/auchan_2026-12-28-2027-01-20-haztartasi-ajanlat_a5c8f648.json",
-   "valtozat_szam": 2,
-   "lenyomat": "6e8f6c759ed89d13"
-  },
-  {
-   "az": "auchan_2026-12-17-12-30-ujevi-ajanlataink_9c614cab",
-   "bolt_kod": "auchan_hipermarket",
-   "nev": "Auchan újévi ajánlataink",
-   "tol": "2026-12-17",
-   "ig": "2026-12-30",
-   "utolso_nap": "2026-12-30",
-   "url": "https://reklamujsag.auchan.hu/online-katalogusok/2026/tr51/2026-12-17-12-30-ujevi-ajanlataink/",
-   "oldalak": 9,
-   "oldalak_kesz": 9,
-   "ajanlatok": 62,
-   "ajanlatok_osszesen": 62,
-   "allapot": "kesz",
-   "miert": null,
-   "fajl": "ujsag/auchan_2026-12-17-12-30-ujevi-ajanlataink_9c614cab.json",
-   "valtozat_szam": 4,
-   "lenyomat": "d32efaf620e9e7d6"
+   "valtozat_szam": 3,
+   "lenyomat": "3d338688c5fa676a"
   },
   {
    "az": "metro_elelmiszer-es-szezonalis-ajanlataink-kis_65d4f284",
@@ -974,14 +992,14 @@
    "url": "https://www.spar.hu/ajanlatok/interspar/261217-2-interspar-szorolap",
    "oldalak": 57,
    "oldalak_kesz": 57,
-   "ajanlatok": 18,
-   "ajanlatok_osszesen": 18,
+   "ajanlatok": 2,
+   "ajanlatok_osszesen": 2,
    "ajanlatok_egyutt_db": 1,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_261217-2-interspar-szorolap_064db969.json",
-   "valtozat_szam": 11,
-   "lenyomat": "9d19d6847dadc388"
+   "valtozat_szam": 12,
+   "lenyomat": "1cecf4d37edbf453"
   },
   {
    "az": "coop_coop-tisza-szorolap-2026-december-3-het-_989f5a82",
