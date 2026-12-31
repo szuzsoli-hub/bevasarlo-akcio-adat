@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2026-12-31T10:57:36+01:00",
+ "frissitve": "2026-12-31T16:57:04+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -231,13 +231,13 @@
    "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-52-het-2026/ar/0?lf=HHZ",
    "oldalak": 78,
    "oldalak_kesz": 78,
-   "ajanlatok": 426,
-   "ajanlatok_osszesen": 426,
+   "ajanlatok": 423,
+   "ajanlatok_osszesen": 423,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-52-het-2026_e81ebe33.json",
-   "valtozat_szam": 7,
-   "lenyomat": "fd851305c5016b1d"
+   "valtozat_szam": 8,
+   "lenyomat": "96045c6ed02183d2"
   },
   {
    "az": "lidl_ajandek-katalogus-49-het-2026_439beec0",
