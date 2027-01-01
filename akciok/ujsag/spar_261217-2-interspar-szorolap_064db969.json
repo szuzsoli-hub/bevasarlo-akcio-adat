@@ -8,18 +8,11 @@
  "ig": "2026-12-28",
  "url": "https://www.spar.hu/ajanlatok/interspar/261217-2-interspar-szorolap",
  "oldalak": {
-  "18": {
-   "link": "https://szorolap.spar.hu/interspar/261217-2-interspar-szorolap/?page=18"
-  },
   "55": {
    "link": "https://szorolap.spar.hu/interspar/261217-2-interspar-szorolap/?page=55"
   }
  },
  "ajanlatok": [
-  {"id":"spar_261217-2-interspar-szorolap_064db969-18-t01","oldal":18,"nev":"Tökmagos bécsi szelet + köret + Coca-Cola vagy Coca-Cola Zero","marka":null,"csoport":"bécsi szelet menü","fajta":["tökmagos bécsi szelet, fehér és vadrizskeverék zöldséggel vagy steakburgonya, Coca-Cola vagy Coca-Cola Zero"],"kiszereles":"2 db bécsi szelet, 1 adag köret, 0,33 l dobozos üdítő","menny":null,"me":null,"ar":3436,"regi_ar":null,"szazalek":null,"egysegar":null,"egysegar_alap":null,"egysegar_forras":null,"feltetelek":[],"tol":"2026-12-17","ig":"2026-12-31","ell":"jovahagyva","jel":null,"ig_kiirt":true,"aruhazak":"csak_egyes","aruhazak_szoveg":"Ajánlatunk 2026. 12. 01. és 12. 31. között a megjelölt* SPAR és INTERSPAR áruházakban érvényes, a készlet erejéig."},
   {"id":"spar_261217-2-interspar-szorolap_064db969-55-jd8e36c","oldal":55,"nev":"Frissen készült tálak","marka":"SPAR to Go","csoport":"kész tálak","fajta":["frissensült vegyes körettel, grilltál vegyes körettel, vegatál vegyes körettel, sajttál vegyes körettel"],"kiszereles":null,"menny":null,"me":null,"ar":8499,"regi_ar":null,"szazalek":null,"egysegar":null,"egysegar_alap":null,"egysegar_forras":null,"feltetelek":[{"fajta":"egyeb","ar":null,"kuszob":null,"szoveg":"+ ajándék 1 db 0,75 l-es Törley pezsgő többféle","egysegar":null,"egysegar_forras":null}],"tol":"2026-12-17","ig":"2027-01-03","ell":"kezi","jel":null,"ig_kiirt":true,"aruhazak":"csak_egyes","aruhazak_szoveg":"Ajánlatunk 2026. 12. 17. – 2027. 01. 03. között érvényes a SPAR to Go részleggel rendelkező üzletekben, a készlet erejéig.","olvasott_egysegar":[],"egysegar_adat":{"ertek":null,"ertek_ig":null,"alap":null,"eredet":null,"allapot":"nincs","kiirt_szoveg":null,"meret":null,"ok":"Nincs közös eladott mennyiség – eszköz (tál).","tovabbi":[]}}
- ],
- "ajanlatok_egyutt": [
-  {"id":"spar_261217-2-interspar-szorolap_064db969-18-t01","oldal":18,"nev":"Tökmagos bécsi szelet + köret + Coca-Cola vagy Coca-Cola Zero","marka":null,"csoport":"bécsi szelet menü","fajta":["tökmagos bécsi szelet, fehér és vadrizskeverék zöldséggel vagy steakburgonya, Coca-Cola vagy Coca-Cola Zero"],"kiszereles":"2 db bécsi szelet, 1 adag köret, 0,33 l dobozos üdítő","menny":null,"me":null,"ar":3436,"regi_ar":null,"szazalek":36,"egysegar":null,"egysegar_alap":null,"egysegar_forras":null,"feltetelek":[{"fajta":"kuponnal","ar":2199,"kuszob":null,"szoveg":"MySPAR kuponnal","egysegar":null,"egysegar_forras":null,"egysegar_adat":{"ertek":null,"ertek_ig":null,"alap":null,"eredet":null,"allapot":"nincs","kiirt_szoveg":null,"meret":null,"ok":"Nincs közös eladott mennyiség – eltérő összetevők.","tovabbi":[]},"eredeti_szoveg":"MySPAR kuponnal","egyutt":{"kupon":"MySPAR kuponnal"}}],"tol":"2026-12-17","ig":"2026-12-31","ell":"jovahagyva","jel":null,"ig_kiirt":true,"aruhazak":"csak_egyes","aruhazak_szoveg":"Ajánlatunk 2026. 12. 01. és 12. 31. között a megjelölt* SPAR és INTERSPAR áruházakban érvényes, a készlet erejéig.","olvasott_egysegar":[],"egysegar_adat":{"ertek":null,"ertek_ig":null,"alap":null,"eredet":null,"allapot":"nincs","kiirt_szoveg":null,"meret":null,"ok":"Nincs közös eladott mennyiség – eltérő összetevők.","tovabbi":[]}}
  ]
 }
