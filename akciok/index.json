@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2027-01-02T06:41:29+01:00",
+ "frissitve": "2027-01-02T11:26:18+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -261,16 +261,16 @@
    "ig": "2027-01-06",
    "utolso_nap": "2027-02-28",
    "url": "https://www.spar.hu/ajanlatok/spar/270102-1-spar-szorolap",
-   "oldalak": 16,
-   "oldalak_kesz": 16,
-   "ajanlatok": 147,
-   "ajanlatok_osszesen": 147,
-   "ajanlatok_egyutt_db": 4,
+   "oldalak": 36,
+   "oldalak_kesz": 36,
+   "ajanlatok": 179,
+   "ajanlatok_osszesen": 179,
+   "ajanlatok_egyutt_db": 25,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_270102-1-spar-szorolap_6069fea5.json",
-   "valtozat_szam": 2,
-   "lenyomat": "ae33478bbfcbcc4e"
+   "valtozat_szam": 3,
+   "lenyomat": "3d2fd68f43fb8a1c"
   },
   {
    "az": "spar_270107-1-spar-szorolap_c681cfac",
@@ -297,18 +297,18 @@
    "nev": "INTERSPAR szórólap",
    "tol": "2027-01-02",
    "ig": "2027-01-06",
-   "utolso_nap": "2027-02-03",
+   "utolso_nap": "2027-02-28",
    "url": "https://www.spar.hu/ajanlatok/interspar/270102-2-interspar-szorolap",
-   "oldalak": 13,
-   "oldalak_kesz": 13,
-   "ajanlatok": 187,
-   "ajanlatok_osszesen": 187,
-   "ajanlatok_egyutt_db": 7,
+   "oldalak": 30,
+   "oldalak_kesz": 30,
+   "ajanlatok": 208,
+   "ajanlatok_osszesen": 208,
+   "ajanlatok_egyutt_db": 27,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/spar_270102-2-interspar-szorolap_12f89731.json",
-   "valtozat_szam": 3,
-   "lenyomat": "235068232a85593b"
+   "valtozat_szam": 4,
+   "lenyomat": "9b823420d6c8ab2d"
   },
   {
    "az": "spar_270107-2-interspar-szorolap_56b7e166",
