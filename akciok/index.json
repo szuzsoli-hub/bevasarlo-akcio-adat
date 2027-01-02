@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2027-01-02T05:40:59+01:00",
+ "frissitve": "2027-01-02T06:18:55+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -176,8 +176,8 @@
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/lidl_akcios-ujsag-01-het-2027_658f1747.json",
-   "valtozat_szam": 1,
-   "lenyomat": "96173e6e3f9cc5ee"
+   "valtozat_szam": 2,
+   "lenyomat": "55a693eac48bcc85"
   },
   {
    "az": "lidl_regionalis-akciok-debrecen-gizella-utca-_493cd406",
@@ -233,6 +233,25 @@
    "fajl": "ujsag/penny_2026525337620_f445a248.json",
    "valtozat_szam": 6,
    "lenyomat": "3d042d01c7d255b0"
+  },
+  {
+   "az": "penny_20270162030_dc76cbc1",
+   "bolt_kod": "penny",
+   "nev": "Penny reklámújság",
+   "tol": "2027-01-07",
+   "ig": "2027-01-13",
+   "utolso_nap": "2027-01-13",
+   "url": "https://files.rewe.co.at/PennyIntLeaflet/HU/20270162030/",
+   "oldalak": 45,
+   "oldalak_kesz": 45,
+   "ajanlatok": 320,
+   "ajanlatok_osszesen": 320,
+   "ajanlatok_egyutt_db": 9,
+   "allapot": "kesz",
+   "miert": null,
+   "fajl": "ujsag/penny_20270162030_dc76cbc1.json",
+   "valtozat_szam": 1,
+   "lenyomat": "40b0f6780e833125"
   },
   {
    "az": "spar_270102-1-spar-szorolap_6069fea5",
