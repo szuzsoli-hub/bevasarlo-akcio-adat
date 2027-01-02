@@ -1,7 +1,7 @@
 {
  "forma": 1,
  "feltetel_verzio": 1,
- "frissitve": "2027-01-02T06:18:55+01:00",
+ "frissitve": "2027-01-02T06:37:35+01:00",
  "boltok": [
   {
    "kod": "aldi",
@@ -244,14 +244,14 @@
    "url": "https://files.rewe.co.at/PennyIntLeaflet/HU/20270162030/",
    "oldalak": 45,
    "oldalak_kesz": 45,
-   "ajanlatok": 320,
-   "ajanlatok_osszesen": 320,
+   "ajanlatok": 346,
+   "ajanlatok_osszesen": 346,
    "ajanlatok_egyutt_db": 9,
    "allapot": "kesz",
    "miert": null,
    "fajl": "ujsag/penny_20270162030_dc76cbc1.json",
-   "valtozat_szam": 1,
-   "lenyomat": "40b0f6780e833125"
+   "valtozat_szam": 2,
+   "lenyomat": "5983fba95f6503bc"
   },
   {
    "az": "spar_270102-1-spar-szorolap_6069fea5",
